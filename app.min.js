@@ -2889,7 +2889,7 @@
     author: 'Yumata',
     github: 'https://github.com/yumata/lampa-source',
     css_version: '3.4.8',
-    app_version: '3.4.8',
+    app_version: '3.4.9',
     cub_site: 'cub.best',
     apk_link_download: 'https://github.com/lampa-app/LAMPA/releases/download/v1.12.3/app-lite-release.apk'
   };
@@ -3411,7 +3411,7 @@
 
   var html$1I = "<div class=\"files\">\n    <div class=\"files__left\">\n        <div class=\"full-start__poster selector\">\n            <img src=\"{img}\" class=\"full-start__img\" />\n        </div>\n\n        <div class=\"files__info\">\n            <div class=\"files__title\">{title}</div>\n            <div class=\"files__title-original\">{original_title}</div>\n        </div>\n    </div>\n    <div class=\"files__body\">\n        \n    </div>\n</div>";
 
-  var html$1H = "<div class=\"about\">\n    <div>#{about_text}</div>\n\n\n    <div class=\"overhide\">\n        <div class=\"about__contacts\">\n            <div>\n                <small>#{about_channel}</small><br>\n                @lampa_channel\n            </div>\n\n            <div>\n                <small>#{about_group}</small><br>\n                @lampa_group\n            </div>\n\n            <div>\n                <small>#{about_version}</small><br>\n                <span class=\"version_app\"></span>\n            </div>\n\n            <div class=\"hide platform_android\">\n                <small>#{about_version} Android APK</small><br>\n                <span class=\"version_android\"></span>\n            </div>\n\n            <div>\n                <small>Hash</small><br>\n                <span>2fb82388c1b4be8e78983e731b200fc3</span>\n            </div>\n\n            <div>\n                <small>Builded</small><br>\n                <span>2026-11-27 11:09</span>\n            </div>\n        </div>\n    </div>\n\n    <div class=\"about__rules\">\n        <h3>#{termsofuse_t_01}</h3>\n\n        <p>#{termsofuse_t_02}</p>\n\n        <ol>\n            <li>\n                <h6>#{termsofuse_t_03}</h6>\n\n                <ol>\n                    <li><p>#{termsofuse_t_04}</p></li>\n\n                    <li><p>#{termsofuse_t_05}</p></li>\n\n                    <li><p>#{termsofuse_t_06}</p></li>\n\n                    <li><p>#{termsofuse_t_07}</p></li>\n                </ol>\n                \n            </li>\n\n            <li>\n                <h6>#{termsofuse_t_08}</h6>\n\n                <ol>\n                    <li><p>#{termsofuse_t_09}</p></li>\n                    <li><p>#{termsofuse_t_10}</p></li>\n                </ol>\n            </li>\n\n            <li>\n                <h6>#{termsofuse_t_11}</h6>\n\n                <ol>\n                    <li><p>#{termsofuse_t_12}</p></li>\n                    <li><p>#{termsofuse_t_13}</p></li>\n                </ol>\n            </li>\n        </ol>\n    </div>\n</div>";
+  var html$1H = "<div class=\"about\">\n    <div>#{about_text}</div>\n\n\n    <div class=\"overhide\">\n        <div class=\"about__contacts\">\n            <div>\n                <small>#{about_channel}</small><br>\n                @lampa_channel\n            </div>\n\n            <div>\n                <small>#{about_group}</small><br>\n                @lampa_group\n            </div>\n\n            <div>\n                <small>#{about_version}</small><br>\n                <span class=\"version_app\"></span>\n            </div>\n\n            <div class=\"hide platform_android\">\n                <small>#{about_version} Android APK</small><br>\n                <span class=\"version_android\"></span>\n            </div>\n\n            <div>\n                <small>Hash</small><br>\n                <span>129847962e66867eeba1ba1b8416edbc</span>\n            </div>\n\n            <div>\n                <small>Builded</small><br>\n                <span>2026-11-29 10:50</span>\n            </div>\n        </div>\n    </div>\n\n    <div class=\"about__rules\">\n        <h3>#{termsofuse_t_01}</h3>\n\n        <p>#{termsofuse_t_02}</p>\n\n        <ol>\n            <li>\n                <h6>#{termsofuse_t_03}</h6>\n\n                <ol>\n                    <li><p>#{termsofuse_t_04}</p></li>\n\n                    <li><p>#{termsofuse_t_05}</p></li>\n\n                    <li><p>#{termsofuse_t_06}</p></li>\n\n                    <li><p>#{termsofuse_t_07}</p></li>\n                </ol>\n                \n            </li>\n\n            <li>\n                <h6>#{termsofuse_t_08}</h6>\n\n                <ol>\n                    <li><p>#{termsofuse_t_09}</p></li>\n                    <li><p>#{termsofuse_t_10}</p></li>\n                </ol>\n            </li>\n\n            <li>\n                <h6>#{termsofuse_t_11}</h6>\n\n                <ol>\n                    <li><p>#{termsofuse_t_12}</p></li>\n                    <li><p>#{termsofuse_t_13}</p></li>\n                </ol>\n            </li>\n        </ol>\n    </div>\n</div>";
 
   var html$1G = "<div class=\"error\">\n    <div class=\"error__ico\"></div>\n    <div class=\"error__body\">\n        <div class=\"error__title\">{title}</div>\n        <div class=\"error__text\">{text}</div>\n    </div>\n</div>";
 
@@ -6997,10 +6997,10 @@
   };
 
   var lifecycleEvents = Subscribe$2();
-  var restoring$1 = false;
+  var restoring$2 = false;
   var deferred = [];
   function whenRestored(call) {
-    if (restoring$1) deferred.push(call);else call();
+    if (restoring$2) deferred.push(call);else call();
   } // AVPlay forbids further calls until restoreAsync has invoked a callback.
 
   function lifecycle(av, doc, onError, getUrl) {
@@ -7019,7 +7019,7 @@
     }
 
     function release() {
-      restoring$1 = false;
+      restoring$2 = false;
       var calls = deferred;
       deferred = [];
       calls.forEach(function (call) {
@@ -7074,7 +7074,7 @@
     }
 
     function hide() {
-      if (disposed || restoring$1 || phase !== 'active') return;
+      if (disposed || restoring$2 || phase !== 'active') return;
 
       try {
         var state = av.getState();
@@ -7109,9 +7109,9 @@
     }
 
     function show() {
-      if (disposed || restoring$1 || phase !== 'suspended') return;
+      if (disposed || restoring$2 || phase !== 'suspended') return;
       phase = 'restoring';
-      restoring$1 = true;
+      restoring$2 = true;
       report('restore-start', {
         state: saved.state,
         positionMs: saved.positionMs
@@ -7175,7 +7175,7 @@
     doc.addEventListener('visibilitychange', visibility);
     return {
       blocked: function blocked() {
-        return restoring$1 || phase === 'suspended' || phase === 'resuming';
+        return restoring$2 || phase === 'suspended' || phase === 'resuming';
       },
       position: function position() {
         return saved ? saved.positionMs / 1000 : 0;
@@ -14091,6 +14091,41 @@
     }
   }
   /**
+   * Корзина очищенной истории в CUB: «Очистить историю» не удаляет историю сразу, её можно вернуть в течение trash.days дней
+   * @return {Promise} - {history — просмотров, bookmarks — закладок «История», expires — до какого времени (мс), days}
+   */
+
+
+  function trash() {
+    return Api$1.load('history/trash').then(function (result) {
+      return result.trash || {};
+    });
+  }
+  /**
+   * Вернуть очищенную историю: просмотры и закладки «История». Закладки приходят из bookmarks/changelog
+   * @return {Promise} - {restored — просмотров, bookmarks — закладок}
+   */
+
+
+  function restore$1() {
+    // большая история возвращается дольше обычных 8 секунд
+    return Api$1.load('history/restore', {
+      timeout: 30000
+    }, {}).then(function (result) {
+      return new Promise(function (resolve) {
+        update$d(function () {
+          // Оповещаем другие устройства и перерисовываем открытые экраны
+          Socket.send('bookmarks', {});
+          Lampa.Listener.send('state:changed', {
+            target: 'favorite',
+            reason: 'read'
+          });
+          resolve(result);
+        });
+      });
+    });
+  }
+  /**
    * Получить закладки по типу
    * @param {object} params - {type}
    * @return {array} - [card, ...]
@@ -14250,6 +14285,8 @@
     push: push$7,
     update: update$d,
     clear: clear$d,
+    trash: trash,
+    restore: restore$1,
     get: get$e,
     all: all$4,
     sync: sync$1,
@@ -26894,7 +26931,7 @@
 
   var _normalization;
   var suspended = null;
-  var restoring = false;
+  var restoring$1 = false;
   var reattached = false;
   var click_nums = 0;
   var click_timer;
@@ -27062,7 +27099,7 @@
 
 
     _video.addEventListener('timeupdate', function () {
-      if (rewind_position == 0 && !_video.rewind && !restoring && !suspended) listener$9.send('timeupdate', {
+      if (rewind_position == 0 && !_video.rewind && !restoring$1 && !suspended) listener$9.send('timeupdate', {
         duration: _video.duration,
         current: _video.currentTime
       });
@@ -27687,7 +27724,7 @@
   function destroy$b(savemeta, keepPip) {
     subsview(false);
     suspended = null;
-    restoring = false;
+    restoring$1 = false;
     reattached = false;
     need_scale = false;
     paused.addClass('hide');
@@ -27748,7 +27785,7 @@
     if (!suspended) return;
     var time = suspended.time;
     suspended = null;
-    restoring = true;
+    restoring$1 = true;
     reattached = true;
     var guard; // после attach позиция 0, hls.js сам перематывает на time, ждем этой перемотки
 
@@ -27757,7 +27794,7 @@
 
       _video.removeEventListener('seeked', done);
 
-      restoring = false;
+      restoring$1 = false;
       loader(false);
       if (!_video.paused) _video.pause();
       console.log('Player', 'resumed at', _video.currentTime);
@@ -61502,6 +61539,14 @@
     fav_clear_title: 'Очистить историю',
     fav_clear_confirm: 'История просмотров будет очищена. Очистить историю просмотров?',
     fav_clear_descr: 'Удалить все карточки из истории',
+    fav_clear_restore: 'Восстановить историю можно в течение {days} дней.',
+    fav_restore_title: 'Восстановить историю',
+    fav_restore_descr: 'Вернуть историю, очищенную за последние {days} дней',
+    fav_restore_confirm: 'Вернуть очищенную историю просмотров? Восстановить можно до {date}.',
+    fav_restore_done: 'История восстановлена',
+    fav_restore_empty: 'Нет очищенной истории за последние {days} дней',
+    fav_restore_account: 'Восстановление истории доступно с аккаунтом CUB',
+    fav_restore_error: 'Не удалось восстановить историю. Попробуйте позже',
     fav_clear_label_title: 'Очистить метки',
     fav_clear_label_descr: 'Очистить метки о просмотрах',
     fav_clear_time_title: 'Очистить тайм-коды',
@@ -62785,6 +62830,14 @@
     fav_clear_title: 'Clear the history',
     fav_clear_confirm: 'Your watch history will be cleared. Clear watch history?',
     fav_clear_descr: 'Delete all cards from history',
+    fav_clear_restore: 'You can restore it within {days} days.',
+    fav_restore_title: 'Restore history',
+    fav_restore_descr: 'Bring back history cleared in the last {days} days',
+    fav_restore_confirm: 'Restore the cleared watch history? Available until {date}.',
+    fav_restore_done: 'History restored',
+    fav_restore_empty: 'No history cleared in the last {days} days',
+    fav_restore_account: 'Restoring history requires a CUB account',
+    fav_restore_error: 'Could not restore history. Try again later',
     fav_clear_label_title: 'Clear labels',
     fav_clear_label_descr: 'Clear View Tags',
     fav_clear_time_title: 'Clear Timecodes',
@@ -66671,7 +66724,10 @@
     open: open
   };
 
-  var component$1 = 'data';
+  var component$1 = 'data'; // Сколько дней CUB хранит очищенную историю (Defined.history_trash в CUB) — для текста до запроса к серверу
+
+  var TRASH_DAYS = 30;
+  var restoring = false;
   var icon$1 = "<svg width=\"37\" height=\"38\" viewBox=\"0 0 37 38\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path d=\"M5.60156 1.565H25.6104L33.7051 10.4361C34.2934 11.0809 34.6191 11.9226 34.6191 12.7955V32.1959C34.6191 34.1289 33.0521 35.6959 31.1191 35.6959H5.60156C3.66857 35.6959 2.10156 34.1289 2.10156 32.1959V5.065C2.10156 3.13201 3.66856 1.565 5.60156 1.565Z\" stroke=\"white\" stroke-width=\"3\"/>\n    <rect x=\"10.7227\" y=\"24.4752\" width=\"15.2754\" height=\"11.2209\" rx=\"1.5\" stroke=\"white\" stroke-width=\"3\"/>\n</svg>";
 
   function init$c() {
@@ -66738,13 +66794,16 @@
         var close = function close() {
           Modal.close();
           Controller.toggle('settings_component');
-        }; // С синхронизацией CUB очищается и история просмотров на сервере (bookmarks/clear группы history)
+        }; // С синхронизацией CUB очищается и история просмотров на сервере (bookmarks/clear группы history).
+        // В CUB она уходит в корзину — её можно вернуть кнопкой «Восстановить историю» ниже
 
 
+        var text = Lang.translate('fav_clear_confirm');
+        if (permit.sync) text += ' ' + Lang.translate('fav_clear_restore').replace('{days}', TRASH_DAYS);
         Modal.open({
           title: '',
           align: 'center',
-          html: $('<div class="about"></div>').text(Lang.translate('fav_clear_confirm')),
+          html: $('<div class="about"></div>').text(text),
           buttons: [{
             name: Lang.translate('settings_param_no'),
             onSelect: close
@@ -66762,6 +66821,17 @@
           onBack: close
         });
       }
+    });
+    SettingsApi.addParam({
+      component: component$1,
+      param: {
+        type: 'button'
+      },
+      field: {
+        name: Lampa.Lang.translate('fav_restore_title'),
+        description: Lampa.Lang.translate('fav_restore_descr').replace('{days}', TRASH_DAYS)
+      },
+      onChange: restoreHistory
     });
     SettingsApi.addParam({
       component: component$1,
@@ -66794,6 +66864,55 @@
         });
       }
     });
+  }
+  /**
+   * «Восстановить историю»: что лежит в корзине CUB → подтверждение → history/restore.
+   * Без аккаунта с синхронизацией история очищается только локально, вернуть её нечем
+   */
+
+
+  function restoreHistory() {
+    var close = function close() {
+      Modal.close();
+      Controller.toggle('settings_component');
+    };
+
+    var fail = function fail() {
+      restoring = false;
+      Noty.show(Lang.translate('fav_restore_error'));
+    };
+
+    if (!permit.sync) return Noty.show(Lang.translate('fav_restore_account')); // повторное нажатие OK, пока ждём ответ
+
+    if (restoring) return;
+    restoring = true;
+    Bookmarks$1.trash().then(function (trash) {
+      restoring = false;
+      if (!trash.history && !trash.bookmarks) return Noty.show(Lang.translate('fav_restore_empty').replace('{days}', trash.days || TRASH_DAYS));
+      Modal.open({
+        title: '',
+        align: 'center',
+        html: $('<div class="about"></div>').text(Lang.translate('fav_restore_confirm').replace('{date}', Utils$1.parseTime(trash.expires).full)),
+        buttons: [{
+          name: Lang.translate('settings_param_no'),
+          onSelect: close
+        }, {
+          name: Lang.translate('settings_param_yes'),
+          onSelect: function onSelect() {
+            close();
+            restoring = true;
+            Bookmarks$1.restore().then(function () {
+              restoring = false;
+              Bell.push({
+                icon: '<svg><use xlink:href="#sprite-favorite"></use></svg>',
+                text: Lang.translate('fav_restore_done')
+              });
+            })["catch"](fail);
+          }
+        }],
+        onBack: close
+      });
+    })["catch"](fail);
   }
 
   var DataBase = {
@@ -68064,8 +68183,8 @@
     console.log('App', 'is PWA:', Utils$1.isPWA());
     console.log('App', 'platform:', Storage.get('platform', 'noname'));
     console.log('App', 'version:', object$2.app_version);
-    console.log('App', 'build date:', '2026-11-27 11:09');
-    console.log('App', 'hash', '2fb82388c1b4be8e78983e731b200fc3');
+    console.log('App', 'build date:', '2026-11-29 10:50');
+    console.log('App', 'hash', '129847962e66867eeba1ba1b8416edbc');
     console.log('App', 'location:', location.href); // Записываем uid
 
     if (!Storage.get('lampa_uid', '')) Storage.set('lampa_uid', Utils$1.uid()); // Ренедрим лампу
