@@ -1545,4 +1545,7 @@ export default {
     friends_recommend_reason_repeat: 'a primit deja această recomandare în ultimele 30 de zile',
     friends_recommend_reason_not_friend: 'nu se află în lista de prieteni',
     friends_count: 'prieten|prieteni',
+    content_rows_order: 'Ordinea canalelor de pe ecranul principal',
+    content_rows_order_empty: 'Deschideți mai întâi ecranul principal pentru a vedea canalele',
+    content_rows_order_saved: 'Ordinea canalelor a fost salvată',
 }

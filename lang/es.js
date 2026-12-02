@@ -1551,4 +1551,7 @@ export default {
     friends_recommend_reason_repeat: 'ya recibió esta recomendación en los últimos 30 días',
     friends_recommend_reason_not_friend: 'no está en tus amigos',
     friends_count: 'amigo|amigos',
+    content_rows_order: 'Orden de los canales de la pantalla principal',
+    content_rows_order_empty: 'Primero abre la pantalla principal para ver sus canales',
+    content_rows_order_saved: 'Orden de los canales guardado',
 }

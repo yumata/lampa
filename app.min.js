@@ -2888,8 +2888,8 @@
   var object$2 = {
     author: 'Yumata',
     github: 'https://github.com/yumata/lampa-source',
-    css_version: '3.4.8',
-    app_version: '3.4.9',
+    css_version: '3.5.0',
+    app_version: '3.5.0',
     cub_site: 'cub.best',
     apk_link_download: 'https://github.com/lampa-app/LAMPA/releases/download/v1.12.3/app-lite-release.apk'
   };
@@ -3411,7 +3411,7 @@
 
   var html$1I = "<div class=\"files\">\n    <div class=\"files__left\">\n        <div class=\"full-start__poster selector\">\n            <img src=\"{img}\" class=\"full-start__img\" />\n        </div>\n\n        <div class=\"files__info\">\n            <div class=\"files__title\">{title}</div>\n            <div class=\"files__title-original\">{original_title}</div>\n        </div>\n    </div>\n    <div class=\"files__body\">\n        \n    </div>\n</div>";
 
-  var html$1H = "<div class=\"about\">\n    <div>#{about_text}</div>\n\n\n    <div class=\"overhide\">\n        <div class=\"about__contacts\">\n            <div>\n                <small>#{about_channel}</small><br>\n                @lampa_channel\n            </div>\n\n            <div>\n                <small>#{about_group}</small><br>\n                @lampa_group\n            </div>\n\n            <div>\n                <small>#{about_version}</small><br>\n                <span class=\"version_app\"></span>\n            </div>\n\n            <div class=\"hide platform_android\">\n                <small>#{about_version} Android APK</small><br>\n                <span class=\"version_android\"></span>\n            </div>\n\n            <div>\n                <small>Hash</small><br>\n                <span>c94cc14fc1c81c58f6da85ee03e197ea</span>\n            </div>\n\n            <div>\n                <small>Builded</small><br>\n                <span>2026-11-30 12:10</span>\n            </div>\n        </div>\n    </div>\n\n    <div class=\"about__rules\">\n        <h3>#{termsofuse_t_01}</h3>\n\n        <p>#{termsofuse_t_02}</p>\n\n        <ol>\n            <li>\n                <h6>#{termsofuse_t_03}</h6>\n\n                <ol>\n                    <li><p>#{termsofuse_t_04}</p></li>\n\n                    <li><p>#{termsofuse_t_05}</p></li>\n\n                    <li><p>#{termsofuse_t_06}</p></li>\n\n                    <li><p>#{termsofuse_t_07}</p></li>\n                </ol>\n                \n            </li>\n\n            <li>\n                <h6>#{termsofuse_t_08}</h6>\n\n                <ol>\n                    <li><p>#{termsofuse_t_09}</p></li>\n                    <li><p>#{termsofuse_t_10}</p></li>\n                </ol>\n            </li>\n\n            <li>\n                <h6>#{termsofuse_t_11}</h6>\n\n                <ol>\n                    <li><p>#{termsofuse_t_12}</p></li>\n                    <li><p>#{termsofuse_t_13}</p></li>\n                </ol>\n            </li>\n        </ol>\n    </div>\n</div>";
+  var html$1H = "<div class=\"about\">\n    <div>#{about_text}</div>\n\n\n    <div class=\"overhide\">\n        <div class=\"about__contacts\">\n            <div>\n                <small>#{about_channel}</small><br>\n                @lampa_channel\n            </div>\n\n            <div>\n                <small>#{about_group}</small><br>\n                @lampa_group\n            </div>\n\n            <div>\n                <small>#{about_version}</small><br>\n                <span class=\"version_app\"></span>\n            </div>\n\n            <div class=\"hide platform_android\">\n                <small>#{about_version} Android APK</small><br>\n                <span class=\"version_android\"></span>\n            </div>\n\n            <div>\n                <small>Hash</small><br>\n                <span>2b6863359663686d2b1e5b3381578609</span>\n            </div>\n\n            <div>\n                <small>Builded</small><br>\n                <span>2026-12-02 13:10</span>\n            </div>\n        </div>\n    </div>\n\n    <div class=\"about__rules\">\n        <h3>#{termsofuse_t_01}</h3>\n\n        <p>#{termsofuse_t_02}</p>\n\n        <ol>\n            <li>\n                <h6>#{termsofuse_t_03}</h6>\n\n                <ol>\n                    <li><p>#{termsofuse_t_04}</p></li>\n\n                    <li><p>#{termsofuse_t_05}</p></li>\n\n                    <li><p>#{termsofuse_t_06}</p></li>\n\n                    <li><p>#{termsofuse_t_07}</p></li>\n                </ol>\n                \n            </li>\n\n            <li>\n                <h6>#{termsofuse_t_08}</h6>\n\n                <ol>\n                    <li><p>#{termsofuse_t_09}</p></li>\n                    <li><p>#{termsofuse_t_10}</p></li>\n                </ol>\n            </li>\n\n            <li>\n                <h6>#{termsofuse_t_11}</h6>\n\n                <ol>\n                    <li><p>#{termsofuse_t_12}</p></li>\n                    <li><p>#{termsofuse_t_13}</p></li>\n                </ol>\n            </li>\n        </ol>\n    </div>\n</div>";
 
   var html$1G = "<div class=\"error\">\n    <div class=\"error__ico\"></div>\n    <div class=\"error__body\">\n        <div class=\"error__title\">{title}</div>\n        <div class=\"error__text\">{text}</div>\n    </div>\n</div>";
 
@@ -8779,7 +8779,7 @@
   function setSubtitles(su) {
     if (!su) return;
     subs = su;
-    Html.elem('subs').toggleClass('hide', false);
+    Html.elem('subs').toggleClass('hide', !subs.length);
   }
   /**
    * Установить аудиодорожки
@@ -14666,7 +14666,7 @@
    */
 
 
-  function merge(history, extra) {
+  function merge$1(history, extra) {
     var result = Object.assign({}, history);
     if (!extra || !extra.length) return result;
     var dated = extra.filter(function (e) {
@@ -14820,7 +14820,7 @@
     seasons: seasons$3,
     progress: progress,
     fromTimeline: fromTimeline,
-    merge: merge,
+    merge: merge$1,
     next: next$1,
     days: days,
     ranges: ranges,
@@ -15584,8 +15584,148 @@
     }
   };
 
+  /**
+   * Order of the rows of a screen, chosen by the user.
+   *
+   * Every row of the main screen has a name: rows from ContentRows get their row name,
+   * sources name their own rows with ContentRows.named(). Unnamed rows (genres, keywords,
+   * persons) keep their positions.
+   */
+
+  /**
+   * Inserts every name of `reference` that `result` lacks right after the nearest name
+   * before it in `reference` that `result` has (or at the start).
+   * @param {string[]} result
+   * @param {string[]} reference
+   * @returns {string[]}
+   */
+  function place(result, reference) {
+    result = result.slice();
+    reference.forEach(function (name, i) {
+      if (result.indexOf(name) >= 0) return;
+      var pos = 0;
+
+      for (var j = i - 1; j >= 0; j--) {
+        var k = result.indexOf(reference[j]);
+
+        if (k >= 0) {
+          pos = k + 1;
+          break;
+        }
+      }
+
+      result.splice(pos, 0, name);
+    });
+    return result;
+  }
+  /**
+   * Saved order applied to the rows of a screen. A row the user has not placed yet
+   * (a new extension, a row that was empty before) keeps its default neighbour.
+   * @param {string[]} defaults - names in the default order
+   * @param {string[]} order - saved names
+   * @returns {string[]}
+   */
+
+
+  function orderNames(defaults, order) {
+    var known = (order || []).filter(function (name, i, all) {
+      return defaults.indexOf(name) >= 0 && all.indexOf(name) == i;
+    });
+    return place(known, defaults);
+  }
+  /**
+   * Named rows of a screen in their current order, each name once.
+   * @param {Array} calls
+   * @returns {{name:string, title:string}[]}
+   */
+
+
+  function rowsOf(calls) {
+    var rows = [];
+    var seen = {};
+    calls.forEach(function (item) {
+      var name = item && item.row_name;
+      if (!name || seen[name]) return;
+      seen[name] = true;
+      rows.push({
+        name: name,
+        title: String(item.row_title || name)
+      });
+    });
+    return rows;
+  }
+  /**
+   * Reorders the named rows of `calls` in place and removes the hidden ones.
+   * Unnamed rows keep their positions; a row with several lines moves with all of them.
+   * @param {Array} calls
+   * @param {{order?:string[], hidden?:string[]}} settings
+   * @returns {Array}
+   */
+
+
+  function arrange(calls) {
+    var settings = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : {};
+    var hidden = settings.hidden || [];
+    var names = orderNames(rowsOf(calls).map(function (row) {
+      return row.name;
+    }), settings.order);
+    var groups = {};
+    calls.forEach(function (item) {
+      if (item && item.row_name) (groups[item.row_name] = groups[item.row_name] || []).push(item);
+    });
+    var ordered = [];
+    names.forEach(function (name) {
+      if (hidden.indexOf(name) == -1) ordered = ordered.concat(groups[name]);
+    });
+    var result = [];
+    calls.forEach(function (item) {
+      if (item && item.row_name) {
+        if (ordered.length) result.push(ordered.shift());
+      } else result.push(item);
+    });
+    calls.length = 0;
+    result.forEach(function (item) {
+      return calls.push(item);
+    });
+    return calls;
+  }
+  /**
+   * Settings after the editor: the edited list, plus rows the editor did not show
+   * (absent from the last screen) kept next to their old neighbours.
+   * @param {{order?:string[], hidden?:string[]}} previous
+   * @param {string[]} edited - names in the edited order
+   * @param {string[]} off - names turned off in the editor
+   * @returns {{order:string[], hidden:string[]}}
+   */
+
+
+  function merge() {
+    var previous = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : {};
+    var edited = arguments.length > 1 ? arguments[1] : undefined;
+    var off = arguments.length > 2 ? arguments[2] : undefined;
+    return {
+      order: place(edited, previous.order || []),
+      hidden: off.concat((previous.hidden || []).filter(function (name) {
+        return edited.indexOf(name) == -1 && off.indexOf(name) == -1;
+      }))
+    };
+  }
+
+  var Order = {
+    place: place,
+    orderNames: orderNames,
+    rowsOf: rowsOf,
+    arrange: arrange,
+    merge: merge
+  };
+
   var rows$1 = [];
-  var component$p = 'content_rows';
+  var component$p = 'content_rows'; // Main screen row order, per account profile on this device: {profile: {order, hidden}}
+
+  var order_key = 'content_rows_main_order'; // Rows of the last main screen in their default order, for the editor
+
+  var known_key = 'content_rows_main_known';
+  var order_changed = false;
 
   function init$1f() {
     SettingsApi.addComponent({
@@ -15596,11 +15736,29 @@
     });
     Lampa.Settings.listener.follow('open', function (e) {
       if (e.name == 'main') settings$1();
+    }); // Rebuild the main screen with the new order once the settings are closed
+
+    Lampa.Settings.listener.follow('close', function () {
+      if (!order_changed) return;
+      order_changed = false;
+      var active = Lampa.Activity.active();
+      if (active && active.component == 'main') Lampa.Activity.refresh();
     });
   }
 
   function settings$1() {
     SettingsApi.removeParams(component$p);
+    SettingsApi.addParam({
+      component: component$p,
+      param: {
+        name: 'content_rows_main_order_edit',
+        type: 'button'
+      },
+      field: {
+        name: Lang.translate('content_rows_order')
+      },
+      onChange: editor
+    });
     rows$1.filter(function (r) {
       return r.name;
     }).forEach(function (row) {
@@ -15616,6 +15774,119 @@
           name: row.title || Lang.translate('extensions_no_name')
         }
       });
+    });
+  }
+  /**
+   * Profile the main screen order belongs to: the account profile, or `default` without an account
+   */
+
+
+  function profile$1() {
+    var id = permit.access && permit.profile.id;
+    return id ? 'profile_' + id : 'default';
+  }
+
+  function orderStore() {
+    var all = Storage.get(order_key, '{}');
+    return all && _typeof(all) == 'object' && !Arrays.isArray(all) ? all : {};
+  }
+
+  function orderSettings(key) {
+    var value = orderStore()[key];
+    return value && _typeof(value) == 'object' ? value : {};
+  }
+
+  function knownRows() {
+    var known = Storage.get(known_key, '[]');
+    return Arrays.isArray(known) ? known : [];
+  }
+  /**
+   * Applies the user's order to the main screen and remembers its rows for the editor
+   */
+
+
+  function applyOrder(calls) {
+    var found = Order.rowsOf(calls);
+    if (found.length && JSON.stringify(found) !== JSON.stringify(knownRows())) Storage.set(known_key, found);
+    Order.arrange(calls, orderSettings(profile$1()));
+  }
+
+  var icon_up = "<svg width=\"22\" height=\"14\" viewBox=\"0 0 22 14\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path d=\"M2 12L11 3L20 12\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\"/>\n</svg>";
+  var icon_down = "<svg width=\"22\" height=\"14\" viewBox=\"0 0 22 14\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path d=\"M2 2L11 11L20 2\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\"/>\n</svg>";
+  var icon_toggle = "<svg width=\"26\" height=\"26\" viewBox=\"0 0 26 26\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n    <rect x=\"1.89111\" y=\"1.78369\" width=\"21.793\" height=\"21.793\" rx=\"3.5\" stroke=\"currentColor\" stroke-width=\"3\"/>\n    <path d=\"M7.44873 12.9658L10.8179 16.3349L18.1269 9.02588\" stroke=\"currentColor\" stroke-width=\"3\" class=\"dot\" opacity=\"0\" stroke-linecap=\"round\"/>\n</svg>";
+  /**
+   * Editor of the main screen order, like the menu editor: up, down and show/hide for every row
+   */
+
+  function editor() {
+    var known = knownRows();
+    if (!known.length) return Noty.show(Lang.translate('content_rows_order_empty'));
+    var key = profile$1();
+    var current = orderSettings(key);
+    var titles = {};
+    var hidden = (current.hidden || []).slice();
+    var list = $('<div class="menu-edit-list"></div>');
+    known.forEach(function (row) {
+      return titles[row.name] = row.title;
+    });
+    Order.orderNames(known.map(function (row) {
+      return row.name;
+    }), current.order).forEach(function (name) {
+      var item = $("<div class=\"menu-edit-list__item\">\n            <div class=\"menu-edit-list__title\" style=\"padding-left: 0.5em\"></div>\n            <div class=\"menu-edit-list__move move-up selector\">".concat(icon_up, "</div>\n            <div class=\"menu-edit-list__move move-down selector\">").concat(icon_down, "</div>\n            <div class=\"menu-edit-list__toggle toggle selector\">").concat(icon_toggle, "</div>\n        </div>"));
+
+      var paint = function paint() {
+        var off = hidden.indexOf(name) >= 0;
+        item.find('.dot').attr('opacity', off ? 0 : 1);
+        item.css('opacity', off ? 0.5 : 1);
+      };
+
+      item.attr('data-row', name);
+      item.find('.menu-edit-list__title').text(titles[name] || name);
+      item.find('.move-up').on('hover:enter', function () {
+        var prev = item.prev();
+        if (prev.length) item.insertBefore(prev);
+      });
+      item.find('.move-down').on('hover:enter', function () {
+        var next = item.next();
+        if (next.length) item.insertAfter(next);
+      });
+      item.find('.toggle').on('hover:enter', function () {
+        var i = hidden.indexOf(name);
+        if (i >= 0) hidden.splice(i, 1);else hidden.push(name);
+        paint();
+      });
+      paint();
+      list.append(item);
+    });
+    Modal.open({
+      title: Lang.translate('content_rows_order'),
+      html: list,
+      size: 'small',
+      scroll_to_center: true,
+      onBack: function onBack() {
+        var edited = [];
+        list.find('.menu-edit-list__item').each(function () {
+          edited.push($(this).attr('data-row'));
+        });
+        var next = Order.merge(current, edited, hidden.filter(function (name) {
+          return edited.indexOf(name) >= 0;
+        }));
+        var prev = {
+          order: current.order || [],
+          hidden: current.hidden || []
+        };
+        Modal.close();
+
+        if (JSON.stringify(next) !== JSON.stringify(prev)) {
+          var all = orderStore();
+          all[key] = next;
+          Storage.set(order_key, all);
+          order_changed = true;
+          Noty.show(Lang.translate('content_rows_order_saved'));
+        }
+
+        Controller.toggle('settings_component');
+      }
     });
   }
 
@@ -15656,24 +15927,63 @@
       if (Arrays.isArray(result)) {
         result.forEach(function (callback, i) {
           if (typeof callback == 'function') {
-            Arrays.insert(calls, (row.index || 0) + i, callback);
+            Arrays.insert(calls, (row.index || 0) + i, tag(callback, row));
           } else if (Arrays.isObject(callback)) {
-            Arrays.insert(calls, (row.index || 0) + i, callback);
+            Arrays.insert(calls, (row.index || 0) + i, tag(callback, row));
           }
         });
       } else if (Arrays.isObject(result)) {
-        Arrays.insert(calls, row.index || 0, result);
+        Arrays.insert(calls, row.index || 0, tag(result, row));
       } else if (typeof result == 'function') {
-        Arrays.insert(calls, row.index || 0, result);
+        Arrays.insert(calls, row.index || 0, tag(result, row));
       }
     });
+
+    if (screen == 'main') {
+      try {
+        applyOrder(calls);
+      } catch (e) {
+        console.error('ContentRows', 'order error:', e.message);
+      }
+    }
+  }
+  /**
+   * Marks a line of the screen with the name of its row, so the user can reorder rows
+   */
+
+
+  function tag(item, row) {
+    if (row.name && item && !item.row_name) {
+      item.row_name = row.name;
+      item.row_title = row.title || row.name;
+    }
+
+    return item;
+  }
+  /**
+   * Names a row of a source, so the user can reorder it on the screen
+   * @param {string} name - unique row name
+   * @param {string} title - title shown in the editor
+   * @param {function} call - row loader
+   * @returns {function}
+   */
+
+
+  function named(name, title, call) {
+    if (call) {
+      call.row_name = name;
+      call.row_title = title;
+    }
+
+    return call;
   }
 
   var ContentRows = {
     init: init$1f,
     add: add$d,
     remove: remove$4,
-    call: call$1
+    call: call$1,
+    named: named
   };
 
   /**
@@ -17950,7 +18260,11 @@
       }, call, {
         life: day$1 * 7
       });
-    }];
+    }] // Names let the user reorder these rows on the main screen.
+    ;
+    [['tmdb_now_watch', 'title_now_watch'], ['tmdb_trend_day', 'title_trend_day'], ['tmdb_trend_week', 'title_trend_week'], ['tmdb_upcoming', 'title_upcoming'], ['tmdb_popular_movie', 'title_popular_movie'], ['tmdb_popular_tv', 'title_popular_tv'], ['tmdb_top_movie', 'title_top_movie'], ['tmdb_top_tv', 'title_top_tv']].forEach(function (row, i) {
+      return ContentRows.named(row[0], Lang.translate(row[1]), parts_data[i]);
+    });
     ContentRows.call('main', params, parts_data);
     var start_shuffle = parts_data.length + 2;
     Arrays.insert(parts_data, 0, Api.partKeywords(parts_data, 'movie', start_shuffle));
@@ -39640,6 +39954,7 @@
       PlayerVideo.destroy(true);
       work.flow_switched = e.url;
       work.url = e.url;
+      PlayerPanel.setSubs([]);
       PlayerVideo.url(Torserver.toPlayUrl(e.url), true);
       Timeline.resetContinue();
     });
@@ -39827,12 +40142,83 @@
     });
   }
   /**
+   * VidHub /play: позиция в секундах. 0 не шлём, чтобы плеер не сбрасывал свой resume.
+   * https://vidhub.okaapps.com/3rd-party-app-integration/
+   */
+
+
+  function vidhubResumeSeconds(data) {
+    var tl = data && data.timeline;
+    if (!tl) return 0;
+    var time = Math.floor(Number(tl.time) || 0);
+    if (time > 1) return Math.min(time, 31536000);
+    var duration = Number(tl.duration) || 0;
+    var percent = Number(tl.percent) || 0;
+
+    if (duration > 0 && percent > 0) {
+      var ratio = percent > 1 ? percent / 100 : percent;
+      return Math.min(31536000, Math.floor(duration * ratio));
+    }
+
+    return 0;
+  }
+
+  function vidhubPlayUrl(data) {
+    var query = 'url=' + encodeURIComponent(Torserver.toPlayUrl(data.url));
+    var position = vidhubResumeSeconds(data);
+    if (position > 0) query += '&position=' + position;
+    var filename = Utils$1.clearHtmlTags(data.path || data.title || '').trim();
+    if (filename) query += '&filename=' + encodeURIComponent(filename);
+    var sub = data.subtitles && data.subtitles[0] && data.subtitles[0].url;
+    if (sub) query += '&sub=' + encodeURIComponent(String(sub).replace('&preload', '&play'));
+    return 'open-vidhub://x-callback-url/play?' + query + '&x-source=Lampa';
+  }
+  /**
+   * SenPlayer /play: position в секундах (6.1.0+), name и sub (5.9.0+).
+   * 0 не шлём, чтобы плеер не сбрасывал свой resume.
+   * https://docs.qq.com/markdown/DQWJpWUpRRnRNRnF4
+   */
+
+
+  function senplayerResumeSeconds(data) {
+    var tl = data && data.timeline;
+    if (!tl) return 0;
+    var time = Math.floor(Number(tl.time) || 0);
+    if (time > 1) return time;
+    var duration = Number(tl.duration) || 0;
+    var percent = Number(tl.percent) || 0;
+
+    if (duration > 0 && percent > 0) {
+      var ratio = percent > 1 ? percent / 100 : percent;
+      return Math.floor(duration * ratio);
+    }
+
+    return 0;
+  }
+
+  function senplayerPlayUrl(data) {
+    var scheme = Platform.is('apple_tv') ? 'SenPlayer' : 'senplayer';
+    var query = 'url=' + encodeURIComponent(Torserver.toPlayUrl(data.url));
+    var position = senplayerResumeSeconds(data);
+    if (position > 0) query += '&position=' + position;
+    var raw = Utils$1.clearHtmlTags(data.path || data.title || '').trim();
+    var name = raw.split('/').pop();
+    if (name) query += '&name=' + encodeURIComponent(name);
+    var sub = data.subtitles && data.subtitles[0] && data.subtitles[0].url;
+    if (sub) query += '&sub=' + encodeURIComponent(String(sub).replace('&preload', '&play'));
+    return scheme + '://x-callback-url/play?' + query;
+  }
+  /**
    * Получить ссылку на внешний плеер
    */
 
 
   function externalPlayer(player_need, data, players, infuseCallbacks) {
-    var player = Storage.field(player_need);
+    var player = Storage.field(player_need); // /open не принимает position. /play — один ролик, секунды из Timeline.
+
+    if (player == 'vidhub') return vidhubPlayUrl(data); // Шаблон ниже передаёт только url. position, name и sub собираются здесь.
+
+    if (player == 'senplayer') return senplayerPlayUrl(data);
     var url = encodeURIComponent(Torserver.toPlayUrl(data.url));
 
     var _url = encodeURI(Torserver.toPlayUrl(data.url));
@@ -39936,7 +40322,7 @@
         nplayer: 'nplayer-${furl}',
         infuse: 'infuse://x-callback-url/play?url=${url}',
         senplayer: 'senplayer://x-callback-url/play?url=${url}',
-        vidhub: 'open-vidhub://x-callback-url/open?&url=${url}',
+        vidhub: 'open-vidhub://x-callback-url/play?url=${url}',
         svplayer: 'svplayer://x-callback-url/stream?url=${url}',
         tracyplayer: 'tracy://open?url=${url}'
       }, null, function () {
@@ -39951,6 +40337,7 @@
         iina: 'iina://weblink?url=${url}',
         nplayer: 'nplayer-${_url}',
         infuse: 'infuse://x-callback-url/play?url=${url}',
+        vidhub: 'open-vidhub://x-callback-url/play?url=${url}',
         senplayer: 'senplayer://x-callback-url/play?url=${url}'
       }, null, launchInner);
     } else if (Platform.is('apple_tv')) {
@@ -39961,7 +40348,7 @@
         vlc: 'vlc-x-callback://x-callback-url/stream?url=${url}',
         infuse: "infuse://x-callback-url/play?x-success=".concat(apple_tv_client, "://infuseDidFinish&x-error=").concat(apple_tv_client, "://infuseDidFail&url=${url}&playlist=${playlist}"),
         senplayer: 'SenPlayer://x-callback-url/play?url=${url}',
-        vidhub: 'open-vidhub://x-callback-url/open?url=${url}',
+        vidhub: 'open-vidhub://x-callback-url/play?url=${url}',
         svplayer: 'svplayer://x-callback-url/stream?url=${url}',
         tracyplayer: 'tracy://open?url=${url}',
         tvospro: 'lampa://video?player=tvospro&src=${url}&playlist=${playlist}&segments=${segments}',
@@ -43115,7 +43502,11 @@
     }, function (call) {
       if (permit.child) return call();
       trailers('added', call);
-    }];
+    }] // Names let the user reorder these rows on the main screen.
+    ;
+    [['cub_now_watch', Lang.translate('title_now_watch')], ['cub_latest', Lang.translate('title_latest')], ['cub_fire', Lang.translate('title_fire')], ['cub_high_quality', Lang.translate('title_in_high_quality')], ['cub_top100_movie', Lang.translate('title_top_100') + ' - ' + Lang.translate('menu_movies')], ['cub_top100_tv', Lang.translate('title_top_100') + ' - ' + Lang.translate('menu_tv')], ['cub_trailers', Lang.translate('title_trailers') + ' - ' + Lang.translate('title_new')]].forEach(function (row, i) {
+      return ContentRows.named(row[0], row[1], parts_data[i]);
+    });
     ContentRows.call('main', params, parts_data);
     var start_shuffle = parts_data.length + 1;
     if (!permit.child_small) Arrays.insert(parts_data, 0, Api.partPersons(parts_data, parts_limit, 'movie', start_shuffle));
@@ -58963,6 +59354,7 @@
         'inner': '#{settings_param_player_inner}',
         'iina': 'IINA',
         'infuse': 'Infuse',
+        'vidhub': 'Vidhub',
         'mpv': 'MPV',
         'nplayer': 'nPlayer',
         'senplayer': 'SenPlayer',
@@ -58972,6 +59364,7 @@
         'inner': '#{settings_param_player_inner}',
         'iina': 'IINA',
         'infuse': 'Infuse',
+        'vidhub': 'Vidhub',
         'mpv': 'MPV',
         'nplayer': 'nPlayer',
         'senplayer': 'SenPlayer',
@@ -58981,6 +59374,7 @@
         'inner': '#{settings_param_player_inner}',
         'iina': 'IINA',
         'infuse': 'Infuse',
+        'vidhub': 'Vidhub',
         'mpv': 'MPV',
         'nplayer': 'nPlayer',
         'senplayer': 'SenPlayer',
@@ -62059,7 +62453,10 @@
     friends_recommend_reason_disabled: 'не принимает советы',
     friends_recommend_reason_repeat: 'уже получал(а) этот совет за 30 дней',
     friends_recommend_reason_not_friend: 'не в друзьях',
-    friends_count: 'друг|друга|друзей'
+    friends_count: 'друг|друга|друзей',
+    content_rows_order: 'Порядок каналов на главной',
+    content_rows_order_empty: 'Сначала откройте главную, чтобы увидеть её каналы',
+    content_rows_order_saved: 'Порядок каналов сохранён'
   };
 
   var en = {
@@ -63506,7 +63903,10 @@
     friends_recommend_reason_disabled: 'does not accept recommendations',
     friends_recommend_reason_repeat: 'already got this recommendation in the last 30 days',
     friends_recommend_reason_not_friend: 'not in your friends',
-    friends_count: 'friend|friends'
+    friends_count: 'friend|friends',
+    content_rows_order: 'Main screen channel order',
+    content_rows_order_empty: 'Open the main screen first to see its channels',
+    content_rows_order_saved: 'Channel order saved'
   };
 
   var langs = {};
@@ -68187,8 +68587,8 @@
     console.log('App', 'is PWA:', Utils$1.isPWA());
     console.log('App', 'platform:', Storage.get('platform', 'noname'));
     console.log('App', 'version:', object$2.app_version);
-    console.log('App', 'build date:', '2026-11-30 12:10');
-    console.log('App', 'hash', 'c94cc14fc1c81c58f6da85ee03e197ea');
+    console.log('App', 'build date:', '2026-12-02 13:10');
+    console.log('App', 'hash', '2b6863359663686d2b1e5b3381578609');
     console.log('App', 'location:', location.href); // Записываем uid
 
     if (!Storage.get('lampa_uid', '')) Storage.set('lampa_uid', Utils$1.uid()); // Ренедрим лампу

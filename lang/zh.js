@@ -1496,4 +1496,7 @@ export default {
     friends_recommend_reason_repeat: '30 天内已收到过此推荐',
     friends_recommend_reason_not_friend: '不在好友中',
     friends_count: '位好友',
+    content_rows_order: '主屏幕频道顺序',
+    content_rows_order_empty: '请先打开主屏幕以查看其中的频道',
+    content_rows_order_saved: '频道顺序已保存',
 }

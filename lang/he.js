@@ -1447,4 +1447,7 @@ export default {
     friends_recommend_reason_repeat: 'כבר קיבל/ה המלצה זו ב־30 הימים האחרונים',
     friends_recommend_reason_not_friend: 'לא ברשימת החברים',
     friends_count: 'חבר|חברים',
+    content_rows_order: 'סדר הערוצים במסך הראשי',
+    content_rows_order_empty: 'פתחו קודם את המסך הראשי כדי לראות את הערוצים שלו',
+    content_rows_order_saved: 'סדר הערוצים נשמר',
 }

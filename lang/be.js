@@ -1561,4 +1561,7 @@ export default {
     friends_recommend_reason_repeat: 'ужо атрымліваў(ла) гэтую параду за 30 дзён',
     friends_recommend_reason_not_friend: 'не ў сябрах',
     friends_count: 'сябар|сябры|сяброў',
+    content_rows_order: 'Парадак каналаў на галоўнай',
+    content_rows_order_empty: 'Спачатку адкрыйце галоўную, каб убачыць яе каналы',
+    content_rows_order_saved: 'Парадак каналаў захаваны',
 }

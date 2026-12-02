@@ -1522,4 +1522,7 @@ export default {
     friends_recommend_reason_repeat: 'вже отримував(ла) цю пораду за 30 днів',
     friends_recommend_reason_not_friend: 'не в друзях',
     friends_count: 'друг|друга|друзів',
+    content_rows_order: 'Порядок каналів на головній',
+    content_rows_order_empty: 'Спершу відкрийте головну, щоб побачити її канали',
+    content_rows_order_saved: 'Порядок каналів збережено',
 }

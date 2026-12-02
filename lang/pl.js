@@ -1552,4 +1552,7 @@ export default {
     friends_recommend_reason_repeat: 'już dostał(a) to polecenie w ciągu 30 dni',
     friends_recommend_reason_not_friend: 'nie jest w znajomych',
     friends_count: 'znajomy|znajomych|znajomych',
+    content_rows_order: 'Kolejność kanałów na ekranie głównym',
+    content_rows_order_empty: 'Najpierw otwórz ekran główny, aby zobaczyć jego kanały',
+    content_rows_order_saved: 'Kolejność kanałów została zapisana',
 }

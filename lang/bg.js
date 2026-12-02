@@ -1547,4 +1547,7 @@ export default {
     friends_recommend_reason_repeat: 'вече е получил(а) тази препоръка през последните 30 дни',
     friends_recommend_reason_not_friend: 'не е в приятелите',
     friends_count: 'приятел|приятели',
+    content_rows_order: 'Ред на каналите на началния екран',
+    content_rows_order_empty: 'Първо отворете началния екран, за да видите каналите му',
+    content_rows_order_saved: 'Редът на каналите е запазен',
 }

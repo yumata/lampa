@@ -1555,4 +1555,7 @@ export default {
     friends_recommend_reason_repeat: 'toto doporučení už dostal(a) za posledních 30 dní',
     friends_recommend_reason_not_friend: 'není mezi přáteli',
     friends_count: 'přítel|přátelé|přátel',
+    content_rows_order: 'Pořadí kanálů na hlavní obrazovce',
+    content_rows_order_empty: 'Nejprve otevřete hlavní obrazovku, abyste viděli její kanály',
+    content_rows_order_saved: 'Pořadí kanálů bylo uloženo',
 };

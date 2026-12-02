@@ -1555,4 +1555,7 @@ export default {
     friends_recommend_reason_repeat: 'уже получал(а) этот совет за 30 дней',
     friends_recommend_reason_not_friend: 'не в друзьях',
     friends_count: 'друг|друга|друзей',
+    content_rows_order: 'Порядок каналов на главной',
+    content_rows_order_empty: 'Сначала откройте главную, чтобы увидеть её каналы',
+    content_rows_order_saved: 'Порядок каналов сохранён',
 }
