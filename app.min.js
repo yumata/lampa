@@ -2889,7 +2889,7 @@
     author: 'Yumata',
     github: 'https://github.com/yumata/lampa-source',
     css_version: '3.5.0',
-    app_version: '3.5.0',
+    app_version: '3.5.1',
     cub_site: 'cub.best',
     apk_link_download: 'https://github.com/lampa-app/LAMPA/releases/download/v1.12.3/app-lite-release.apk'
   };
@@ -3411,7 +3411,7 @@
 
   var html$1I = "<div class=\"files\">\n    <div class=\"files__left\">\n        <div class=\"full-start__poster selector\">\n            <img src=\"{img}\" class=\"full-start__img\" />\n        </div>\n\n        <div class=\"files__info\">\n            <div class=\"files__title\">{title}</div>\n            <div class=\"files__title-original\">{original_title}</div>\n        </div>\n    </div>\n    <div class=\"files__body\">\n        \n    </div>\n</div>";
 
-  var html$1H = "<div class=\"about\">\n    <div>#{about_text}</div>\n\n\n    <div class=\"overhide\">\n        <div class=\"about__contacts\">\n            <div>\n                <small>#{about_channel}</small><br>\n                @lampa_channel\n            </div>\n\n            <div>\n                <small>#{about_group}</small><br>\n                @lampa_group\n            </div>\n\n            <div>\n                <small>#{about_version}</small><br>\n                <span class=\"version_app\"></span>\n            </div>\n\n            <div class=\"hide platform_android\">\n                <small>#{about_version} Android APK</small><br>\n                <span class=\"version_android\"></span>\n            </div>\n\n            <div>\n                <small>Hash</small><br>\n                <span>2b6863359663686d2b1e5b3381578609</span>\n            </div>\n\n            <div>\n                <small>Builded</small><br>\n                <span>2026-12-02 13:10</span>\n            </div>\n        </div>\n    </div>\n\n    <div class=\"about__rules\">\n        <h3>#{termsofuse_t_01}</h3>\n\n        <p>#{termsofuse_t_02}</p>\n\n        <ol>\n            <li>\n                <h6>#{termsofuse_t_03}</h6>\n\n                <ol>\n                    <li><p>#{termsofuse_t_04}</p></li>\n\n                    <li><p>#{termsofuse_t_05}</p></li>\n\n                    <li><p>#{termsofuse_t_06}</p></li>\n\n                    <li><p>#{termsofuse_t_07}</p></li>\n                </ol>\n                \n            </li>\n\n            <li>\n                <h6>#{termsofuse_t_08}</h6>\n\n                <ol>\n                    <li><p>#{termsofuse_t_09}</p></li>\n                    <li><p>#{termsofuse_t_10}</p></li>\n                </ol>\n            </li>\n\n            <li>\n                <h6>#{termsofuse_t_11}</h6>\n\n                <ol>\n                    <li><p>#{termsofuse_t_12}</p></li>\n                    <li><p>#{termsofuse_t_13}</p></li>\n                </ol>\n            </li>\n        </ol>\n    </div>\n</div>";
+  var html$1H = "<div class=\"about\">\n    <div>#{about_text}</div>\n\n\n    <div class=\"overhide\">\n        <div class=\"about__contacts\">\n            <div>\n                <small>#{about_channel}</small><br>\n                @lampa_channel\n            </div>\n\n            <div>\n                <small>#{about_group}</small><br>\n                @lampa_group\n            </div>\n\n            <div>\n                <small>#{about_version}</small><br>\n                <span class=\"version_app\"></span>\n            </div>\n\n            <div class=\"hide platform_android\">\n                <small>#{about_version} Android APK</small><br>\n                <span class=\"version_android\"></span>\n            </div>\n\n            <div>\n                <small>Hash</small><br>\n                <span>a007d314de3dbee430096925b1d8e85b</span>\n            </div>\n\n            <div>\n                <small>Builded</small><br>\n                <span>2026-12-05 10:47</span>\n            </div>\n        </div>\n    </div>\n\n    <div class=\"about__rules\">\n        <h3>#{termsofuse_t_01}</h3>\n\n        <p>#{termsofuse_t_02}</p>\n\n        <ol>\n            <li>\n                <h6>#{termsofuse_t_03}</h6>\n\n                <ol>\n                    <li><p>#{termsofuse_t_04}</p></li>\n\n                    <li><p>#{termsofuse_t_05}</p></li>\n\n                    <li><p>#{termsofuse_t_06}</p></li>\n\n                    <li><p>#{termsofuse_t_07}</p></li>\n                </ol>\n                \n            </li>\n\n            <li>\n                <h6>#{termsofuse_t_08}</h6>\n\n                <ol>\n                    <li><p>#{termsofuse_t_09}</p></li>\n                    <li><p>#{termsofuse_t_10}</p></li>\n                </ol>\n            </li>\n\n            <li>\n                <h6>#{termsofuse_t_11}</h6>\n\n                <ol>\n                    <li><p>#{termsofuse_t_12}</p></li>\n                    <li><p>#{termsofuse_t_13}</p></li>\n                </ol>\n            </li>\n        </ol>\n    </div>\n</div>";
 
   var html$1G = "<div class=\"error\">\n    <div class=\"error__ico\"></div>\n    <div class=\"error__body\">\n        <div class=\"error__title\">{title}</div>\n        <div class=\"error__text\">{text}</div>\n    </div>\n</div>";
 
@@ -4330,7 +4330,7 @@
     pause: typeof VK_PAUSE !== 'undefined' ? VK_PAUSE : typeof KEYCODE_MEDIA_PAUSE !== 'undefined' ? KEYCODE_MEDIA_PAUSE : -1,
     play_pause: typeof VK_PLAY_PAUSE !== 'undefined' ? VK_PLAY_PAUSE : typeof KEYCODE_MEDIA_PLAY_PAUSE !== 'undefined' ? KEYCODE_MEDIA_PLAY_PAUSE : -1
   };
-  var enabled$3 = false;
+  var enabled$4 = false;
   var listener$m = Subscribe$2();
   var time$3 = 0;
   var lastdown = 0;
@@ -4338,9 +4338,9 @@
   var longpress;
 
   function toggle$e(new_status) {
-    enabled$3 = new_status;
+    enabled$4 = new_status;
     listener$m.send('toggle', {
-      status: enabled$3
+      status: enabled$4
     });
   }
 
@@ -4373,7 +4373,7 @@
     // иначе клавиша уходит в систему (Android WebView ищет фокус сам) и приложение «зависает», пока её не отпустить
 
     if (time$3 > Date.now() - 100) {
-      if (enabled$3 && !isEnter(keycode) && !(keycode == 122 || keycode == 123)) e.preventDefault();
+      if (enabled$4 && !isEnter(keycode) && !(keycode == 122 || keycode == 123)) e.preventDefault();
       return;
     }
 
@@ -4386,19 +4386,19 @@
   function keydownHandle(e, keycode) {
     listener$m.send('keydown', {
       code: keycode,
-      enabled: enabled$3,
+      enabled: enabled$4,
       event: e
     });
     if (e.defaultPrevented) return;
     if (isEnter(keycode)) return;
-    if (!enabled$3) return; //отключить все
+    if (!enabled$4) return; //отключить все
     //4 - Samsung orsay
 
     if (keycode == 37 || keycode == 4) {
       Sound$1.play('hover');
       listener$m.send('left', {
         code: keycode,
-        enabled: enabled$3,
+        enabled: enabled$4,
         event: e
       });
       Controller.move('left');
@@ -4409,7 +4409,7 @@
       Sound$1.play('hover');
       listener$m.send('up', {
         code: keycode,
-        enabled: enabled$3,
+        enabled: enabled$4,
         event: e
       });
       Controller.move('up');
@@ -4420,7 +4420,7 @@
       Sound$1.play('hover');
       listener$m.send('right', {
         code: keycode,
-        enabled: enabled$3,
+        enabled: enabled$4,
         event: e
       });
       Controller.move('right');
@@ -4432,7 +4432,7 @@
       Sound$1.play('hover');
       listener$m.send('down', {
         code: keycode,
-        enabled: enabled$3,
+        enabled: enabled$4,
         event: e
       });
       Controller.move('down');
@@ -4443,7 +4443,7 @@
       Sound$1.play('hover');
       listener$m.send('toup', {
         code: keycode,
-        enabled: enabled$3,
+        enabled: enabled$4,
         event: e
       });
       Controller.move('toup');
@@ -4454,7 +4454,7 @@
       Sound$1.play('hover');
       listener$m.send('todown', {
         code: keycode,
-        enabled: enabled$3,
+        enabled: enabled$4,
         event: e
       });
       Controller.move('todown');
@@ -4516,7 +4516,7 @@
       e.preventDefault();
       listener$m.send('back', {
         code: keycode,
-        enabled: enabled$3,
+        enabled: enabled$4,
         event: e
       });
       if (window.appready) Controller.back();
@@ -4549,7 +4549,7 @@
             longpress = true;
             listener$m.send('longdown', {
               code: lastdown,
-              enabled: enabled$3,
+              enabled: enabled$4,
               event: e
             });
             Controller["long"]();
@@ -4563,7 +4563,7 @@
       timer$c = null;
       listener$m.send('keyup', {
         code: keyCode(e),
-        enabled: enabled$3,
+        enabled: enabled$4,
         event: e
       });
 
@@ -4572,7 +4572,7 @@
           Sound$1.play('enter');
           listener$m.send('enter', {
             code: keyCode(e),
-            enabled: enabled$3,
+            enabled: enabled$4,
             event: e
           });
           Controller.enter();
@@ -15710,8 +15710,42 @@
       }))
     };
   }
+  /**
+   * Where a row that came after the screen was built goes among the parts of that screen.
+   * A part is a loader function until the screen takes it; then `part_taken` is set on it,
+   * and a loaded part is replaced by `{part_loaded: true, row_name}`.
+   * @param {Array} calls - parts of the screen
+   * @param {string[]} before - rows shown above the new one
+   * @param {string[]} after - rows shown below the new one
+   * @returns {{index:number, now:boolean}} index of the new parts; `now` when a part at or
+   *   after it is already taken, so the row must be loaded at once and put on the screen
+   */
+
+
+  function latePlace(calls, before, after) {
+    var index = -1;
+    calls.forEach(function (item, i) {
+      if (item && before.indexOf(item.row_name) >= 0) index = i + 1;
+    });
+
+    if (index < 0) {
+      index = calls.findIndex(function (item) {
+        return item && after.indexOf(item.row_name) >= 0;
+      });
+      if (index < 0) index = calls.length;
+    }
+
+    var now = calls.slice(index).some(function (item) {
+      return item && (item.part_loaded || item.part_taken);
+    });
+    return {
+      index: index,
+      now: now
+    };
+  }
 
   var Order = {
+    latePlace: latePlace,
     place: place,
     orderNames: orderNames,
     rowsOf: rowsOf,
@@ -15719,13 +15753,62 @@
     merge: merge
   };
 
+  /**
+   * Прогресс выполнения нескольких асинхронных задач
+   * @example
+   * let progress = new Progress()
+   * progress.append((done)=>{ // какая-то асинхронная задача
+   *     done(data) // по завершении вызываем done с результатом
+   * })
+   * progress.append([ // можно добавить массив задач одним вызовом
+   *     (done)=>{ // какая-то асинхронная задача
+   *        done(data) // по завершении вызываем done с результатом
+   *    },
+   *   (done)=>{ // какая-то асинхронная задача
+   *       done(data) // по завершении вызываем done с результатом
+   *  }
+   * ])
+   * progress.start((result)=>{ // запуск всех задач
+   *     console.log(result) // массив результатов всех задач
+   * })
+   */
+
+  function Progress() {
+    var works = [];
+    var result = [];
+    var loaded = 0;
+
+    this.append = function (call) {
+      if (Arrays.isArray(call)) works = works.concat(call);else if (typeof call == 'function') works.push(call);
+    };
+
+    this.start = function (complete) {
+      works.forEach(function (fun, i) {
+        try {
+          fun(function (data) {
+            result[i] = data;
+            loaded++;
+            if (loaded == works.length) complete(result);
+          });
+        } catch (e) {
+          console.warn('Progress', 'task error:', e.message, e.stack);
+          loaded++;
+          if (loaded == works.length) complete(result);
+        }
+      });
+    };
+  }
+
   var rows$1 = [];
   var component$p = 'content_rows'; // Main screen row order, per account profile on this device: {profile: {order, hidden}}
 
   var order_key = 'content_rows_main_order'; // Rows of the last main screen in their default order, for the editor
 
   var known_key = 'content_rows_main_known';
-  var order_changed = false;
+  var order_changed = false; // The main screen being shown: rows added after it was built are put on it.
+  // {params, calls, defaults, view, waiting}
+
+  var session$3 = null;
 
   function init$1f() {
     SettingsApi.addComponent({
@@ -15806,9 +15889,13 @@
 
 
   function applyOrder(calls) {
+    rememberKnown(calls);
+    Order.arrange(calls, orderSettings(profile$1()));
+  }
+
+  function rememberKnown(calls) {
     var found = Order.rowsOf(calls);
     if (found.length && JSON.stringify(found) !== JSON.stringify(knownRows())) Storage.set(known_key, found);
-    Order.arrange(calls, orderSettings(profile$1()));
   }
 
   var icon_up = "<svg width=\"22\" height=\"14\" viewBox=\"0 0 22 14\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path d=\"M2 12L11 3L20 12\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\"/>\n</svg>";
@@ -15898,6 +15985,8 @@
         if (!row.name || !row.title) {
           console.warn('Content row must have name and title', row);
         }
+
+        if (session$3) late(row);
       }
     } else {
       console.warn('Content row must be an object with a call function', row);
@@ -15912,40 +16001,145 @@
     }
   }
 
+  function onScreen(row, screen) {
+    return row.screen ? Arrays.isArray(row.screen) ? row.screen.indexOf(screen) >= 0 : row.screen == screen : false;
+  }
+
+  function enabled$3(row) {
+    return Storage.get(component$p + '_' + (row.name || 'unknown'), 'true');
+  }
+  /**
+   * Lines of a row for a screen, each marked with the row name
+   */
+
+
+  function linesOf(row, params, screen) {
+    var result = row.call(params, screen);
+    var list = Arrays.isArray(result) ? result : [result];
+    return list.filter(function (item) {
+      return typeof item == 'function' || Arrays.isObject(item);
+    }).map(function (item) {
+      return tag(item, row);
+    });
+  }
+
   function call$1(screen, params, calls) {
     var stop = ['genres', 'keywords'];
     if (stop.find(function (a) {
       return params[a];
     })) return;
     rows$1.filter(function (row) {
-      return row.screen ? Arrays.isArray(row.screen) ? row.screen.indexOf(screen) >= 0 : row.screen == screen : false;
-    }).filter(function (row) {
-      return Storage.get(component$p + '_' + (row.name || 'unknown'), 'true');
-    }).forEach(function (row) {
-      var result = row.call(params, screen);
-
-      if (Arrays.isArray(result)) {
-        result.forEach(function (callback, i) {
-          if (typeof callback == 'function') {
-            Arrays.insert(calls, (row.index || 0) + i, tag(callback, row));
-          } else if (Arrays.isObject(callback)) {
-            Arrays.insert(calls, (row.index || 0) + i, tag(callback, row));
-          }
-        });
-      } else if (Arrays.isObject(result)) {
-        Arrays.insert(calls, row.index || 0, tag(result, row));
-      } else if (typeof result == 'function') {
-        Arrays.insert(calls, row.index || 0, tag(result, row));
-      }
+      return onScreen(row, screen);
+    }).filter(enabled$3).forEach(function (row) {
+      linesOf(row, params, screen).forEach(function (line, i) {
+        Arrays.insert(calls, (row.index || 0) + i, line);
+      });
     });
 
     if (screen == 'main') {
+      session$3 = {
+        params: params,
+        calls: calls,
+        defaults: calls.map(function (item) {
+          return {
+            row_name: item && item.row_name,
+            row_title: item && item.row_title
+          };
+        }),
+        view: null,
+        waiting: []
+      };
+
       try {
         applyOrder(calls);
       } catch (e) {
         console.error('ContentRows', 'order error:', e.message);
       }
     }
+  }
+  /**
+   * A row added after the main screen was built (an extension that loaded late) joins it
+   * in its place: a row still waiting below the screen is loaded with the next parts,
+   * otherwise it is loaded now and its lines are put between the lines already shown.
+   */
+
+
+  function late(row) {
+    if (!onScreen(row, 'main') || !enabled$3(row)) return;
+    var current = session$3;
+    var lines = [];
+
+    try {
+      lines = linesOf(row, current.params, 'main');
+    } catch (e) {
+      console.error('ContentRows', 'late row error:', e.message);
+    }
+
+    if (!lines.length) return;
+    lines.forEach(function (line, i) {
+      Arrays.insert(current.defaults, Math.min((row.index || 0) + i, current.defaults.length), {
+        row_name: line.row_name,
+        row_title: line.row_title
+      });
+    });
+    rememberKnown(current.defaults);
+    var settings = orderSettings(profile$1());
+    var hidden = settings.hidden || [];
+    if (row.name && hidden.indexOf(row.name) >= 0) return;
+    var names = Order.orderNames(Order.rowsOf(current.defaults).map(function (item) {
+      return item.name;
+    }), settings.order).filter(function (name) {
+      return hidden.indexOf(name) == -1;
+    });
+    var at = row.name ? names.indexOf(row.name) : -1;
+    var before = at >= 0 ? names.slice(0, at) : [];
+    var after = at >= 0 ? names.slice(at + 1) : [];
+    var place = Order.latePlace(current.calls, before, after);
+
+    if (!place.now) {
+      lines.forEach(function (line, i) {
+        line.row_late = true;
+        Arrays.insert(current.calls, place.index + i, line);
+      });
+      return;
+    }
+
+    var progress = new Progress();
+    progress.append(lines.map(function (line) {
+      return typeof line == 'function' ? line : function (done) {
+        return done(line);
+      };
+    }));
+    progress.start(function (result) {
+      var data = [];
+      result.forEach(function (item, i) {
+        if (item && _typeof(item) == 'object' && item.results && item.results.length) {
+          if (lines[i].row_name) item.row_name = lines[i].row_name;
+          data.push(item);
+        }
+      });
+      if (!data.length || session$3 !== current) return;
+      if (current.view) current.view(data, after);else current.waiting.push([data, after]);
+    });
+  }
+  /**
+   * The main screen built from these params is shown: late rows go to `view(lines, after)`,
+   * where `after` are the names of the rows the lines go above
+   */
+
+
+  function attach$1(params, view) {
+    if (!session$3 || session$3.params !== params) return;
+    session$3.view = view;
+    var waiting = session$3.waiting;
+    session$3.waiting = [];
+    waiting.forEach(function (args) {
+      return view(args[0], args[1]);
+    });
+  }
+
+  function detach$1(params) {
+    if (session$3 && session$3.params === params) session$3 = null;
   }
   /**
    * Marks a line of the screen with the name of its row, so the user can reorder rows
@@ -15983,7 +16177,9 @@
     add: add$d,
     remove: remove$4,
     call: call$1,
-    named: named
+    named: named,
+    attach: attach$1,
+    detach: detach$1
   };
 
   /**
@@ -23971,27 +24167,44 @@
         title: Lang.translate('player_normalization'),
         separator: true
       });
+      var preset = Storage.get('player_normalization_preset', 'normal');
       items.push({
-        title: Lang.translate('player_normalization_power_title'),
-        subtitle: Lang.translate('player_normalization_step_' + Storage.get('player_normalization_power', 'hight')),
-        method: 'normalization_power'
+        title: Lang.translate('player_normalization_preset_title'),
+        subtitle: Lang.translate('player_normalization_preset_' + preset),
+        method: 'normalization_preset'
       });
-      items.push({
-        title: Lang.translate('player_normalization_smooth_title'),
-        subtitle: Lang.translate('player_normalization_step_' + Storage.get('player_normalization_smooth', 'medium')),
-        method: 'normalization_smooth'
-      });
-      items.push({
-        title: Lang.translate('player_normalization_type_title'),
-        subtitle: Lang.translate('player_normalization_type_' + Storage.get('player_normalization_type', 'all')),
-        method: 'normalization_type'
-      });
+
+      if (preset == 'voice' || preset == 'loud') {
+        items.push({
+          title: Lang.translate('player_normalization_' + preset + '_title'),
+          subtitle: Lang.translate('player_normalization_step_' + Storage.get('player_normalization_' + preset, 'medium')),
+          method: 'normalization_strength'
+        });
+      } else {
+        items.push({
+          title: Lang.translate('player_normalization_power_title'),
+          subtitle: Lang.translate('player_normalization_step_' + Storage.get('player_normalization_power', 'hight')),
+          method: 'normalization_power'
+        });
+        items.push({
+          title: Lang.translate('player_normalization_smooth_title'),
+          subtitle: Lang.translate('player_normalization_step_' + Storage.get('player_normalization_smooth', 'medium')),
+          method: 'normalization_smooth'
+        });
+        items.push({
+          title: Lang.translate('player_normalization_type_title'),
+          subtitle: Lang.translate('player_normalization_type_' + Storage.get('player_normalization_type', 'all')),
+          method: 'normalization_type'
+        });
+      }
     }
 
     if (last_action) {
-      items.find(function (a) {
+      // Пункта может не быть: после смены присета набор настроек нормализации другой
+      var last_item = items.find(function (a) {
         return a.method == last_action;
-      }).selected = true;
+      });
+      if (last_item) last_item.selected = true;
     }
 
     Select.show({
@@ -24005,6 +24218,8 @@
         if (a.method == 'normalization_power') selectNormalizationStep('power', 'hight');
         if (a.method == 'normalization_smooth') selectNormalizationStep('smooth', 'medium');
         if (a.method == 'normalization_type') selectNormalizationType();
+        if (a.method == 'normalization_preset') selectNormalizationPreset();
+        if (a.method == 'normalization_strength') selectNormalizationStrength();
         if (a.method == 'segments') selectSegments();
         if (a.method == 'subs') selectSubs();
 
@@ -24092,8 +24307,9 @@
             listener$j.send('subs', {
               type: a.name,
               value: b.value
-            });
-            selectSubs();
+            }); // Как «Назад»: onBack перерисует родителя. Новый show() положил бы его в стек поверх этого окна
+
+            Select.close();
           }
         });
       }
@@ -24139,7 +24355,7 @@
               type: a.name,
               value: b.value
             });
-            selectSegments();
+            Select.close();
           }
         });
       }
@@ -24172,7 +24388,71 @@
           type: 'type',
           value: a.value
         });
-        show$d();
+        Select.close();
+      }
+    });
+  }
+
+  function selectNormalizationPreset() {
+    var select = Storage.get('player_normalization_preset', 'normal');
+    var items = [{
+      title: Lang.translate('player_normalization_preset_normal'),
+      subtitle: Lang.translate('player_normalization_preset_normal_descr'),
+      value: 'normal',
+      selected: select == 'normal'
+    }, {
+      title: Lang.translate('player_normalization_preset_voice'),
+      subtitle: Lang.translate('player_normalization_preset_voice_descr'),
+      value: 'voice',
+      selected: select == 'voice'
+    }, {
+      title: Lang.translate('player_normalization_preset_loud'),
+      subtitle: Lang.translate('player_normalization_preset_loud_descr'),
+      value: 'loud',
+      selected: select == 'loud'
+    }];
+    Select.show({
+      title: Lang.translate('player_normalization_preset_title'),
+      items: items,
+      nohide: true,
+      onBack: show$d,
+      onSelect: function onSelect(a) {
+        Storage.set('player_normalization_preset', a.value);
+        listener$j.send('normalization', {
+          type: 'preset',
+          value: a.value
+        });
+        Select.close();
+      }
+    });
+  }
+  /**
+   * Сила текущего присета нормализации (voice / loud), хранится в player_normalization_{присет}
+   */
+
+
+  function selectNormalizationStrength() {
+    var preset = Storage.get('player_normalization_preset', 'normal');
+    var select = Storage.get('player_normalization_' + preset, 'medium');
+    var items = ['low', 'medium', 'hight'].map(function (value) {
+      return {
+        title: Lang.translate('player_normalization_step_' + value),
+        value: value,
+        selected: select == value
+      };
+    });
+    Select.show({
+      title: Lang.translate('player_normalization_' + preset + '_title'),
+      items: items,
+      nohide: true,
+      onBack: show$d,
+      onSelect: function onSelect(a) {
+        Storage.set('player_normalization_' + preset, a.value);
+        listener$j.send('normalization', {
+          type: preset,
+          value: a.value
+        });
+        Select.close();
       }
     });
   }
@@ -24207,7 +24487,7 @@
           type: type,
           value: a.value
         });
-        show$d();
+        Select.close();
       }
     });
   }
@@ -24338,7 +24618,7 @@
         listener$j.send('speed', {
           speed: a.value
         });
-        show$d();
+        Select.close();
       },
       onBack: show$d
     });
@@ -26092,7 +26372,330 @@
     var db = 20 * (Math.log(_float) / Math.log(10));
     db = Math.max(-48, Math.min(db, 0));
     return db;
+  } // Полоса речи для центра (M): три peaking-фильтра дают почти ровный провал 300–3500 Гц,
+  // бас (<150 Гц) и верх (>6 кГц) почти не трогаются. k — доля от силы подавления.
+
+
+  var voice_bands = [{
+    freq: 400,
+    q: 1.4,
+    k: 1
+  }, {
+    freq: 1000,
+    q: 1.4,
+    k: 0.85
+  }, {
+    freq: 2500,
+    q: 1.4,
+    k: 1
+  }]; // cut — усиление фильтров (дБ), side — во сколько раз поднять стороны (S)
+
+  var voice_steps = {
+    low: {
+      cut: -4,
+      side: 1.25
+    },
+    medium: {
+      cut: -7,
+      side: 1.5
+    },
+    hight: {
+      cut: -11,
+      side: 1.8
+    }
+  };
+
+  function gainNode(value) {
+    var node = context.createGain();
+    node.gain.value = value;
+    return node;
   }
+  /**
+   * Подавление голосов на стерео (mid/side).
+   * M = (L+R)/2 — центр, где голоса и закадровый перевод; S = (L-R)/2 — то, что разнесено по сторонам.
+   * M приглушаем только в полосе речи, S поднимаем, собираем обратно: L' = M'+S', R' = M'-S'.
+   */
+
+
+  function VoiceChain() {
+    var nodes = [];
+
+    function add(node) {
+      nodes.push(node);
+      return node;
+    } // Вход сводим в стерео: 5.1 — по правилам speakers (центр поровну в L и R), моно — L = R
+
+
+    var input = add(gainNode(1));
+
+    try {
+      input.channelCount = 2;
+      input.channelCountMode = 'explicit';
+      input.channelInterpretation = 'speakers';
+    } catch (e) {}
+
+    var splitter = add(context.createChannelSplitter(2));
+    var merger = add(context.createChannelMerger(2));
+    var mid = add(gainNode(0.5));
+    var side = add(gainNode(0.5));
+    var invert_r = add(gainNode(-1));
+    var invert_s = add(gainNode(-1));
+    var out_l = add(gainNode(1));
+    var out_r = add(gainNode(1)); // На очень старых движках AudioParam обрезался до 0..1 — без отрицательного усиления mid/side не собрать
+
+    if (invert_r.gain.value !== -1) throw new Error('negative gain not supported');
+    var filters = voice_bands.map(function (band) {
+      var filter = add(context.createBiquadFilter());
+
+      try {
+        filter.type = 'peaking';
+      } catch (e) {} // Старый webkitAudioContext: тип фильтра — числовая константа
+
+
+      if (filter.type !== 'peaking') {
+        if (typeof filter.PEAKING == 'number') filter.type = filter.PEAKING;else throw new Error('peaking filter not supported');
+      }
+
+      filter.frequency.value = band.freq;
+      filter.Q.value = band.q;
+      filter.gain.value = 0;
+      return filter;
+    });
+    input.connect(splitter); // M = 0.5 * (L + R)
+
+    splitter.connect(mid, 0);
+    splitter.connect(mid, 1); // S = 0.5 * (L - R)
+
+    splitter.connect(side, 0);
+    splitter.connect(invert_r, 1);
+    invert_r.connect(side);
+    var last = mid;
+    filters.forEach(function (filter) {
+      last.connect(filter);
+      last = filter;
+    }); // L' = M' + S', R' = M' - S'
+
+    last.connect(out_l);
+    last.connect(out_r);
+    side.connect(out_l);
+    side.connect(invert_s);
+    invert_s.connect(out_r);
+    out_l.connect(merger, 0, 0);
+    out_r.connect(merger, 0, 1); // Ограничитель: поднятые стороны не должны хрипеть на громких сценах.
+    // Компрессор по спецификации всегда добавляет makeup gain — он зависит только от параметров
+    // (одно ядро в Chrome / Firefox / Safari). При этих параметрах это +1.2 дБ ко всему звуку даже без сжатия
+    // (замерено), и пик снова уходит за 0 дБ — поэтому после ограничителя убираем его обратно (trim = -1.2 дБ).
+    // Поменяли параметры ограничителя — перемерь makeup и поправь trim.
+
+    var output = merger;
+
+    if (typeof context.createDynamicsCompressor == 'function') {
+      var limiter = add(context.createDynamicsCompressor());
+      var trim = add(gainNode(0.871));
+      limiter.threshold.value = -3;
+      limiter.knee.value = 3;
+      limiter.ratio.value = 20;
+      limiter.attack.value = 0.003;
+      limiter.release.value = 0.25;
+      merger.connect(limiter);
+      limiter.connect(trim);
+      output = trim;
+    }
+
+    output.connect(context.destination); // Измеритель для полоски: M до фильтров и S после усиления. Сколько убрали из M — считаем по АЧХ фильтров,
+    // чтобы не держать третий анализатор. Анализатор без выхода всё равно обрабатывает звук (automatic pull)
+
+    var meter_mid = add(context.createAnalyser());
+    var meter_side = add(context.createAnalyser());
+    meter_mid.fftSize = 2048;
+    meter_side.fftSize = 2048;
+    mid.connect(meter_mid);
+    side.connect(meter_side);
+    var meter_hz = context.sampleRate / meter_mid.fftSize;
+    var meter_bins = meter_mid.frequencyBinCount;
+    var meter_start = Math.max(1, Math.round(250 / meter_hz));
+    var meter_end = Math.min(meter_bins - 1, Math.round(4000 / meter_hz));
+    var meter_size = meter_end - meter_start + 1;
+    var data_mid = new Float32Array(meter_bins);
+    var data_side = new Float32Array(meter_bins);
+    var band_freq = new Float32Array(meter_size);
+    var band_mag = new Float32Array(meter_size);
+    var band_phase = new Float32Array(meter_size);
+    var band_power = new Float32Array(meter_size); // |H(f)|² фильтров M — во сколько раз падает мощность
+
+    var side_power = 1; // во сколько раз поднята мощность S
+
+    var meter = {
+      down: 0,
+      up: 0
+    };
+
+    for (var i = 0; i < meter_size; i++) {
+      band_freq[i] = (meter_start + i) * meter_hz;
+    }
+
+    function response(step) {
+      var fallback = filters.some(function (filter) {
+        return typeof filter.getFrequencyResponse !== 'function';
+      });
+
+      for (var _i = 0; _i < meter_size; _i++) {
+        band_power[_i] = fallback ? Math.pow(10, step.cut / 10) : 1;
+      }
+
+      if (fallback) return;
+      filters.forEach(function (filter) {
+        filter.getFrequencyResponse(band_freq, band_mag, band_phase);
+
+        for (var _i2 = 0; _i2 < meter_size; _i2++) {
+          band_power[_i2] *= band_mag[_i2] * band_mag[_i2];
+        }
+      });
+    }
+
+    this.input = input;
+
+    this.strength = function (name) {
+      var step = voice_steps[name] || voice_steps.medium;
+      filters.forEach(function (filter, i) {
+        filter.gain.value = step.cut * voice_bands[i].k;
+      });
+      side.gain.value = 0.5 * step.side;
+      side_power = step.side * step.side;
+      response(step);
+    };
+    /**
+     * Насколько изменён звук в полосе речи относительно входа: down — доля, убранная из голоса (центра),
+     * up — доля, добавленная окружению (сторонам). Только голос — down на всю силу, только стороны — up, тишина — ноль.
+     */
+
+
+    this.meter = function () {
+      meter_mid.getFloatFrequencyData(data_mid);
+      meter_side.getFloatFrequencyData(data_side);
+      var mid_in = 0;
+      var mid_out = 0;
+      var side_out = 0;
+
+      for (var _i3 = 0; _i3 < meter_size; _i3++) {
+        var power = Math.pow(10, data_mid[meter_start + _i3] / 10);
+        mid_in += power;
+        mid_out += power * band_power[_i3];
+        side_out += Math.pow(10, data_side[meter_start + _i3] / 10);
+      }
+
+      var side_in = side_out / side_power;
+      var total = mid_in + side_in; // Тишина (ниже -100 дБ на полосу) — показывать нечего
+
+      if (!(total > 1e-10)) {
+        meter.down = 0;
+        meter.up = 0;
+      } else {
+        meter.down = 1 - Math.sqrt(Math.max(0, total - (mid_in - mid_out)) / total);
+        meter.up = Math.sqrt((total + (side_out - side_in)) / total) - 1;
+      }
+
+      return meter;
+    };
+
+    this.destroy = function () {
+      nodes.forEach(function (node) {
+        node.disconnect();
+      });
+    };
+  } // Порог выше уровня диалогов (в фильмах около -27..-24 дБ): сжимаются взрывы и громкая музыка.
+  // trim снимает встроенный makeup gain компрессора (замерено: +5.31 / +9.11 / +12.39 дБ) и оставляет
+  // звук ниже порога громче на 0 / +2 / +4 дБ. Поменяли threshold / ratio / knee — перемерь makeup и пересчитай trim.
+  // boost — сколько в итоге добавлено звуку ниже порога (дБ), для полоски.
+
+
+  var loud_steps = {
+    low: {
+      threshold: -24,
+      ratio: 2,
+      trim: 0.5426,
+      boost: 0
+    },
+    // -5.31 дБ
+    medium: {
+      threshold: -26,
+      ratio: 4,
+      trim: 0.4411,
+      boost: 2
+    },
+    // -7.11 дБ
+    hight: {
+      threshold: -28,
+      ratio: 10,
+      trim: 0.3806,
+      boost: 4
+    } // -8.39 дБ
+
+  };
+  /**
+   * Подавление громких звуков (ночной режим): компрессор + trim
+   */
+
+  function LoudChain() {
+    if (typeof context.createDynamicsCompressor !== 'function') throw new Error('compressor not supported');
+    var compressor = context.createDynamicsCompressor();
+    var trim = gainNode(1);
+    compressor.knee.value = 12;
+    compressor.attack.value = 0.005;
+    compressor.release.value = 0.4;
+    compressor.connect(trim);
+    trim.connect(context.destination);
+    var boost = 0;
+    var meter = {
+      down: 0,
+      up: 0
+    };
+    this.input = compressor;
+
+    this.strength = function (name) {
+      var step = loud_steps[name] || loud_steps.medium;
+      compressor.threshold.value = step.threshold;
+      compressor.ratio.value = step.ratio;
+      trim.gain.value = step.trim;
+      boost = step.boost;
+    };
+    /**
+     * Итоговое изменение громкости: сжатие компрессора (reduction, дБ, <= 0) плюс подъём тихого.
+     * reduction в старом webkit — AudioParam, в новых движках — число; нет его — показываем только подъём
+     */
+
+
+    this.meter = function () {
+      var reduction = compressor.reduction;
+      if (reduction && _typeof(reduction) == 'object') reduction = reduction.value;
+      reduction = parseFloat(reduction) || 0;
+      var gain = Math.pow(10, (reduction + boost) / 20);
+      meter.down = 1 - gain;
+      meter.up = gain - 1;
+      return meter;
+    };
+
+    this.destroy = function () {
+      compressor.disconnect();
+      trim.disconnect();
+    };
+  } // Присеты со своей цепочкой: как создать и где хранится сила
+
+
+  var presets = {
+    voice: {
+      create: function create() {
+        return new VoiceChain();
+      },
+      storage: 'player_normalization_voice'
+    },
+    loud: {
+      create: function create() {
+        return new LoudChain();
+      },
+      storage: 'player_normalization_loud'
+    }
+  };
 
   function Source(video) {
     var source = context.createMediaElementSource(video);
@@ -26154,10 +26757,86 @@
     analyser.connect(volume); //подключаем к выходу
 
     volume.connect(context.destination);
+    var preset = 'normal';
+    var chains = {}; // созданные цепочки присетов; null — не поддерживается
+
+    var chain = null; // активная цепочка, null — обычная нормализация
+
+    var step = '';
+    var bar_down = 0; // сглаженная полоска присета
+
+    var bar_up = 0;
+    /**
+     * Полоска справа: красная вниз от середины — звук убавлен, синяя вверх — прибавлен (доли 0..1 от половины высоты)
+     */
+
+    function drawBar(down, up) {
+      var half = draw_canvas.height / 2;
+      down = Math.min(1, Math.max(0, down));
+      up = Math.min(1, Math.max(0, up));
+      draw_context.clearRect(0, 0, draw_canvas.width, draw_canvas.height);
+      draw_context.fillStyle = 'rgba(251,91,91,1)';
+      draw_context.fillRect(0, half, draw_canvas.width, half * down);
+      draw_context.fillStyle = 'rgba(91,213,251,1)';
+      draw_context.fillRect(0, half - half * up, draw_canvas.width, half * up);
+    }
+    /**
+     * Переключить присет: обычная нормализация (volume → выход) или цепочка присета (volume → chain.input).
+     * Цепочка создаётся при первом включении и живёт до закрытия плеера.
+     */
+
+
+    function applyPreset(name) {
+      preset = name;
+      var config = presets[name];
+
+      if (config && typeof chains[name] == 'undefined') {
+        try {
+          chains[name] = config.create();
+        } catch (e) {
+          chains[name] = null;
+          console.log('Player', 'normalization ' + name + ' preset error:', e.message);
+        }
+      }
+
+      chain = config ? chains[name] : null;
+      step = '';
+      bar_down = 0;
+      bar_up = 0;
+      volume.disconnect();
+      draw_context.clearRect(0, 0, draw_canvas.width, draw_canvas.height);
+      volume.connect(chain ? chain.input : context.destination);
+    }
+
     $('body').append(draw_html);
 
     function update() {
       if (!destroy) requestAnimationFrame(update);
+      var preset_st = Storage.get('player_normalization_preset', 'normal');
+      if (preset_st !== preset) applyPreset(preset_st);
+
+      if (chain) {
+        var st_st = Storage.get(presets[preset].storage, 'medium');
+
+        if (st_st !== step) {
+          step = st_st;
+          chain.strength(st_st);
+        } // Обычная нормализация в режимах присетов выключена: она смотрит на полосу речи и убавляла бы весь звук
+        // (с голосами — вместе с окружением, с компрессором — сжимала бы дважды)
+
+
+        if (volume.gain.value !== 1) volume.gain.value = 1; // Анализ только когда полоска видна
+
+        if (display) {
+          var meter = chain.meter();
+          bar_down = smooth(bar_down, meter.down, 20);
+          bar_up = smooth(bar_up, meter.up, 20);
+          drawBar(bar_down, bar_up);
+        }
+
+        return;
+      }
+
       analyser.getByteFrequencyData(frequencyData);
       var rms_mid = calculateRMS(midFreqRange);
       var rms_high = calculateRMS(highFreqRange);
@@ -26171,17 +26850,7 @@
       analyser.gain_smooth = sm_st == 'none' ? gain : smooth(analyser.gain_smooth, gain, sm_st == 'hight' ? 45 : sm_st == 'medium' ? 20 : 5);
       var vol = pw_st == 'none' ? 1 : 1 + (analyser.gain_smooth - 1) * pw_am;
       volume.gain.value = tp_st == 'all' ? vol : tp_st == 'up' ? Math.max(1, vol) : Math.min(1, vol);
-
-      if (display) {
-        draw_context.clearRect(0, 0, draw_canvas.width, draw_canvas.height);
-        var down = Math.min(1, Math.max(0, 1 - volume.gain.value));
-        var up = Math.min(1, Math.max(0, volume.gain.value - 1));
-        var half = draw_canvas.height / 2;
-        draw_context.fillStyle = 'rgba(251,91,91,1)';
-        draw_context.fillRect(0, half, draw_canvas.width, half * down);
-        draw_context.fillStyle = 'rgba(91,213,251,1)';
-        draw_context.fillRect(0, half - half * up, draw_canvas.width, half * up);
-      }
+      if (display) drawBar(1 - volume.gain.value, volume.gain.value - 1);
     }
 
     update();
@@ -26195,6 +26864,13 @@
       volume.disconnect();
       analyser.disconnect();
       source.disconnect();
+
+      for (var name in chains) {
+        if (chains[name]) chains[name].destroy();
+      }
+
+      chains = {};
+      chain = null;
       destroy = true;
       draw_html.remove();
     };
@@ -43309,52 +43985,6 @@
     }
   }
 
-  /**
-   * Прогресс выполнения нескольких асинхронных задач
-   * @example
-   * let progress = new Progress()
-   * progress.append((done)=>{ // какая-то асинхронная задача
-   *     done(data) // по завершении вызываем done с результатом
-   * })
-   * progress.append([ // можно добавить массив задач одним вызовом
-   *     (done)=>{ // какая-то асинхронная задача
-   *        done(data) // по завершении вызываем done с результатом
-   *    },
-   *   (done)=>{ // какая-то асинхронная задача
-   *       done(data) // по завершении вызываем done с результатом
-   *  }
-   * ])
-   * progress.start((result)=>{ // запуск всех задач
-   *     console.log(result) // массив результатов всех задач
-   * })
-   */
-
-  function Progress() {
-    var works = [];
-    var result = [];
-    var loaded = 0;
-
-    this.append = function (call) {
-      if (Arrays.isArray(call)) works = works.concat(call);else if (typeof call == 'function') works.push(call);
-    };
-
-    this.start = function (complete) {
-      works.forEach(function (fun, i) {
-        try {
-          fun(function (data) {
-            result[i] = data;
-            loaded++;
-            if (loaded == works.length) complete(result);
-          });
-        } catch (e) {
-          console.warn('Progress', 'task error:', e.message, e.stack);
-          loaded++;
-          if (loaded == works.length) complete(result);
-        }
-      });
-    };
-  }
-
   var network$5 = new Request();
   var day = 60 * 24;
   var source$1 = 'cub';
@@ -44400,6 +45030,25 @@
       } else oncomplete(data);
     }, onerror);
   }
+  /**
+   * Shuffles the parts from `shift`. Rows added to the screen later (ContentRows, `row_late`)
+   * move the start, so the rows above it are not shuffled.
+   */
+
+
+  function shuffleParts(parts, shift) {
+    var start = shift;
+    var late = -1;
+
+    while (late !== 0) {
+      late = parts.slice(0, start).filter(function (p) {
+        return p && p.row_late;
+      }).length - (start - shift);
+      start += late;
+    }
+
+    Arrays.shuffleArrayFromIndex(parts, start);
+  }
 
   function partKeywords(parts, type) {
     var shift = arguments.length > 2 && arguments[2] !== undefined ? arguments[2] : 0;
@@ -44414,7 +45063,7 @@
       }).forEach(function (keyword) {
         parts.push(partKeyword(keyword, type, req_params));
       });
-      Arrays.shuffleArrayFromIndex(parts, shift);
+      shuffleParts(parts, shift);
     };
   }
 
@@ -44492,7 +45141,7 @@
 
           parts.push(event);
         });
-        Arrays.shuffleArrayFromIndex(parts, shift);
+        shuffleParts(parts, shift);
       }, call, {
         life: 60 * 24 * 3
       });
@@ -44510,20 +45159,30 @@
 
   function partNext(parts, parts_limit, partLoaded, partEmpty) {
     var pieces = parts.filter(function (p) {
-      return typeof p == 'function';
+      return typeof p == 'function' && !p.part_taken;
     }).slice(0, 0 + parts_limit);
 
     if (pieces.length) {
-      var progress = new Progress();
+      var progress = new Progress(); // Rows added later (ContentRows) need to know which parts the screen has taken
+
+      pieces.forEach(function (piece) {
+        return piece.part_taken = true;
+      });
       progress.append(pieces);
       progress.start(function (result) {
+        for (var i = 0; i < pieces.length; i++) {
+          var name = pieces[i].row_name; // The line keeps its row name, so a late row can be put next to it
+
+          if (name && result[i] && _typeof(result[i]) == 'object') result[i].row_name = name;
+          parts[parts.indexOf(pieces[i])] = {
+            part_loaded: true,
+            row_name: name
+          };
+        }
+
         var data = result.filter(function (r) {
           return r && r.results && r.results.length;
         });
-
-        for (var i = 0; i < pieces.length; i++) {
-          parts[parts.indexOf(pieces[i])] = false;
-        }
 
         if (data.length) {
           if (data.length < 3) {
@@ -44740,6 +45399,34 @@
         this.scroll.append(this.fragment);
         Layer.visible(this.scroll.render(true));
       }
+    },
+
+    /**
+     * Puts lines between the lines already shown: above the first line of a row named in
+     * `after`, or at the end. The focused line stays where it is on the screen.
+     */
+    onInsertLines: function onInsertLines(data, after) {
+      if (this.destroyed || !data || !data.length) return;
+      var index = this.items.findIndex(function (item) {
+        return item.data && after.indexOf(item.data.row_name) >= 0;
+      });
+      if (index < 0) index = this.items.length;
+      var reference = this.items[index];
+      var start = this.items.length;
+      this.fragment = document.createDocumentFragment();
+      data.forEach(this.emit.bind(this, 'createAndAppend'));
+      var added = this.items.splice(start);
+      if (!added.length) return;
+      this.items.splice.apply(this.items, [index, 0].concat(added));
+      var node = reference && reference.render(true);
+      if (node && node.parentNode) node.parentNode.insertBefore(this.fragment, node);else this.scroll.append(this.fragment);
+
+      if (start && index <= this.active) {
+        this.active += added.length;
+        this.scroll.immediate(this.items[this.active].render(true));
+      }
+
+      Layer.visible(this.scroll.render(true));
     },
     onResize: function onResize() {
       if (this.items[this.active]) this.scroll.update(this.items[this.active].render(true));
@@ -46852,6 +47539,17 @@
       onCreate: function onCreate() {
         var nextCall = Api.main(object, this.build.bind(this), this.empty.bind(this));
         if (typeof nextCall == 'function') next = nextCall;
+      },
+      onBuild: function onBuild() {
+        var _this = this;
+
+        // Rows of extensions that load after the screen was built join it in place
+        ContentRows.attach(object, function (data, after) {
+          return _this.emit('insertLines', data, after);
+        });
+      },
+      onDestroy: function onDestroy() {
+        ContentRows.detach(object);
       },
       onNext: function onNext(resolve, reject) {
         if (next) {
@@ -62021,6 +62719,15 @@
     player_normalization_type_all: 'Все',
     player_normalization_type_up: 'Только повышение',
     player_normalization_type_down: 'Только понижение',
+    player_normalization_preset_title: 'Режим',
+    player_normalization_preset_normal: 'Обычная',
+    player_normalization_preset_normal_descr: 'Выравнивает громкость: понижает громкие звуки и повышает тихие',
+    player_normalization_preset_voice: 'Заглушить голоса',
+    player_normalization_preset_voice_descr: 'Голоса и перевод тише, музыка и окружение громче. Работает на стерео, если голос сведён по центру',
+    player_normalization_voice_title: 'Сила подавления голоса',
+    player_normalization_preset_loud: 'Заглушить громкие звуки',
+    player_normalization_preset_loud_descr: 'Взрывы и громкая музыка тише, диалоги на прежнем уровне — для просмотра ночью',
+    player_normalization_loud_title: 'Сила подавления громких звуков',
     player_youtube_no_played: 'К сожалению, это видео не доступно в вашем регионе, возможно, оно было заблокировано или удалено.',
     player_youtube_start_play: 'Для начала проигрывания видео, нажмите кнопку "Плей"',
     player_youtube_no_support: 'Ваше устройство не поддерживает воспроизведение YouTube видео, проверьте интернет соединение.',
@@ -63663,6 +64370,15 @@
     player_normalization_type_all: 'All',
     player_normalization_type_up: 'Only Increase',
     player_normalization_type_down: 'Only Decrease',
+    player_normalization_preset_title: 'Mode',
+    player_normalization_preset_normal: 'Standard',
+    player_normalization_preset_normal_descr: 'Evens out the volume: lowers loud sounds and raises quiet ones',
+    player_normalization_preset_voice: 'Mute voices',
+    player_normalization_preset_voice_descr: 'Voices and voice-over are quieter, music and ambience are louder. Works on stereo when the voice is mixed to the center',
+    player_normalization_voice_title: 'Voice suppression strength',
+    player_normalization_preset_loud: 'Mute loud sounds',
+    player_normalization_preset_loud_descr: 'Explosions and loud music are quieter, dialogue stays the same — for watching at night',
+    player_normalization_loud_title: 'Loud sound suppression strength',
     storage_quota_exceeded: 'Storage quota exceeded. Clear cache and try again.',
     settings_cub_domain: 'Primary domain',
     title_ai_assistant: 'AI Assistant',
@@ -68587,8 +69303,8 @@
     console.log('App', 'is PWA:', Utils$1.isPWA());
     console.log('App', 'platform:', Storage.get('platform', 'noname'));
     console.log('App', 'version:', object$2.app_version);
-    console.log('App', 'build date:', '2026-12-02 13:10');
-    console.log('App', 'hash', '2b6863359663686d2b1e5b3381578609');
+    console.log('App', 'build date:', '2026-12-05 10:47');
+    console.log('App', 'hash', 'a007d314de3dbee430096925b1d8e85b');
     console.log('App', 'location:', location.href); // Записываем uid
 
     if (!Storage.get('lampa_uid', '')) Storage.set('lampa_uid', Utils$1.uid()); // Ренедрим лампу

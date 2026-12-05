@@ -1,8 +1,8 @@
 {
-    "app_version": "3.5.0",
+    "app_version": "3.5.1",
     "css_version": "3.5.0",
     "css_digital": 350,
-    "app_digital": 350,
-    "time": 1796209840465,
-    "hash": "2b6863359663686d2b1e5b3381578609"
+    "app_digital": 351,
+    "time": 1796460430881,
+    "hash": "a007d314de3dbee430096925b1d8e85b"
 }
