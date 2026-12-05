@@ -97,6 +97,13 @@ export default {
 
             lang_choice_title: 'Bienvenido',
             lang_choice_subtitle: 'Elige tu idioma',
-        }
+        },
+        vi: {
+            code: 'vi',
+            name: 'Tiếng Việt',
+
+            lang_choice_title: 'Chào mừng',
+            lang_choice_subtitle: 'Chọn ngôn ngữ của bạn',
+        },
     }
 }
