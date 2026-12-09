@@ -3411,7 +3411,7 @@
 
   var html$1I = "<div class=\"files\">\n    <div class=\"files__left\">\n        <div class=\"full-start__poster selector\">\n            <img src=\"{img}\" class=\"full-start__img\" />\n        </div>\n\n        <div class=\"files__info\">\n            <div class=\"files__title\">{title}</div>\n            <div class=\"files__title-original\">{original_title}</div>\n        </div>\n    </div>\n    <div class=\"files__body\">\n        \n    </div>\n</div>";
 
-  var html$1H = "<div class=\"about\">\n    <div>#{about_text}</div>\n\n\n    <div class=\"overhide\">\n        <div class=\"about__contacts\">\n            <div>\n                <small>#{about_channel}</small><br>\n                @lampa_channel\n            </div>\n\n            <div>\n                <small>#{about_group}</small><br>\n                @lampa_group\n            </div>\n\n            <div>\n                <small>#{about_version}</small><br>\n                <span class=\"version_app\"></span>\n            </div>\n\n            <div class=\"hide platform_android\">\n                <small>#{about_version} Android APK</small><br>\n                <span class=\"version_android\"></span>\n            </div>\n\n            <div>\n                <small>Hash</small><br>\n                <span>a007d314de3dbee430096925b1d8e85b</span>\n            </div>\n\n            <div>\n                <small>Builded</small><br>\n                <span>2026-12-05 10:47</span>\n            </div>\n        </div>\n    </div>\n\n    <div class=\"about__rules\">\n        <h3>#{termsofuse_t_01}</h3>\n\n        <p>#{termsofuse_t_02}</p>\n\n        <ol>\n            <li>\n                <h6>#{termsofuse_t_03}</h6>\n\n                <ol>\n                    <li><p>#{termsofuse_t_04}</p></li>\n\n                    <li><p>#{termsofuse_t_05}</p></li>\n\n                    <li><p>#{termsofuse_t_06}</p></li>\n\n                    <li><p>#{termsofuse_t_07}</p></li>\n                </ol>\n                \n            </li>\n\n            <li>\n                <h6>#{termsofuse_t_08}</h6>\n\n                <ol>\n                    <li><p>#{termsofuse_t_09}</p></li>\n                    <li><p>#{termsofuse_t_10}</p></li>\n                </ol>\n            </li>\n\n            <li>\n                <h6>#{termsofuse_t_11}</h6>\n\n                <ol>\n                    <li><p>#{termsofuse_t_12}</p></li>\n                    <li><p>#{termsofuse_t_13}</p></li>\n                </ol>\n            </li>\n        </ol>\n    </div>\n</div>";
+  var html$1H = "<div class=\"about\">\n    <div>#{about_text}</div>\n\n\n    <div class=\"overhide\">\n        <div class=\"about__contacts\">\n            <div>\n                <small>#{about_channel}</small><br>\n                @lampa_channel\n            </div>\n\n            <div>\n                <small>#{about_group}</small><br>\n                @lampa_group\n            </div>\n\n            <div>\n                <small>#{about_version}</small><br>\n                <span class=\"version_app\"></span>\n            </div>\n\n            <div class=\"hide platform_android\">\n                <small>#{about_version} Android APK</small><br>\n                <span class=\"version_android\"></span>\n            </div>\n\n            <div>\n                <small>Hash</small><br>\n                <span>16b64cd0932de8f1a1c82aa2051c84ca</span>\n            </div>\n\n            <div>\n                <small>Builded</small><br>\n                <span>2026-12-09 10:08</span>\n            </div>\n        </div>\n    </div>\n\n    <div class=\"about__rules\">\n        <h3>#{termsofuse_t_01}</h3>\n\n        <p>#{termsofuse_t_02}</p>\n\n        <ol>\n            <li>\n                <h6>#{termsofuse_t_03}</h6>\n\n                <ol>\n                    <li><p>#{termsofuse_t_04}</p></li>\n\n                    <li><p>#{termsofuse_t_05}</p></li>\n\n                    <li><p>#{termsofuse_t_06}</p></li>\n\n                    <li><p>#{termsofuse_t_07}</p></li>\n                </ol>\n                \n            </li>\n\n            <li>\n                <h6>#{termsofuse_t_08}</h6>\n\n                <ol>\n                    <li><p>#{termsofuse_t_09}</p></li>\n                    <li><p>#{termsofuse_t_10}</p></li>\n                </ol>\n            </li>\n\n            <li>\n                <h6>#{termsofuse_t_11}</h6>\n\n                <ol>\n                    <li><p>#{termsofuse_t_12}</p></li>\n                    <li><p>#{termsofuse_t_13}</p></li>\n                </ol>\n            </li>\n        </ol>\n    </div>\n</div>";
 
   var html$1G = "<div class=\"error\">\n    <div class=\"error__ico\"></div>\n    <div class=\"error__body\">\n        <div class=\"error__title\">{title}</div>\n        <div class=\"error__text\">{text}</div>\n    </div>\n</div>";
 
@@ -26363,9 +26363,22 @@
   };
 
   var context;
+  var frame_ms = 1000 / 60; // кадр, под который подобраны коэффициенты сглаживания
 
-  function smooth(a, b, s, c) {
-    return a + (b - a) * (s * 0.02);
+  var analyse_ms = 30; // анализ не чаще ~30 раз в секунду: БПФ в основном потоке, на слабой приставке это заметно
+
+  function now() {
+    return window.performance && performance.now ? performance.now() : Date.now();
+  }
+  /**
+   * Плавное приближение a к b. s*0.02 — доля пути за кадр 60 к/с (16.7 мс); dt — сколько прошло на самом деле.
+   * Считаем по времени, а не по кадрам: на слабой приставке (15–20 к/с) нормализация реагирует так же быстро, как на мощной
+   */
+
+
+  function smooth(a, b, s, dt) {
+    var part = Math.min(1, s * 0.02);
+    return a + (b - a) * (1 - Math.pow(1 - part, (dt || frame_ms) / frame_ms));
   }
 
   function toDb(_float) {
@@ -26720,8 +26733,10 @@
         analyser.fftSize = 2048;
         console.log('Player', 'normalization fftSize 2048');
       }
-    }
+    } // Сглаживание спектра применяется на каждый вызов: было 0.8 на кадр 60 к/с, вызовов теперь меньше — пересчитываем на тот же интервал
 
+
+    analyser.smoothingTimeConstant = Math.pow(0.8, analyse_ms / frame_ms);
     var frequencyData = new Uint8Array(analyser.frequencyBinCount);
     var midFreqRange = {
       start: 1300,
@@ -26766,19 +26781,44 @@
     var bar_down = 0; // сглаженная полоска присета
 
     var bar_up = 0;
+    var bar_down_px = 0; // нарисованная полоска в пикселях — без изменений не перерисовываем
+
+    var bar_up_px = 0;
+    var last_time = 0; // Усиление меняем плавно в аудиопотоке (setTargetAtTime): запись gain.value каждый кадр — ступенька,
+    // в Chrome с 66 версии без сглаживания, это слышно как треск («молния»), на медленной приставке ступеньки крупнее.
+    // В старых движках (нет baseLatency) .value сглаживается самим движком, а события автоматизации там могут копиться — оставляем .value
+
+    var gain_ramp = typeof volume.gain.setTargetAtTime == 'function' && typeof context.baseLatency == 'number';
+    var gain_target = 1;
+
+    function setGain(value, force) {
+      if (!force && Math.abs(value - gain_target) < 0.002) return;
+      gain_target = value;
+      if (gain_ramp) volume.gain.setTargetAtTime(value, context.currentTime, 0.025);else volume.gain.value = value;
+    }
     /**
      * Полоска справа: красная вниз от середины — звук убавлен, синяя вверх — прибавлен (доли 0..1 от половины высоты)
      */
 
+
     function drawBar(down, up) {
       var half = draw_canvas.height / 2;
-      down = Math.min(1, Math.max(0, down));
-      up = Math.min(1, Math.max(0, up));
+      down = Math.round(half * Math.min(1, Math.max(0, down)));
+      up = Math.round(half * Math.min(1, Math.max(0, up)));
+      if (down === bar_down_px && up === bar_up_px) return;
+      bar_down_px = down;
+      bar_up_px = up;
       draw_context.clearRect(0, 0, draw_canvas.width, draw_canvas.height);
       draw_context.fillStyle = 'rgba(251,91,91,1)';
-      draw_context.fillRect(0, half, draw_canvas.width, half * down);
+      draw_context.fillRect(0, half, draw_canvas.width, down);
       draw_context.fillStyle = 'rgba(91,213,251,1)';
-      draw_context.fillRect(0, half - half * up, draw_canvas.width, half * up);
+      draw_context.fillRect(0, half - up, draw_canvas.width, up);
+    }
+
+    function clearBar() {
+      bar_down_px = 0;
+      bar_up_px = 0;
+      draw_context.clearRect(0, 0, draw_canvas.width, draw_canvas.height);
     }
     /**
      * Переключить присет: обычная нормализация (volume → выход) или цепочка присета (volume → chain.input).
@@ -26804,7 +26844,10 @@
       bar_down = 0;
       bar_up = 0;
       volume.disconnect();
-      draw_context.clearRect(0, 0, draw_canvas.width, draw_canvas.height);
+      clearBar(); // Обычная нормализация в режимах присетов выключена: она смотрит на полосу речи и убавляла бы весь звук
+      // (с голосами — вместе с окружением, с компрессором — сжимала бы дважды)
+
+      if (chain) setGain(1, true);
       volume.connect(chain ? chain.input : context.destination);
     }
 
@@ -26812,6 +26855,12 @@
 
     function update() {
       if (!destroy) requestAnimationFrame(update);
+      var time = now();
+      var dt = time - last_time;
+      if (dt < analyse_ms) return;
+      last_time = time; // После паузы вкладки / долгого кадра не прыгаем на весь путь сразу
+
+      dt = Math.min(dt, 250);
       var preset_st = Storage.get('player_normalization_preset', 'normal');
       if (preset_st !== preset) applyPreset(preset_st);
 
@@ -26821,16 +26870,13 @@
         if (st_st !== step) {
           step = st_st;
           chain.strength(st_st);
-        } // Обычная нормализация в режимах присетов выключена: она смотрит на полосу речи и убавляла бы весь звук
-        // (с голосами — вместе с окружением, с компрессором — сжимала бы дважды)
+        } // Анализ только когда полоска видна
 
-
-        if (volume.gain.value !== 1) volume.gain.value = 1; // Анализ только когда полоска видна
 
         if (display) {
           var meter = chain.meter();
-          bar_down = smooth(bar_down, meter.down, 20);
-          bar_up = smooth(bar_up, meter.up, 20);
+          bar_down = smooth(bar_down, meter.down, 20, dt);
+          bar_up = smooth(bar_up, meter.up, 20, dt);
           drawBar(bar_down, bar_up);
         }
 
@@ -26847,10 +26893,10 @@
       var tp_st = Storage.get('player_normalization_type', 'all');
       var pw_am = pw_st == 'hight' ? 1 : pw_st == 'medium' ? 0.7 : 0.35;
       var gain = Math.max(0.0, Math.min(2, (db_mid + db_high) / 2 / -24));
-      analyser.gain_smooth = sm_st == 'none' ? gain : smooth(analyser.gain_smooth, gain, sm_st == 'hight' ? 45 : sm_st == 'medium' ? 20 : 5);
+      analyser.gain_smooth = sm_st == 'none' ? gain : smooth(analyser.gain_smooth, gain, sm_st == 'hight' ? 45 : sm_st == 'medium' ? 20 : 5, dt);
       var vol = pw_st == 'none' ? 1 : 1 + (analyser.gain_smooth - 1) * pw_am;
-      volume.gain.value = tp_st == 'all' ? vol : tp_st == 'up' ? Math.max(1, vol) : Math.min(1, vol);
-      if (display) drawBar(1 - volume.gain.value, volume.gain.value - 1);
+      setGain(tp_st == 'all' ? vol : tp_st == 'up' ? Math.max(1, vol) : Math.min(1, vol));
+      if (display) drawBar(1 - gain_target, gain_target - 1);
     }
 
     update();
@@ -26879,8 +26925,18 @@
   function Normalization() {
 
     if (!context) {
-      var classContext = window.AudioContext || window.webkitAudioContext;
-      context = new classContext();
+      var classContext = window.AudioContext || window.webkitAudioContext; // 'playback' — аудиобуфер побольше (в Chrome ~20 мс вместо минимального аппаратного): слабые приставки
+      // успевают его заполнять, без этого звук рвётся и трещит. Для видео лишние ~10–20 мс задержки незаметны.
+      // Старый webkitAudioContext с аргументом пытается создать офлайн-контекст и бросает ошибку — тогда без параметров
+
+      try {
+        context = new classContext({
+          latencyHint: 'playback'
+        });
+      } catch (e) {}
+
+      if (!context || typeof context.createMediaElementSource !== 'function') context = new classContext();
+      console.log('Player', 'normalization latency', context.baseLatency, 'sample rate', context.sampleRate);
     }
 
     var source;
@@ -41061,7 +41117,7 @@
         Android.openPlayer(data.url, data);
         listener$7.send('external', data);
       });
-    } else if (Platform.desktop() && Storage.field(player_need) == 'other') {
+    } else if (Platform.desktop() && Storage.field(player_need) == 'other' || launch_player == 'other') {
       var path = Storage.field('player_nw_path');
       var supportedTypes = Object.values(ExternalPlayer.PLAYER_TYPES);
       var detectedType = supportedTypes.find(function (type) {
@@ -51547,6 +51603,13 @@
           menu.push({
             title: Lang.translate('player_lauch') + ' - Android',
             player: 'android'
+          });
+        }
+
+        if (Platform.desktop()) {
+          menu.push({
+            title: Lang.translate('player_lauch') + ' - ' + Lang.translate('settings_param_player_outside'),
+            player: 'other'
           });
         }
 
@@ -69303,8 +69366,8 @@
     console.log('App', 'is PWA:', Utils$1.isPWA());
     console.log('App', 'platform:', Storage.get('platform', 'noname'));
     console.log('App', 'version:', object$2.app_version);
-    console.log('App', 'build date:', '2026-12-05 10:47');
-    console.log('App', 'hash', 'a007d314de3dbee430096925b1d8e85b');
+    console.log('App', 'build date:', '2026-12-09 10:08');
+    console.log('App', 'hash', '16b64cd0932de8f1a1c82aa2051c84ca');
     console.log('App', 'location:', location.href); // Записываем uid
 
     if (!Storage.get('lampa_uid', '')) Storage.set('lampa_uid', Utils$1.uid()); // Ренедрим лампу
