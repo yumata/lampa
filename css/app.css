@@ -5146,6 +5146,9 @@ body.touch-device.orientation--landscape .full-start__background {
   -o-transition: opacity 0.2s;
   -moz-transition: opacity 0.2s;
   transition: opacity 0.2s;
+  -webkit-border-radius: 100%;
+     -moz-border-radius: 100%;
+          border-radius: 100%;
 }
 .full-review__user-email {
   overflow: hidden;
@@ -8653,7 +8656,6 @@ body.selectbox--open .selectbox__layer {
           border-radius: 0.2em;
   background-color: rgba(255, 255, 255, 0.1);
   overflow: hidden;
-  max-width: 30em;
 }
 .achievements__summary-fill {
   height: 100%;
@@ -12079,6 +12081,11 @@ body.platform--apple_tv #orsay-keyboard.focus {
 .account-modal-split--mobile .account-modal-split__keyboard,
 .account-modal-split--mobile .account-modal-split__code {
   width: 100%;
+}
+
+img[src*="/img/profiles/u_"] {
+  -o-object-fit: cover;
+     object-fit: cover;
 }
 
 .cub-premium {
