@@ -1479,6 +1479,7 @@ export default {
     player_pip: 'Minimize',
     player_volume: 'Volume',
     player_time_end: 'Ends at',
+    player_live: 'Live',
     player_ai_agent_info: 'Want to know more about the video? Ask the AI assistant and it will provide you with a mood chart, brief plot summary, and highlights.',
     player_ai_agent_ask_plot: 'Brief plot',
     player_ai_agent_ask_moods: 'Show chart',

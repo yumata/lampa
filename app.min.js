@@ -3179,7 +3179,7 @@
     where.splice(index, 0, item);
   }
 
-  function destroy$r(arr) {
+  function destroy$s(arr) {
     var call_function = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : 'destroy';
     var value = arguments.length > 2 && arguments[2] !== undefined ? arguments[2] : '';
     var where = toArray(arr);
@@ -3276,7 +3276,7 @@
     insert: insert,
     clone: clone$2,
     remove: remove$8,
-    destroy: destroy$r,
+    destroy: destroy$s,
     empty: empty$1,
     groupBy: groupBy,
     removeNoIncludes: removeNoIncludes,
@@ -3411,7 +3411,7 @@
 
   var html$1I = "<div class=\"files\">\n    <div class=\"files__left\">\n        <div class=\"full-start__poster selector\">\n            <img src=\"{img}\" class=\"full-start__img\" />\n        </div>\n\n        <div class=\"files__info\">\n            <div class=\"files__title\">{title}</div>\n            <div class=\"files__title-original\">{original_title}</div>\n        </div>\n    </div>\n    <div class=\"files__body\">\n        \n    </div>\n</div>";
 
-  var html$1H = "<div class=\"about\">\n    <div>#{about_text}</div>\n\n\n    <div class=\"overhide\">\n        <div class=\"about__contacts\">\n            <div>\n                <small>#{about_channel}</small><br>\n                @lampa_channel\n            </div>\n\n            <div>\n                <small>#{about_group}</small><br>\n                @lampa_group\n            </div>\n\n            <div>\n                <small>#{about_version}</small><br>\n                <span class=\"version_app\"></span>\n            </div>\n\n            <div class=\"hide platform_android\">\n                <small>#{about_version} Android APK</small><br>\n                <span class=\"version_android\"></span>\n            </div>\n\n            <div>\n                <small>Hash</small><br>\n                <span>5e52d068e5f0bd381a644b0c12601e38</span>\n            </div>\n\n            <div>\n                <small>Builded</small><br>\n                <span>2026-12-12 08:57</span>\n            </div>\n        </div>\n    </div>\n\n    <div class=\"about__rules\">\n        <h3>#{termsofuse_t_01}</h3>\n\n        <p>#{termsofuse_t_02}</p>\n\n        <ol>\n            <li>\n                <h6>#{termsofuse_t_03}</h6>\n\n                <ol>\n                    <li><p>#{termsofuse_t_04}</p></li>\n\n                    <li><p>#{termsofuse_t_05}</p></li>\n\n                    <li><p>#{termsofuse_t_06}</p></li>\n\n                    <li><p>#{termsofuse_t_07}</p></li>\n                </ol>\n                \n            </li>\n\n            <li>\n                <h6>#{termsofuse_t_08}</h6>\n\n                <ol>\n                    <li><p>#{termsofuse_t_09}</p></li>\n                    <li><p>#{termsofuse_t_10}</p></li>\n                </ol>\n            </li>\n\n            <li>\n                <h6>#{termsofuse_t_11}</h6>\n\n                <ol>\n                    <li><p>#{termsofuse_t_12}</p></li>\n                    <li><p>#{termsofuse_t_13}</p></li>\n                </ol>\n            </li>\n        </ol>\n    </div>\n</div>";
+  var html$1H = "<div class=\"about\">\n    <div>#{about_text}</div>\n\n\n    <div class=\"overhide\">\n        <div class=\"about__contacts\">\n            <div>\n                <small>#{about_channel}</small><br>\n                @lampa_channel\n            </div>\n\n            <div>\n                <small>#{about_group}</small><br>\n                @lampa_group\n            </div>\n\n            <div>\n                <small>#{about_version}</small><br>\n                <span class=\"version_app\"></span>\n            </div>\n\n            <div class=\"hide platform_android\">\n                <small>#{about_version} Android APK</small><br>\n                <span class=\"version_android\"></span>\n            </div>\n\n            <div>\n                <small>Hash</small><br>\n                <span>836d47cb21c1b4b124dcea35f8330471</span>\n            </div>\n\n            <div>\n                <small>Builded</small><br>\n                <span>2026-12-13 09:02</span>\n            </div>\n        </div>\n    </div>\n\n    <div class=\"about__rules\">\n        <h3>#{termsofuse_t_01}</h3>\n\n        <p>#{termsofuse_t_02}</p>\n\n        <ol>\n            <li>\n                <h6>#{termsofuse_t_03}</h6>\n\n                <ol>\n                    <li><p>#{termsofuse_t_04}</p></li>\n\n                    <li><p>#{termsofuse_t_05}</p></li>\n\n                    <li><p>#{termsofuse_t_06}</p></li>\n\n                    <li><p>#{termsofuse_t_07}</p></li>\n                </ol>\n                \n            </li>\n\n            <li>\n                <h6>#{termsofuse_t_08}</h6>\n\n                <ol>\n                    <li><p>#{termsofuse_t_09}</p></li>\n                    <li><p>#{termsofuse_t_10}</p></li>\n                </ol>\n            </li>\n\n            <li>\n                <h6>#{termsofuse_t_11}</h6>\n\n                <ol>\n                    <li><p>#{termsofuse_t_12}</p></li>\n                    <li><p>#{termsofuse_t_13}</p></li>\n                </ol>\n            </li>\n        </ol>\n    </div>\n</div>";
 
   var html$1G = "<div class=\"error\">\n    <div class=\"error__ico\"></div>\n    <div class=\"error__body\">\n        <div class=\"error__title\">{title}</div>\n        <div class=\"error__text\">{text}</div>\n    </div>\n</div>";
 
@@ -7805,7 +7805,7 @@
     webOS.service.request("luna://com.webos.media", params);
   }
 
-  function create$c(_video) {
+  function create$d(_video) {
     var video = _video;
     var media_id;
     var subtitle_visible = false;
@@ -8866,7 +8866,7 @@
     return qualities;
   }
 
-  function destroy$q() {
+  function destroy$r() {
     tracks = [];
     subs = [];
     qualities = false;
@@ -8888,7 +8888,7 @@
     updateTranslate: updateTranslate,
     setFlows: setFlows,
     hasQuality: hasQuality,
-    destroy: destroy$q
+    destroy: destroy$r
   };
 
   var language_codes = {
@@ -9150,7 +9150,7 @@
 
   function setup() {
     if (!Platform.is('webos') || _webos || Player.playdata().voiceovers) return;
-    _webos = new create$c(PlayerVideo.video());
+    _webos = new create$d(PlayerVideo.video());
 
     _webos.callback = function () {
       var currentVideo = PlayerVideo.video();
@@ -9206,11 +9206,11 @@
     if (_webos) _webos.speed(value);
   }
 
-  function isActive$5() {
+  function isActive$6() {
     return !!_webos;
   }
 
-  function destroy$p() {
+  function destroy$q() {
     if (_webos) _webos.destroy();
     _webos = null;
   }
@@ -9221,8 +9221,8 @@
     audioTracks: audioTracks$2,
     rewound: rewound,
     speed: speed$2,
-    isActive: isActive$5,
-    destroy: destroy$p
+    isActive: isActive$6,
+    destroy: destroy$q
   };
 
   var video_tube = [];
@@ -12101,7 +12101,7 @@
     return mark;
   }
 
-  function create$b() {
+  function create$c() {
     var html = $("<div class=\"media-loading hide\">\n        <img class=\"media-loading__backdrop\" alt=\"\">\n        <div class=\"media-loading__shade\"></div>\n        <div class=\"media-loading__content\">\n            <div class=\"media-loading__mark\">\n                <div class=\"media-loading__mark-background\"></div>\n                <div class=\"media-loading__mark-fill\"></div>\n            </div>\n            <div class=\"media-loading__status\">\n                <div class=\"media-loading__row media-loading__row--main\">\n                    <span class=\"media-loading__peers\">\n                        <svg class=\"media-loading__peers-icon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\">\n                            <path d=\"M12 3v12m0 0 5-5m-5 5-5-5M5 19h14\"></path>\n                        </svg>\n                        <span class=\"media-loading__peers-value\"></span>\n                    </span>\n                    <span class=\"media-loading__separator media-loading__peers-separator\"></span>\n                    <span class=\"media-loading__speed\"></span>\n                    <span class=\"media-loading__separator media-loading__speed-separator\"></span>\n                    <span class=\"media-loading__percent\">0%</span>\n                </div>\n                <span class=\"media-loading__separator media-loading__rows-separator\"></span>\n                <div class=\"media-loading__row media-loading__row--extra\">\n                    <span class=\"media-loading__seeds\"></span>\n                    <span class=\"media-loading__separator media-loading__seeds-separator\"></span>\n                    <span class=\"media-loading__buffer\"></span>\n                    <span class=\"media-loading__separator media-loading__buffer-separator\"></span>\n                    <span class=\"media-loading__eta\"></span>\n                </div>\n            </div>\n        </div>\n    </div>");
     var media = {};
     var hide_timer;
@@ -12228,7 +12228,7 @@
   }
 
   var MediaLoading = {
-    create: create$b
+    create: create$c
   };
 
   var callback_cancel, controller_enabled, loader$1, media_loader, timer$b;
@@ -13771,7 +13771,7 @@
    */
 
 
-  function destroy$o() {
+  function destroy$p() {
     destroyed = true;
     html$n.remove();
   }
@@ -13780,7 +13780,7 @@
     init: init$1k,
     step: step,
     status: status$3,
-    destroy: destroy$o
+    destroy: destroy$p
   };
 
   var bookmarks = []; // имеет вид [{id, cid, card_id, type, data, profile, time},...]
@@ -17934,7 +17934,7 @@
 
   var menu_list = [];
   var day$1 = 60 * 24;
-  var source$2 = 'tmdb';
+  var source$3 = 'tmdb';
   var genres$1 = {
     movie: [{
       "id": 28,
@@ -18301,7 +18301,7 @@
     network$a.timeout(1000 * 10);
     network$a.silent(u, function (json) {
       json.url = method;
-      json.source = source$2; // Исправляем сезоны для сериалов
+      json.source = source$3; // Исправляем сезоны для сериалов
 
       if (s && s[2] == 1) {
         var _seasons = Utils$1.splitEpisodesIntoSeasons(json.episodes); // Считаем количество реальных сезонов и отмечаем в объекте
@@ -18329,7 +18329,7 @@
       }
 
       releasedFilter(method, json, function () {
-        oncomplete(Utils$1.addSource(json, source$2));
+        oncomplete(Utils$1.addSource(json, source$3));
       });
     }, function () {
       // Если сезон не найден, то пробуем найти правильный сезон из 1го сезона
@@ -18356,7 +18356,7 @@
     network$a.timeout(1000 * 10);
     network$a.silent(url$4(method, params), function (new_json) {
       new_json.url = method;
-      new_json.source = source$2;
+      new_json.source = source$3;
       var seasons = Utils$1.splitEpisodesIntoSeasons(new_json.episodes); // Считаем количество реальных сезонов и отмечаем в объекте
 
       new_json.seasons_count = Arrays.getKeys(seasons).length; // Если нужный сезон есть, то отдаем его
@@ -18366,7 +18366,7 @@
         new_json.episodes = seasons[season_need];
         new_json.season_number = season_need;
         new_json.name = Lang.translate('torrent_serial_season') + ' ' + season_need;
-        oncomplete(Utils$1.addSource(new_json, source$2));
+        oncomplete(Utils$1.addSource(new_json, source$3));
       } else if (onerror) onerror();
     }, onerror, false, {
       cache: cache
@@ -18817,7 +18817,7 @@
         if (data.results && !data.results.length && attempt < 5 && params.page && params.page < data.total_pages) {
           params.page++;
           list$8(params, oncomplete, onerror, attempt + 1);
-        } else oncomplete(Utils$1.addSource(data, source$2));
+        } else oncomplete(Utils$1.addSource(data, source$3));
       });
     }, onerror, false, {
       cache: {
@@ -18891,7 +18891,7 @@
           component: 'category_full',
           page: 2,
           query: encodeURIComponent(params.query),
-          source: source$2
+          source: source$3
         });
       },
       onCancel: network$a.clear.bind(network$a)
@@ -18932,7 +18932,7 @@
       }).sort(function (a, b) {
         return b.vote_average - a.vote_average && b.vote_count - a.vote_count;
       }) //сортируем по оценке и кол-ву голосов (чтобы отсечь мусор с 1-2 оценками)
-      , source$2);
+      , source$3);
     };
 
     var convert = function convert(credits, person_data) {
@@ -22974,7 +22974,7 @@
       if (DeviceInput.canClick(e.originalEvent)) Controller.back();
     });
     _main = new Main$2();
-    _main.onCreate = create$a;
+    _main.onCreate = create$b;
     _main.swipeAction = swipeAction;
 
     _main.create();
@@ -23045,7 +23045,7 @@
    */
 
 
-  function create$a(name) {
+  function create$b(name) {
     var params = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : {};
     var comp = new Component$2(name, params);
     body$2.empty().append(comp.render());
@@ -23067,7 +23067,7 @@
   function update$9() {
     var selects = body$2.find('.selector');
     var lastinx = selects.index(body$2.find('.selector.focus'));
-    create$a(last$2, {
+    create$b(last$2, {
       last_index: lastinx
     });
   }
@@ -23087,7 +23087,7 @@
     init: init$16,
     render: render$h,
     update: update$9,
-    create: create$a,
+    create: create$b,
     main: function main() {
       return _main;
     }
@@ -23557,7 +23557,7 @@
         }, 2000);
       }
     });
-    Player.listener.follow('destroy', destroy$n);
+    Player.listener.follow('destroy', destroy$o);
   }
 
   function start$c(object) {
@@ -23690,7 +23690,7 @@
     if (status$2.active.onMenu) status$2.active.onMenu(status$2.select, status$2.position_program);else if (status$2.active.onPlaylistProgram) status$2.active.onPlaylistProgram(status$2.select, status$2.position_program);
   }
 
-  function destroy$n() {
+  function destroy$o() {
     clearTimeout(status$2.timer);
     clearTimeout(numpad.timer);
     status$2 = {
@@ -23730,7 +23730,7 @@
     openMenu: openMenu,
     redrawChannel: redrawChannel,
     locked: locked,
-    destroy: destroy$n
+    destroy: destroy$o
   };
 
   var Row = /*#__PURE__*/function (_Constructor) {
@@ -23786,7 +23786,7 @@
         }
       }
     });
-    Player.listener.follow('destroy', destroy$m);
+    Player.listener.follow('destroy', destroy$n);
   }
 
   function open$8() {
@@ -23910,7 +23910,7 @@
     return items.length;
   }
 
-  function destroy$m() {
+  function destroy$n() {
     Arrays.destroy(items);
     active$a = 0;
     scroll$3.reset();
@@ -23928,7 +23928,7 @@
     appendRow: appendRow,
     removeRow: removeRow,
     render: render$g,
-    destroy: destroy$m,
+    destroy: destroy$n,
     available: available$2
   };
 
@@ -23945,7 +23945,7 @@
       url$3(data.url);
       if (data.playlist && data.playlist.length) set$3(data.playlist);else set$3(get$a());
     });
-    Player.listener.follow('destroy', destroy$l);
+    Player.listener.follow('destroy', destroy$m);
     PlayerVideo.listener.follow('ended', function (e) {
       if (Storage.field('playlist_next') && !Select.opened()) next();
     });
@@ -24079,7 +24079,7 @@
    */
 
 
-  function destroy$l() {
+  function destroy$m() {
     current$1 = '';
     playlist$1 = [];
     _position = 0;
@@ -24099,7 +24099,7 @@
     position: function position() {
       return _position;
     },
-    destroy: destroy$l
+    destroy: destroy$m
   };
 
   var listener$b = Subscribe$2();
@@ -24118,7 +24118,7 @@
     Player.listener.follow('start', function (data) {
       if (data.segments) set$2(data.segments);
     });
-    Player.listener.follow('destroy', destroy$k);
+    Player.listener.follow('destroy', destroy$l);
   }
 
   function update$8(time) {
@@ -24456,7 +24456,7 @@
     return segments;
   }
 
-  function destroy$k() {
+  function destroy$l() {
     segments = {
       ad: [],
       skip: []
@@ -24476,7 +24476,7 @@
     get: get$9,
     getNear: getNear,
     all: all$1,
-    destroy: destroy$k
+    destroy: destroy$l
   };
 
   /**
@@ -24511,13 +24511,13 @@
     }
   }
 
-  function destroy$j() {
+  function destroy$k() {
     Html.elem('segments').empty();
   }
 
   var Segments = {
     init: init$10,
-    destroy: destroy$j
+    destroy: destroy$k
   };
 
   var last_action;
@@ -25146,7 +25146,7 @@
         }
       } else if (skip_current) hide$3();
     });
-    Player.listener.follow('destroy', destroy$i);
+    Player.listener.follow('destroy', destroy$j);
     addController$1();
   }
 
@@ -25171,11 +25171,11 @@
   }
 
   function toggle$9() {
-    if (!isActive$4()) return;
+    if (!isActive$5()) return;
     Controller.toggle('player_skip');
   }
 
-  function isActive$4() {
+  function isActive$5() {
     return skip_phase === 'active' && Boolean(skip_button) && !skip_button.hasClass('hide');
   }
 
@@ -25289,7 +25289,7 @@
     return skip_button;
   }
 
-  function destroy$i() {
+  function destroy$j() {
     hide$3();
   }
 
@@ -25302,7 +25302,7 @@
     previewUpdate: previewUpdate,
     active: active$8,
     "do": skipDo,
-    isActive: isActive$4,
+    isActive: isActive$5,
     phase: function phase() {
       return skip_phase;
     },
@@ -25312,7 +25312,7 @@
     button: function button() {
       return skip_button;
     },
-    destroy: destroy$i
+    destroy: destroy$j
   };
 
   /**
@@ -25333,7 +25333,7 @@
     Html.render().find('.player-panel__apex-' + side + '-side').empty();
   }
 
-  function destroy$h() {
+  function destroy$i() {
     clear$a('left');
     clear$a('right');
     clear$a('bottom');
@@ -25344,7 +25344,7 @@
     push: push$6,
     render: render$e,
     clear: clear$a,
-    destroy: destroy$h
+    destroy: destroy$i
   };
 
   /**
@@ -25355,8 +25355,22 @@
     PlayerPlaylist.listener.follow('set', function (e) {
       clear$9();
       var next = e.playlist[e.position + 1];
-      if (next) draw$7(next);
+      if (next && isEpisode(next)) draw$7(next);
     });
+  }
+  /**
+   * Элемент плейлиста — серия сериала (передан сезон или номер серии).
+   * Без них это просто список видео (трейлеры и т.п.), и «Следующая серия» не к месту.
+   * @param {Object} item
+   * @returns {boolean}
+   */
+
+
+  function isEpisode(item) {
+    var tl = item.timeline || {};
+    var season = parseInt(typeof item.season !== 'undefined' ? item.season : tl.season);
+    var episode = parseInt(typeof item.episode !== 'undefined' ? item.episode : tl.episode);
+    return season > 0 || episode > 0;
   }
   /**
    * Отрисовка следующего эпизода
@@ -25408,13 +25422,13 @@
     Apex.render('left').find('.player-next').remove();
   }
 
-  function destroy$g() {
+  function destroy$h() {
     clear$9();
   }
 
   var Next$2 = {
     init: init$_,
-    destroy: destroy$g
+    destroy: destroy$h
   };
 
   var state;
@@ -25581,7 +25595,7 @@
         touch.move = percent$1(point) * 100;
         touch.to = Math.max(0, Math.min(100, touch.now + (touch.move - touch.from)));
         timeline_last.position = touch.to + '%';
-        Html.elem('timenow').text(Utils$1.secondsToTime(touch.to / 100 * (PlayerVideo.video().duration || 0)));
+        if (isFinite(PlayerVideo.video().duration)) Html.elem('timenow').text(Utils$1.secondsToTime(touch.to / 100 * (PlayerVideo.video().duration || 0)));
         PlayerVideo.video().rewind = true;
         rewind$1();
       }
@@ -25595,7 +25609,7 @@
       Option.setTranslates(data.translate);
       Html.elem('playinfo').toggleClass('hide', !data.torrent_hash);
     });
-    Player.listener.follow('destroy', destroy$f);
+    Player.listener.follow('destroy', destroy$g);
     PlayerFooter.listener.follow('open', function () {
       Html.render().addClass('panel--footer-open');
     });
@@ -25606,8 +25620,15 @@
     PlayerVideo.listener.follow('timeupdate', function (e) {
       update$7('time', Utils$1.secondsToTime(e.current | 0, true));
       update$7('timenow', Utils$1.secondsToTime(e.current || 0));
-      update$7('timeend', Utils$1.secondsToTime(e.duration || 0) + ' - ' + Lang.translate('title_left') + ' ' + Utils$1.secondsToTimeHuman(e.duration - e.current || 0));
-      update$7('position', e.current / e.duration * 100 + '%');
+
+      if (isFinite(e.duration)) {
+        update$7('timeend', Utils$1.secondsToTime(e.duration || 0) + ' - ' + Lang.translate('title_left') + ' ' + Utils$1.secondsToTimeHuman(e.duration - e.current || 0));
+        update$7('position', e.current / e.duration * 100 + '%');
+      } else {
+        // прямой эфир: длительность бесконечна
+        update$7('timeend', Lang.translate('player_live'));
+        update$7('position', '100%');
+      }
     });
     PlayerVideo.listener.follow('progress', function (e) {
       update$7('peding', e.down);
@@ -25637,7 +25658,7 @@
     listener$k.follow('mouse_rewind', function (e) {
       var vid = PlayerVideo.video();
 
-      if (vid && vid.duration) {
+      if (vid && vid.duration && isFinite(vid.duration)) {
         if (!Platform.screen('mobile')) e.time.removeClass('hide').text(Utils$1.secondsToTime(vid.duration * e.percent)).css('left', e.percent * 100 + '%');
 
         if (e.method == 'click') {
@@ -25957,7 +25978,7 @@
    */
 
 
-  function destroy$f() {
+  function destroy$g() {
     condition = {};
     timeline_last.position = 0;
     timeline_last.peding = 0;
@@ -25998,7 +26019,7 @@
     render: render$d,
     toggle: toggle$8,
     show: show$b,
-    destroy: destroy$f,
+    destroy: destroy$g,
     hide: hide$2,
     toPlayer: toPlayer,
     reveal: reveal,
@@ -26057,13 +26078,13 @@
       set$1('name', data.title);
       if (Torserver.ip() && data.url.indexOf(Torserver.ip()) > -1) set$1('stat', data);
     });
-    Player.listener.follow('destroy', destroy$e);
+    Player.listener.follow('destroy', destroy$f);
   }
 
   function updateTimeEnd() {
     var video = PlayerVideo.video();
 
-    if (PlayerPanel.visibleStatus() && video && video.duration) {
+    if (PlayerPanel.visibleStatus() && video && video.duration && isFinite(video.duration)) {
       elems.timeend.text(Lang.translate('player_time_end') + ' ' + Utils$1.parseTime(new Date(Date.now() + (video.duration - video.currentTime) * 1000)).time);
     } else {
       elems.timeend.text('');
@@ -26192,7 +26213,7 @@
     html$h.toggleClass('info--visible', status);
   }
 
-  function loading$3() {
+  function loading$4() {
     elems.size.text(Lang.translate('loading') + '...');
   }
   /**
@@ -26200,7 +26221,7 @@
    */
 
 
-  function destroy$e() {
+  function destroy$f() {
     elems.size.text(Lang.translate('loading') + '...');
     elems.stat.text('');
     elems.speed.text('');
@@ -26224,8 +26245,8 @@
     render: render$c,
     set: set$1,
     toggle: toggle$7,
-    loading: loading$3,
-    destroy: destroy$e
+    loading: loading$4,
+    destroy: destroy$f
   };
 
   var cues_timer;
@@ -26551,7 +26572,7 @@
     return _hls ? _hls.currentLevel : undefined;
   }
 
-  function isActive$3() {
+  function isActive$4() {
     return !!_hls;
   }
   /**
@@ -26604,7 +26625,7 @@
     }
   }
 
-  function destroy$d() {
+  function destroy$e() {
     destroyParser();
     _hls_subs_cues = {};
     _hls_subs_active_track = -1;
@@ -26631,16 +26652,16 @@
     audioTracks: audioTracks$1,
     buildLevels: buildLevels$1,
     currentLevel: currentLevel$1,
-    isActive: isActive$3,
+    isActive: isActive$4,
     detach: detach,
     attach: attach,
-    destroy: destroy$d,
+    destroy: destroy$e,
     destroyParser: destroyParser
   };
 
   var _dash = null;
 
-  function create$9(src, videoEl, callbacks) {
+  function create$a(src, videoEl, callbacks) {
     try {
       if (Platform.is('orsay') && Storage.field('player') == 'orsay') {
         callbacks.load(src);
@@ -26724,11 +26745,11 @@
     return _dash ? _dash.getQualityFor('video') : undefined;
   }
 
-  function isActive$2() {
+  function isActive$3() {
     return !!_dash;
   }
 
-  function destroy$c() {
+  function destroy$d() {
     if (_dash) {
       try {
         _dash.destroy();
@@ -26742,11 +26763,1138 @@
   }
 
   var DashStream = {
-    create: create$9,
+    create: create$a,
     setupAudioTracks: setupAudioTracks,
     audioTracks: audioTracks,
     buildLevels: buildLevels,
     currentLevel: currentLevel,
+    isActive: isActive$3,
+    destroy: destroy$d
+  };
+
+  /**
+   * Воспроизведение «сырого» live MPEG-TS по HTTP (Astra/Cesbo, udpxy, .ts и т.п.)
+   * через Media Source Extensions с помощью mpegts.js.
+   *
+   * Браузер не умеет играть MPEG-TS в <video> напрямую, поэтому поток перепаковывается в MSE.
+   * Дополнительно модуль решает две проблемы эфирных потоков:
+   *
+   * 1. Чересстрочное H.264 с кодированием по полям (PAFF, 1080i): каждое поле приходит отдельным PES,
+   *    mpegts.js отдаёт их декодеру как отдельные кадры, и Chrome падает с PIPELINE_ERROR_DECODE.
+   *    FieldJoiner склеивает пару полей в один PES = один кадр.
+   *
+   * 2. Сервер отдаёт по одному соединению медленнее битрейта потока: соединение копит отставание,
+   *    и Astra его рвёт. MultiSource при отставании открывает дополнительные соединения «внахлёст»
+   *    и сшивает их по временным меткам PES, без дублей и разрывов.
+   */
+
+  var PTS_WRAP = 8589934592;
+  var PTS_HALF = PTS_WRAP / 2;
+  var player$1 = null;
+  var source$2 = null;
+  var loading$3 = false;
+  var lib_wait = [];
+
+  function tsDiff(a, b) {
+    var x = (a - b) % PTS_WRAP;
+    if (x > PTS_HALF) x -= PTS_WRAP;else if (x < -PTS_HALF) x += PTS_WRAP;
+    return x;
+  }
+
+  function payloadOffset(p) {
+    var off = 4;
+    if (p[3] & 0x20) off += 1 + p[4];
+    return off;
+  }
+
+  function pesTimestamp(p) {
+    var s = p.subarray(payloadOffset(p));
+    if (s.length < 14 || s[0] !== 0 || s[1] !== 0 || s[2] !== 1) return null;
+    var flags = s[7] >> 6;
+    if (!(flags & 2)) return null;
+    var o = flags === 3 && s.length >= 19 ? 14 : 9; // DTS, если есть, иначе PTS
+
+    return (s[o] >> 1 & 7) * 1073741824 + s[o + 1] * 4194304 + (s[o + 2] >> 1) * 32768 + s[o + 3] * 128 + (s[o + 4] >> 1);
+  }
+  /**
+   * Разбор PAT/PMT. Возвращает {pmt, streams: {pid: stream_type}} — дополняет переданный объект.
+   */
+
+
+  function parsePsi(p, pid, state) {
+    var pl = p.subarray(payloadOffset(p));
+    pl = pl.subarray(1 + pl[0]);
+    var slen = (pl[1] & 0x0f) << 8 | pl[2];
+
+    if (pid === 0) {
+      for (var j = 8; j < 3 + slen - 4; j += 4) {
+        if ((pl[j] << 8 | pl[j + 1]) !== 0) state.pmt = (pl[j + 2] & 0x1f) << 8 | pl[j + 3];
+      }
+    } else {
+      var k = 12 + ((pl[10] & 0x0f) << 8 | pl[11]);
+
+      while (k < 3 + slen - 4) {
+        var type = pl[k];
+        var ep = (pl[k + 1] & 0x1f) << 8 | pl[k + 2];
+        var il = (pl[k + 3] & 0x0f) << 8 | pl[k + 4];
+        state.streams[ep] = type;
+        if (type === 0x1b && state.video < 0) state.video = ep;
+        k += 5 + il;
+      }
+    }
+  }
+  /**
+   * Копия части типизированного массива (Uint8Array.prototype.slice нет в старых браузерах)
+   */
+
+
+  function copyBytes(a, start, end) {
+    return new Uint8Array(a.subarray(start, end));
+  }
+  /**
+   * Заполнение части массива (Uint8Array.prototype.fill нет в старых браузерах)
+   */
+
+
+  function fillBytes(a, value, start, end) {
+    for (var i = start; i < end; i++) {
+      a[i] = value;
+    }
+  }
+  /**
+   * Есть ли потоковое чтение ответа через fetch (Chrome 52+, Safari 10.1+, Firefox 65+)
+   */
+
+
+  function hasFetchStream() {
+    return typeof window.fetch === 'function' && typeof window.ReadableStream !== 'undefined' && typeof window.Response !== 'undefined' && 'body' in window.Response.prototype;
+  }
+
+  var TEXT_LIMIT = 48 * 1024 * 1024; // XHR в текстовом режиме: столько байт держит одно соединение
+
+  var TEXT_ROTATE = 40 * 1024 * 1024; // а с этого момента уже открываем ему смену
+
+  /**
+   * Потоковое чтение HTTP-ответа по кускам.
+   *
+   * Где есть fetch + ReadableStream — используем их. Иначе XMLHttpRequest, который есть везде, где есть MSE:
+   * ответ читаем как текст с charset=x-user-defined (каждый символ = один байт) и забираем новую часть responseText.
+   * Свои загрузчики mpegts.js тут не подходят: XHR у них только с Range и отдаёт данные лишь в конце ответа,
+   * а у live-потока конца нет. Текст в XHR копится, поэтому соединение живёт до TEXT_LIMIT байт,
+   *   заранее (на TEXT_ROTATE) просим открыть ему смену — MultiSource сошьёт их по временным меткам.
+   *
+   * @param {string} url
+   * @param {{headers: function(string), data: function(Uint8Array), end: function, error: function(string), rotate: function}} h
+   * @returns {{abort: function}}
+   */
+
+  function openStream(url, h) {
+    var stopped = false;
+
+    var call = function call(name, arg) {
+      if (!stopped && h[name]) h[name](arg);
+    };
+
+    if (hasFetchStream()) {
+      var ctrl = typeof AbortController !== 'undefined' ? new AbortController() : null;
+      var reader = null;
+      fetch(url, {
+        cache: 'no-store',
+        signal: ctrl ? ctrl.signal : undefined
+      }).then(function (res) {
+        if (stopped) return;
+        if (!res.ok || !res.body) return call('error', 'HTTP ' + res.status);
+        call('headers', res.headers.get('content-type') || '');
+        reader = res.body.getReader();
+
+        var pump = function pump() {
+          reader.read().then(function (r) {
+            if (stopped) return;
+            if (r.done) return call('end');
+            call('data', r.value);
+            pump();
+          }, function (e) {
+            return call('error', e && e.message || 'Read error');
+          });
+        };
+
+        pump();
+      })['catch'](function (e) {
+        return call('error', e && e.message || 'Network error');
+      });
+      return {
+        abort: function abort() {
+          stopped = true; // cancel() возвращает promise, который после abort() отклоняется — гасим явно
+
+          try {
+            if (reader) reader.cancel()['catch'](function () {});
+          } catch (e) {}
+
+          try {
+            if (ctrl) ctrl.abort();
+          } catch (e) {}
+        }
+      };
+    }
+
+    var xhr = new XMLHttpRequest();
+    var pos = 0;
+    var rotated = false;
+    var poll = null;
+
+    var finish = function finish() {
+      clearInterval(poll);
+
+      try {
+        xhr.abort();
+      } catch (e) {}
+    };
+
+    var readText = function readText() {
+      var text;
+
+      try {
+        text = xhr.responseText;
+      } catch (e) {
+        return;
+      }
+
+      if (!text || text.length <= pos) return;
+      var n = text.length - pos;
+      var out = new Uint8Array(n);
+
+      for (var i = 0; i < n; i++) {
+        out[i] = text.charCodeAt(pos + i) & 0xff;
+      }
+
+      pos = text.length;
+      call('data', out);
+
+      if (!rotated && pos >= TEXT_ROTATE) {
+        rotated = true;
+        call('rotate');
+      }
+
+      if (pos >= TEXT_LIMIT) {
+        stopped = true;
+        finish();
+        if (h.end) h.end();
+      }
+    };
+
+    xhr.open('GET', url, true);
+    if (xhr.overrideMimeType) xhr.overrideMimeType('text/plain; charset=x-user-defined');
+
+    xhr.onreadystatechange = function () {
+      if (stopped) return;
+
+      if (xhr.readyState === 2) {
+        if (xhr.status < 200 || xhr.status >= 300) {
+          finish();
+          return call('error', 'HTTP ' + xhr.status);
+        }
+
+        call('headers', xhr.getResponseHeader('Content-Type') || '');
+      } else if (xhr.readyState === 3) readText();else if (xhr.readyState === 4) {
+        clearInterval(poll);
+
+        if (xhr.status >= 200 && xhr.status < 300) {
+          readText();
+          call('end');
+        } else if (xhr.status) call('error', 'HTTP ' + xhr.status);
+      }
+    };
+
+    xhr.onprogress = function () {
+      if (!stopped) readText();
+    };
+
+    xhr.onerror = function () {
+      clearInterval(poll);
+      call('error', 'Network error');
+    }; // часть старых движков редко зовёт onprogress — дочитываем по таймеру
+
+
+    poll = setInterval(function () {
+      if (!stopped && xhr.readyState === 3) readText();
+    }, 100);
+
+    try {
+      xhr.send();
+    } catch (e) {
+      clearInterval(poll);
+      setTimeout(function () {
+        return call('error', e.message || 'Network error');
+      }, 0);
+    }
+
+    return {
+      abort: function abort() {
+        stopped = true;
+        finish();
+      }
+    };
+  }
+  /**
+   * Склейка полей PAFF в один PES. На вход — TS-пакеты (Uint8Array по 188 байт), на выход — TS-пакеты.
+   * До первого IDR-кадра видео отбрасывается, чтобы декодер не получил «половинки» кадров.
+   */
+
+
+  function FieldJoiner() {
+    var psi = {
+      pmt: -1,
+      video: -1,
+      streams: {}
+    };
+    var sps = null;
+    var current = null;
+    var pending = null;
+    var started = false;
+    var out = [];
+
+    function Bits(nal) {
+      var bytes = [];
+      var zeros = 0;
+      var n = Math.min(nal.length, 256);
+      var pos = 0;
+
+      for (var i = 0; i < n; i++) {
+        var x = nal[i];
+
+        if (zeros >= 2 && x === 3) {
+          zeros = 0;
+          continue;
+        }
+
+        bytes.push(x);
+        zeros = x === 0 ? zeros + 1 : 0;
+      }
+
+      this.u = function (k) {
+        var v = 0;
+
+        for (var _i = 0; _i < k; _i++) {
+          v = v * 2 + (bytes[pos >> 3] >> 7 - (pos & 7) & 1);
+          pos++;
+        }
+
+        return v;
+      };
+
+      this.ue = function () {
+        var lz = 0;
+
+        while (this.u(1) === 0 && lz < 32) {
+          lz++;
+        }
+
+        return Math.pow(2, lz) - 1 + this.u(lz);
+      };
+
+      this.se = function () {
+        var v = this.ue();
+        return v & 1 ? (v + 1) / 2 : -v / 2;
+      };
+    }
+
+    function parseSps(nal) {
+      var r = new Bits(nal.subarray(1));
+      var prof = r.u(8);
+      var sep = 0;
+      r.u(16);
+      r.ue();
+
+      if ([100, 110, 122, 244, 44, 83, 86, 118, 128, 138, 139, 134, 135].indexOf(prof) >= 0) {
+        var cf = r.ue();
+        if (cf === 3) sep = r.u(1);
+        r.ue();
+        r.ue();
+        r.u(1);
+
+        if (r.u(1)) {
+          for (var i = 0; i < (cf !== 3 ? 8 : 12); i++) {
+            if (r.u(1)) {
+              var size = i < 6 ? 16 : 64,
+                  last = 8,
+                  next = 8;
+
+              for (var j = 0; j < size; j++) {
+                if (next !== 0) next = (last + r.se() + 256) % 256;
+                last = next === 0 ? last : next;
+              }
+            }
+          }
+        }
+      }
+
+      var l2 = r.ue() + 4;
+      var poc = r.ue();
+      if (poc === 0) r.ue();else if (poc === 1) {
+        r.u(1);
+        r.se();
+        r.se();
+        var c = r.ue();
+
+        for (var k = 0; k < c; k++) {
+          r.se();
+        }
+      }
+      r.ue();
+      r.u(1);
+      r.ue();
+      r.ue();
+      sps = {
+        l2: l2,
+        frame_mbs_only: r.u(1),
+        sep: sep
+      };
+    }
+
+    function forEachNal(es, cb) {
+      var i = 0,
+          n = es.length,
+          start = -1;
+
+      while (i + 3 < n) {
+        if (es[i] === 0 && es[i + 1] === 0 && es[i + 2] === 1) {
+          if (start >= 0 && cb(es.subarray(start, i))) return;
+          i += 3;
+          start = i;
+        } else i++;
+      }
+
+      if (start >= 0) cb(es.subarray(start));
+    }
+
+    function classify(pkts) {
+      var parts = [],
+          total = 0;
+
+      for (var i = 0; i < pkts.length; i++) {
+        var p = pkts[i];
+        var s = p[3] & 0x10 ? p.subarray(payloadOffset(p)) : p.subarray(188);
+        if (i === 0) s = s.subarray(9 + s[8]);
+        parts.push(s);
+        total += s.length;
+      }
+
+      var es = new Uint8Array(total),
+          o = 0;
+      parts.forEach(function (s) {
+        es.set(s, o);
+        o += s.length;
+      });
+      var info = null;
+      forEachNal(es, function (nal) {
+        var type = nal[0] & 0x1f;
+
+        if (type === 7) {
+          try {
+            parseSps(nal);
+          } catch (e) {}
+        } else if ((type === 1 || type === 5) && sps) {
+          var r = new Bits(nal.subarray(1));
+          r.ue();
+          r.ue();
+          r.ue();
+          if (sps.sep) r.u(2);
+          var frame_num = r.u(sps.l2),
+              field = 0,
+              bottom = 0;
+
+          if (!sps.frame_mbs_only) {
+            field = r.u(1);
+            if (field) bottom = r.u(1);
+          }
+
+          info = {
+            field: field,
+            bottom: bottom,
+            frame_num: frame_num,
+            idr: type === 5
+          };
+          return true;
+        }
+      });
+      return info;
+    } // первый TS-пакет второго поля: убираем PES-заголовок, снимаем PUSI, освободившееся место — в stuffing
+
+
+    function stripPesHeader(p) {
+      var af_len = p[3] & 0x20 ? p[4] : -1;
+      var off = af_len >= 0 ? 5 + af_len : 4;
+      var pay = p.subarray(off);
+      var es = pay.subarray(9 + pay[8]);
+      var q = new Uint8Array(188);
+      var nl = 183 - es.length;
+      q[0] = 0x47;
+      q[1] = p[1] & ~0x40;
+      q[2] = p[2];
+      q[3] = p[3] & 0x0f | 0x30;
+      q[4] = nl;
+
+      if (nl > 0) {
+        if (af_len > 0) {
+          q.set(p.subarray(5, 5 + af_len), 5);
+          fillBytes(q, 0xff, 5 + af_len, 5 + nl);
+        } else {
+          q[5] = 0;
+          fillBytes(q, 0xff, 6, 5 + nl);
+        }
+      }
+
+      q.set(es, 5 + nl);
+      return q;
+    }
+
+    function zeroPesLength(p) {
+      var off = payloadOffset(p);
+      p[off + 4] = 0;
+      p[off + 5] = 0;
+    }
+
+    function emitAll(pkts) {
+      for (var i = 0; i < pkts.length; i++) {
+        out.push(pkts[i]);
+      }
+    }
+
+    function finishPes(pkts) {
+      var info = classify(pkts);
+
+      if (!started) {
+        if (!info || !info.idr) return;
+        started = true;
+      }
+
+      if (pending) {
+        if (info && info.field && info.frame_num === pending.frame_num && info.bottom !== pending.bottom) {
+          zeroPesLength(pending.pkts[0]);
+          emitAll(pending.pkts);
+          out.push(stripPesHeader(pkts[0]));
+
+          for (var i = 1; i < pkts.length; i++) {
+            out.push(pkts[i]);
+          }
+
+          pending = null;
+          return;
+        }
+
+        emitAll(pending.pkts);
+        pending = null;
+      }
+
+      if (info && info.field) pending = {
+        pkts: pkts,
+        frame_num: info.frame_num,
+        bottom: info.bottom
+      };else emitAll(pkts);
+    }
+
+    function packet(p) {
+      var pid = (p[1] & 0x1f) << 8 | p[2];
+      var pusi = p[1] & 0x40;
+
+      if (pid === psi.video) {
+        if (pusi) {
+          if (current) finishPes(current);
+          current = [p];
+        } else if (current) current.push(p);
+
+        return;
+      }
+
+      if (pusi && (pid === 0 || pid === psi.pmt)) parsePsi(p, pid, psi);
+      out.push(p);
+    }
+
+    return {
+      push: function push(pkts) {
+        for (var i = 0; i < pkts.length; i++) {
+          packet(pkts[i]);
+        }
+
+        var result = out;
+        out = [];
+        return result;
+      }
+    };
+  }
+  /**
+   * Загрузка потока одним или несколькими соединениями со сшивкой по временным меткам PES.
+   * Второе соединение открывается, только если текущее не успевает за эфиром.
+   */
+
+
+  function MultiSource(url, callbacks) {
+    var STEP = 4000; // не чаще одного нового соединения за STEP мс
+
+    var MAX = 4;
+    var LAG_RATIO = 0.95; // соединение «не успевает», если эфир идёт быстрее, чем приходят данные
+
+    var WARMUP = 1500; // первые мс соединения не оцениваем
+
+    var WINDOW = 3000; // окно оценки скорости
+
+    var conns = [];
+    var active = null;
+    var last = {};
+    var video_pid = -1;
+    var closed = false;
+    var last_open = 0;
+    var fails = 0;
+    var retry_timer;
+
+    function Conn() {
+      var c = {
+        rem: new Uint8Array(0),
+        psi: {
+          pmt: -1,
+          video: -1,
+          streams: {}
+        },
+        open: {},
+        queue: [],
+        first_v: null,
+        last_v: null,
+        first_at: 0,
+        samples: [],
+        got_data: false,
+        stream: null,
+        dead: false
+      };
+
+      c.feed = function (chunk) {
+        var buf = new Uint8Array(c.rem.length + chunk.length);
+        buf.set(c.rem);
+        buf.set(chunk, c.rem.length);
+        var i = 0;
+
+        while (i + 188 <= buf.length) {
+          if (buf[i] !== 0x47) {
+            i++;
+            continue;
+          }
+
+          c.packet(copyBytes(buf, i, i + 188));
+          i += 188;
+        }
+
+        c.rem = copyBytes(buf, i);
+      };
+
+      c.packet = function (p) {
+        var pid = (p[1] & 0x1f) << 8 | p[2];
+        var pusi = p[1] & 0x40;
+
+        if (pid === 0 || pid === c.psi.pmt) {
+          if (pusi) {
+            parsePsi(p, pid, c.psi);
+            if (video_pid < 0 && c.psi.video >= 0) video_pid = c.psi.video;
+          }
+
+          if (c === active) callbacks.data([p], null); // PSI берём только из активного соединения
+
+          return;
+        }
+
+        if (!(pid in c.psi.streams)) {
+          if (c === active) callbacks.data([p], null);
+          return;
+        }
+
+        if (pusi) {
+          if (c.open[pid]) c.unit(c.open[pid]);
+          c.open[pid] = {
+            pid: pid,
+            ts: pesTimestamp(p),
+            pkts: [p]
+          };
+        } else if (c.open[pid]) c.open[pid].pkts.push(p);
+      };
+
+      c.unit = function (u) {
+        if (u.pid === video_pid && u.ts !== null) {
+          if (c.first_v === null) {
+            c.first_v = u.ts;
+            c.first_at = Date.now();
+          }
+
+          c.last_v = u.ts;
+          var now = Date.now(); // выборки начинаем после WARMUP: в первые секунды сервер отдаёт буфер быстрее эфира
+
+          if (now - c.first_at >= WARMUP && (!c.samples.length || now - c.samples[c.samples.length - 1][0] >= 250)) c.samples.push([now, u.ts]);
+          if (c.samples.length > 40) c.samples.shift();
+        }
+
+        if (c === active) {
+          emit(u);
+          checkSwitch();
+        } else c.queue.push(u);
+      };
+
+      return c;
+    }
+
+    function emit(u) {
+      if (u.ts === null) return callbacks.data(u.pkts, u);
+      var l = last[u.pid];
+
+      if (l === undefined || tsDiff(u.ts, l) > 0) {
+        last[u.pid] = u.ts;
+        callbacks.data(u.pkts, u);
+      }
+    }
+
+    function nextOf(c) {
+      var i = conns.indexOf(c);
+      return i >= 0 ? conns[i + 1] : null;
+    }
+
+    function makeActive(c) {
+      active = c;
+      var q = c.queue;
+      c.queue = [];
+      q.forEach(emit);
+    }
+
+    function checkSwitch() {
+      var n = nextOf(active);
+      if (!n || n.first_v === null || last[video_pid] === undefined) return; // активное соединение догнало начало следующего — переключаемся
+
+      if (tsDiff(last[video_pid], n.first_v) >= 0) {
+        var old = active;
+        makeActive(n);
+        drop(old);
+      }
+    }
+
+    function drop(c) {
+      c.dead = true;
+      var i = conns.indexOf(c);
+      if (i >= 0) conns.splice(i, 1);
+      if (c.stream) c.stream.abort();
+    }
+
+    function open() {
+      if (closed) return;
+      var c = Conn();
+      conns.push(c);
+      last_open = Date.now();
+      if (!active) active = c;
+      c.stream = openStream(url, {
+        data: function data(chunk) {
+          if (c.dead || closed) return;
+
+          if (!c.got_data) {
+            c.got_data = true;
+            fails = 0;
+          }
+
+          c.feed(chunk);
+        },
+        // XHR скоро упрётся в лимит — заранее открываем смену, переключимся на неё без разрыва
+        rotate: function rotate() {
+          if (!c.dead && !closed && conns[conns.length - 1] === c && conns.length < MAX) open();
+        },
+        end: function end() {
+          return ended(c);
+        },
+        error: function error(msg) {
+          return ended(c, msg);
+        }
+      });
+    }
+
+    function ended(c, msg) {
+      if (c.dead || closed) return;
+      var was_active = c === active;
+      var n = nextOf(c);
+      if (!c.got_data) fails++;
+      drop(c);
+
+      if (fails > 5) {
+        closed = true;
+        callbacks.error(msg || 'Connection failed');
+        return;
+      }
+
+      if (was_active) {
+        if (n) makeActive(n);else {
+          active = null;
+          retry_timer = setTimeout(open, fails ? 1000 : 0);
+        }
+      }
+    } // скорость поступления эфира за последние WINDOW мс (стартовая «пачка» от сервера не искажает оценку)
+
+
+    function lagging(c) {
+      if (!c || c.last_v === null || !c.samples.length) return false;
+      var now = Date.now();
+      if (now - c.first_at < WARMUP) return false;
+      var from = null;
+
+      for (var i = c.samples.length - 1; i >= 0; i--) {
+        if (now - c.samples[i][0] >= WINDOW) {
+          from = c.samples[i];
+          break;
+        }
+      }
+
+      if (!from) return false;
+      return tsDiff(c.last_v, from[1]) / 90 < (now - from[0]) * LAG_RATIO;
+    }
+
+    var timer = setInterval(function () {
+      if (closed || !active) return;
+      var newest = conns[conns.length - 1];
+      if (conns.length < MAX && Date.now() - last_open >= STEP && lagging(newest)) open();
+    }, 250);
+    open();
+    return {
+      videoPid: function videoPid() {
+        return video_pid;
+      },
+      connections: function connections() {
+        return conns.length;
+      },
+      close: function close() {
+        closed = true;
+        clearInterval(timer);
+        clearTimeout(retry_timer);
+        conns.slice().forEach(drop);
+      }
+    };
+  }
+  /**
+   * Загрузчик для mpegts.js (config.customLoader): MultiSource + FieldJoiner + стартовый буфер.
+   * Наследуем mpegts.BaseLoader — статусы, колбэки и destroy берём из библиотеки.
+   * Вызывать только после загрузки mpegts.js.
+   */
+
+
+  function createLoaderClass(prebuffer) {
+    var Base = mpegts.BaseLoader;
+    var Status = mpegts.LoaderStatus;
+
+    function TsLoader() {
+      Base.call(this, 'lampa-ts-loader');
+      this._needStash = true;
+      this._source = null;
+      this._received = 0;
+    }
+
+    TsLoader.prototype = Object.create(Base.prototype);
+    TsLoader.prototype.constructor = TsLoader;
+
+    TsLoader.prototype.open = function (data_source) {
+      var _this = this;
+
+      var joiner = FieldJoiner();
+      var held = [];
+      var released = prebuffer <= 0;
+      var t0 = null;
+
+      var deliver = function deliver(buf) {
+        _this._status = Status.kBuffering;
+        var start = _this._received;
+        _this._received += buf.byteLength;
+        if (_this.onDataArrival) _this.onDataArrival(buf.buffer, start, _this._received);
+      };
+
+      this._status = Status.kConnecting;
+      this._source = MultiSource(data_source.url, {
+        data: function data(pkts, unit) {
+          pkts = joiner.push(pkts);
+
+          if (pkts.length && _this._status !== Status.kIdle) {
+            var buf = new Uint8Array(pkts.length * 188);
+
+            for (var i = 0; i < pkts.length; i++) {
+              buf.set(pkts[i], i * 188);
+            }
+
+            if (released) deliver(buf);else held.push(buf);
+          } // копим первые секунды эфира, чтобы колебания скорости не вызывали остановок
+
+
+          if (!released && unit && unit.ts !== null && unit.pid === _this._source.videoPid()) {
+            if (t0 === null) t0 = unit.ts;else if (tsDiff(unit.ts, t0) >= prebuffer * 90000) {
+              released = true;
+              held.forEach(deliver);
+              held = [];
+            }
+          }
+        },
+        error: function error(msg) {
+          _this._status = Status.kError;
+          if (_this.onError) _this.onError(mpegts.LoaderErrors.EXCEPTION, {
+            code: -1,
+            msg: msg
+          });
+        }
+      });
+    };
+
+    TsLoader.prototype.abort = function () {
+      if (this._source) this._source.close();
+      this._source = null;
+      this._status = Status.kComplete;
+    };
+
+    TsLoader.prototype.destroy = function () {
+      this.abort();
+      Base.prototype.destroy.call(this);
+    };
+
+    return TsLoader;
+  }
+
+  function libPath() {
+    var file = 'mpegts/mpegts.js';
+    return window.location.protocol == 'file:' || window.location.href.indexOf('chrome-extension') > -1 ? object$2.github_lampa + 'vender/' + file : './vender/' + file;
+  }
+  /**
+   * Загрузка mpegts.js. Без Promise: в старых движках его может не быть до загрузки библиотеки
+   * (mpegts.js сам ставит полифил Promise и Object.assign)
+   * @param {function(string?)} done - вызывается с текстом ошибки или без аргументов при успехе
+   */
+
+
+  function loadLibrary(done) {
+    if (typeof mpegts !== 'undefined') return done();
+    lib_wait.push(done);
+    if (loading$3) return;
+    loading$3 = true;
+    Utils$1.putScriptAsync([libPath()], function () {
+      loading$3 = false;
+      var waiters = lib_wait;
+      lib_wait = [];
+      waiters.forEach(function (w) {
+        return typeof mpegts !== 'undefined' ? w() : w('mpegts.js not loaded');
+      });
+    }, false, false, false);
+  }
+  /**
+   * Можно ли играть TS через MSE на этой платформе
+   */
+
+
+  function supported$1() {
+    if (Platform.is('tizen') && Storage.field('player') == 'tizen') return false;
+    if (Platform.is('orsay') && Storage.field('player') == 'orsay') return false;
+    var MS = window.MediaSource || window.WebKitMediaSource || window.ManagedMediaSource; // сеть: fetch со стримом или XMLHttpRequest — второй есть всегда, поэтому достаточно MSE и типизированных массивов
+
+    return !!(MS && MS.isTypeSupported && MS.isTypeSupported('video/mp4; codecs="avc1.640028,mp4a.40.2"') && typeof Uint8Array !== 'undefined' && typeof XMLHttpRequest !== 'undefined');
+  }
+  /**
+   * Расширения, которые точно не сырой MPEG-TS (их играет браузер, hls.js или dash.js)
+   */
+
+
+  var NOT_TS_EXT = /\.(m3u8?|mpd|mp4|m4v|m4s|mkv|webm|avi|mov|flv|wmv|mp3|aac|m4a|ogg|oga|ogv|opus|flac|wav|jpe?g|png|gif|webp|svg|html?|json|xml|txt|srt|vtt|ass)$/i;
+  /**
+   * Признаки сырого MPEG-TS в ссылке. Чем больше узнаём по ссылке, тем меньше лишних запросов,
+   * но это только ускорение: всё, что сюда не попало, распознаётся по содержимому (sniff).
+   */
+
+  var TS_URL_HINTS = [/\.(ts|mts|m2t|m2ts|trp|tp)$/i, // файл/поток .ts (Xtream Codes /live/u/p/1.ts и др.)
+  /\/mpegts(\/|$)/i, // Flussonic: /STREAM/mpegts, /streaming/mpegts/STREAM
+  /\/(udp|rtp)\/@?[\d.]+:\d+/i, // udpxy, msd_lite: /udp/239.0.0.1:1234
+  /\/play\/[\w\-]+\/?$/i, // Astra / Cesbo: /play/a023
+  /\/stream\/(channel|channelid|channelnumber|channelname|service|mux)\//i, // TVHeadend
+  /\/\d+:0:[\da-f]+:[\da-f]+:/i, // Enigma2: :8001/1:0:1:2EF4:441:1:C00000:0:0:0:
+  /\/(auto|tuner\d+)\/v[\d.]+$/i, // HDHomeRun: :5004/auto/v5.1
+  /\/live\/[^/]+\/[^/]+\/\d+\/?$/i // Xtream Codes без расширения: /live/USER/PASS/123
+  ];
+  var TS_QUERY_HINT = /[?&](output|format|container|type|stream_type|ext)=(ts|mpegts|mpeg-?ts|m2ts)(&|$)/i;
+
+  function splitUrl(src) {
+    var s = String(src || '').split('#')[0];
+    var q = s.indexOf('?');
+    return {
+      path: q >= 0 ? s.slice(0, q) : s,
+      query: q >= 0 ? s.slice(q) : ''
+    };
+  }
+  /**
+   * Ссылка явно похожа на сырой MPEG-TS поток — можно сразу запускать mpegts.js
+   */
+
+
+  function match$1(src) {
+    if (!src || !/^https?:\/\//i.test(src)) return false;
+    var u = splitUrl(src);
+    if (NOT_TS_EXT.test(u.path)) return false;
+    return TS_URL_HINTS.some(function (r) {
+      return r.test(u.path);
+    }) || TS_QUERY_HINT.test(u.query) || /[?&]profile=pass(&|$)/i.test(u.query);
+  }
+  /**
+   * Ссылка может оказаться MPEG-TS: http(s) и без расширения другого известного формата.
+   * Такие ссылки проверяем по содержимому (sniff), прежде чем решать, кто их играет.
+   */
+
+
+  function probable(src) {
+    if (!src || !/^https?:\/\//i.test(src)) return false;
+    return !NOT_TS_EXT.test(splitUrl(src).path);
+  }
+  /**
+   * Content-Type ответа: true — MPEG-TS, false — точно другой формат, null — неизвестно, смотрим байты
+   * (серверы часто отдают TS как application/octet-stream или вовсе без типа)
+   */
+
+
+  function typeContent(ct) {
+    ct = String(ct || '').toLowerCase();
+    if (/mp2t|mpegts|mpeg-ts|x-mpegts/.test(ct)) return true;
+    if (/mpegurl|dash\+xml|video\/(mp4|webm|x-matroska|quicktime|x-flv)|audio\/|text\/|json|image\//.test(ct)) return false;
+    return null;
+  }
+  /**
+   * В буфере есть 4 пакета TS подряд (0x47 каждые 188 байт) с любого смещения внутри первого пакета
+   */
+
+
+  function hasSync(buf) {
+    for (var i = 0; i < 188 && i + 564 < buf.length; i++) {
+      if (buf[i] === 0x47 && buf[i + 188] === 0x47 && buf[i + 376] === 0x47 && buf[i + 564] === 0x47) return true;
+    }
+
+    return false;
+  }
+  /**
+   * Определяем MPEG-TS по ответу сервера:
+   * 1. Content-Type video/mp2t (и родственные) — сразу да; HLS/DASH/mp4/html — сразу нет.
+   * 2. Иначе по байтам: пакеты TS по 188 байт начинаются с 0x47 — ищем 4 синхробайта подряд.
+   */
+
+
+  function sniff(src, done) {
+    var finished = false;
+    var buf = new Uint8Array(0);
+    var stream = null;
+    var timer = setTimeout(function () {
+      return finish(false);
+    }, 8000);
+
+    function finish(result) {
+      if (finished) return;
+      finished = true;
+      clearTimeout(timer);
+      if (stream) stream.abort();
+      done(result);
+    }
+
+    stream = openStream(src, {
+      headers: function headers(ct) {
+        var type = typeContent(ct);
+        if (type !== null) finish(type);
+      },
+      data: function data(chunk) {
+        if (finished) return;
+        var nb = new Uint8Array(buf.length + chunk.length);
+        nb.set(buf);
+        nb.set(chunk, buf.length);
+        buf = nb;
+        if (buf.length >= 188 * 5) finish(hasSync(buf));
+      },
+      end: function end() {
+        return finish(hasSync(buf));
+      },
+      error: function error() {
+        return finish(false);
+      }
+    }); // ответ мог прийти синхронно (ошибка send) — тогда stream ещё не был присвоен
+
+    if (finished) stream.abort();
+  }
+  /**
+   * Запуск
+   * @param {string} src
+   * @param {HTMLVideoElement} video
+   * @param {{play: function, error: function}} callbacks
+   */
+
+
+  function create$9(src, video, callbacks) {
+    destroy$c();
+    var token = {};
+    source$2 = token;
+    loadLibrary(function (load_error) {
+      if (source$2 !== token) return;
+
+      if (load_error) {
+        console.log('Player', 'mpegts.js load error:', load_error);
+        return callbacks.error(load_error);
+      }
+
+      console.log('Player', 'mpegts.js start:', src);
+
+      try {
+        player$1 = mpegts.createPlayer({
+          type: 'mpegts',
+          isLive: true,
+          url: src
+        }, {
+          enableWorker: false,
+          // свой загрузчик работает только в основном потоке
+          enableStashBuffer: true,
+          stashInitialSize: 512 * 1024,
+          liveBufferLatencyChasing: false,
+          lazyLoad: false,
+          customLoader: createLoaderClass(3)
+        });
+        player$1.on(mpegts.Events.ERROR, function (type, detail, info) {
+          console.log('Player', 'mpegts.js error:', type, detail, info && info.msg);
+          if (type === mpegts.ErrorTypes.NETWORK_ERROR) callbacks.error('Network error: ' + (info && info.msg || detail));
+        });
+        player$1.attachMediaElement(video);
+        player$1.load();
+      } catch (e) {
+        console.log('Player', 'mpegts.js start error:', e.message);
+        destroy$c();
+        return callbacks.error(e.message);
+      }
+
+      callbacks.play();
+    });
+  }
+
+  function isActive$2() {
+    return !!source$2;
+  }
+
+  function destroy$c() {
+    var was = !!source$2;
+    source$2 = null;
+
+    if (player$1) {
+      try {
+        player$1.pause();
+        player$1.unload();
+        player$1.detachMediaElement();
+        player$1.destroy();
+      } catch (e) {}
+
+      player$1 = null;
+    }
+
+    return was;
+  }
+
+  var TsStream = {
+    supported: supported$1,
+    match: match$1,
+    probable: probable,
+    sniff: sniff,
+    openStream: openStream,
+    typeContent: typeContent,
+    hasSync: hasSync,
+    create: create$9,
     isActive: isActive$2,
     destroy: destroy$c
   };
@@ -28369,6 +29517,8 @@
   var _normalization;
 
   var subs_shown = false; // субтитры показаны (subsview) — для достижения «Читатель»
+  var ts_fallback_src = ''; // ссылка, для которой уже пробовали mpegts.js
+
   var suspended = null;
   var restoring$1 = false;
   var reattached = false;
@@ -28490,6 +29640,7 @@
             fatal: true
           });
         } else if (error.code == 4) {
+          if (tryTsFallback()) return;
           listener$9.send('error', {
             error: Lang.translate('player_error_two'),
             fatal: true
@@ -28929,7 +30080,77 @@
           });
         } else load$4(src);
       } else load$4(src);
+    } else if (TsStream.supported() && TsStream.match(src)) {
+      console.log('Player', 'use mpegts.js for:', src);
+      loadTs(src);
+    } else if (TsStream.supported() && PlayerIPTV.playning() && TsStream.probable(src)) {
+      // IPTV: ссылки на каналы часто без расширения — сперва смотрим, что отдаёт сервер
+      probeTs(src);
     } else load$4(src);
+  }
+  /**
+   * Проверяем содержимое ссылки: MPEG-TS — mpegts.js, иначе — как обычно браузером
+   * @param {string} src
+   */
+
+
+  function probeTs(src) {
+    ts_fallback_src = src; // при ошибке браузера повторно не проверяем
+
+    console.log('Player', 'checking stream type:', src);
+    TsStream.sniff(src, function (is_ts) {
+      if (ts_fallback_src !== src) return; // уже переключили канал или закрыли плеер
+
+      if (is_ts) {
+        console.log('Player', 'stream is MPEG-TS, use mpegts.js');
+        loadTs(src);
+      } else load$4(src);
+    });
+  }
+  /**
+   * Запуск сырого MPEG-TS потока через mpegts.js
+   * @param {string} src
+   */
+
+
+  function loadTs(src) {
+    HlsStream.destroyParser();
+    DashStream.destroy();
+    ts_fallback_src = src;
+    TsStream.create(src, _video, {
+      play: play$4,
+      error: function error(msg) {
+        return listener$9.send('error', {
+          error: msg,
+          fatal: true
+        });
+      }
+    });
+  }
+  /**
+   * Браузер не смог открыть ссылку (MEDIA_ERR_SRC_NOT_SUPPORTED).
+   * Если это сырой MPEG-TS, переключаемся на mpegts.js.
+   * @returns {boolean} true - ошибку обрабатываем сами
+   */
+
+
+  function tryTsFallback() {
+    var src = _video && _video.getAttribute ? _video.getAttribute('src') : '';
+    if (!src || !/^https?:/i.test(src) || TsStream.isActive() || ts_fallback_src == src || !TsStream.supported()) return false;
+    ts_fallback_src = src;
+    console.log('Player', 'native playback failed, checking for MPEG-TS:', src);
+    TsStream.sniff(src, function (is_ts) {
+      if (!_video || _video.getAttribute('src') !== src) return;
+
+      if (is_ts) {
+        console.log('Player', 'stream is MPEG-TS, use mpegts.js');
+        loadTs(src);
+      } else listener$9.send('error', {
+        error: Lang.translate('player_error_two'),
+        fatal: true
+      });
+    });
+    return true;
   }
   /**
    * Начать загрузку
@@ -28940,6 +30161,7 @@
   function load$4(src) {
     HlsStream.destroyParser();
     DashStream.destroy();
+    TsStream.destroy();
     _video.src = src;
     console.log('Player', 'video load url:', src);
 
@@ -29175,6 +30397,8 @@
     clearTimeout(click_timer);
     var hls_destroyed = HlsStream.destroy();
     var dash_destroyed = DashStream.destroy();
+    TsStream.destroy();
+    ts_fallback_src = '';
     if (!keepPip) exitFromPIP();
 
     if (_video && !keepPip && !(hls_destroyed || dash_destroyed)) {
@@ -63721,6 +64945,7 @@
     player_pip: 'Уменьшить',
     player_volume: 'Громкость',
     player_time_end: 'Конец в',
+    player_live: 'Прямой эфир',
     broadcast_open: 'Открыть карточку на другом устройстве',
     broadcast_play: 'Выберите устройство для просмотра',
     card_new_episode: 'Новая серия',
@@ -65544,6 +66769,7 @@
     player_pip: 'Minimize',
     player_volume: 'Volume',
     player_time_end: 'Ends at',
+    player_live: 'Live',
     player_ai_agent_info: 'Want to know more about the video? Ask the AI assistant and it will provide you with a mood chart, brief plot summary, and highlights.',
     player_ai_agent_ask_plot: 'Brief plot',
     player_ai_agent_ask_moods: 'Show chart',
@@ -70343,8 +71569,8 @@
     console.log('App', 'is PWA:', Utils$1.isPWA());
     console.log('App', 'platform:', Storage.get('platform', 'noname'));
     console.log('App', 'version:', object$2.app_version);
-    console.log('App', 'build date:', '2026-12-12 08:57');
-    console.log('App', 'hash', '5e52d068e5f0bd381a644b0c12601e38');
+    console.log('App', 'build date:', '2026-12-13 09:02');
+    console.log('App', 'hash', '836d47cb21c1b4b124dcea35f8330471');
     console.log('App', 'location:', location.href); // Записываем uid
 
     if (!Storage.get('lampa_uid', '')) Storage.set('lampa_uid', Utils$1.uid()); // Ренедрим лампу

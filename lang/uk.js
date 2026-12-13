@@ -1453,6 +1453,7 @@ export default {
     player_pip: 'Зменшити',
     player_volume: 'Гучність',
     player_time_end: 'Кінець о',
+    player_live: 'Прямий ефір',
     player_ai_agent_info: 'Хочете дізнатися більше про відео? Запитайте AI-асистента, і він надасть вам графік настроїв, короткий сюжет та цікаві моменти.',
     player_ai_agent_ask_plot: 'Коротко про сюжет',
     player_ai_agent_ask_moods: 'Показати графік',
