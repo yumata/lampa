@@ -263,6 +263,8 @@ export default {
     settings_server_link_one_descr: 'Укажите основную ссылку на TorrServer',
     settings_server_link_two: 'Дополнительная ссылка',
     settings_server_link_two_descr: 'Укажите дополнительную ссылку на TorrServer',
+    settings_server_other: 'Другой торрент-сервер',
+    settings_server_other_descr: 'Адрес торрент-сервера, который работает через плагин. Видео с него считаются торрентами',
     settings_server_additionally: 'Дополнительно',
     settings_server_client: 'Встроенный клиент',
     settings_server_client_descr: 'Использовать встроенный JS-клиент TorrServer, иначе запускается системный.',

@@ -219,6 +219,8 @@ export default {
     settings_server_link_one_descr: 'Especifique o link principal para a aplicação TorrServer',
     settings_server_link_two: 'Endereço secundário',
     settings_server_link_two_descr: 'Fornecer um link adicional para a aplicação TorrServer',
+    settings_server_other: 'Outro servidor de torrents',
+    settings_server_other_descr: 'Endereço de um servidor de torrents que funciona através de um plugin. Os seus vídeos são considerados torrents',
     settings_server_additionally: 'Adicionalmente',
     settings_server_client: 'Cliente incorporado',
     settings_server_client_descr: 'Use o cliente TorrServer JS embutido, caso contrário o sistema será iniciado.',

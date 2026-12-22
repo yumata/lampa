@@ -263,6 +263,8 @@ export default {
     settings_server_link_one_descr:  'Podaj główny adres TorrServer',
     settings_server_link_two:  'Dodatkowy adres',
     settings_server_link_two_descr:  'Podaj dodatkowy adres TorrServer',
+    settings_server_other: 'Inny serwer torrentów',
+    settings_server_other_descr: 'Adres serwera torrentów działającego przez wtyczkę. Filmy z niego są traktowane jako torrenty',
     settings_server_additionally:  'Dodatkowo',
     settings_server_client:  'Wbudowany klient',
     settings_server_client_descr:  'Używaj wbudowanego klienta JS TorrServer, w przeciwnym razie uruchamiany będzie systemowy.',

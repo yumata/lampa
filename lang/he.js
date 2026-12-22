@@ -205,6 +205,8 @@ export default {
     settings_server_link_one_descr: 'סמן את הקישור הראשי לתסריט TorrServer',
     settings_server_link_two: 'קישור נוסף',
     settings_server_link_two_descr: 'ספק קישור נוסף לתסריט TorrServer',
+    settings_server_other: 'שרת טורנט אחר',
+    settings_server_other_descr: 'כתובת של שרת טורנט שפועל דרך תוסף. סרטונים ממנו נחשבים לטורנטים',
     settings_server_additionally: 'בנוסף',
     settings_server_client: 'לקוח משובץ',
     settings_server_client_descr: 'השתמש בלקוח המובנה בTorrServe JS, אחרת המערכת אחת מתחילה.',

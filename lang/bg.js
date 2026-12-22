@@ -220,6 +220,8 @@ export default {
     settings_server_link_one_descr: 'Укажете главната връзка към TorrServer-а',
     settings_server_link_two: 'Допълнителна връзка',
     settings_server_link_two_descr: 'Укажете допълнителна връзка към TorrServer-а',
+    settings_server_other: 'Друг торент сървър',
+    settings_server_other_descr: 'Адрес на торент сървър, който работи чрез плъгин. Видеата от него се считат за торенти',
     settings_server_additionally: 'Допълнително',
     settings_server_client: 'Вграден клиент',
     settings_server_client_descr: 'Използване на вграденият TorrServe JS клиент, в противен случай ще се стартира системният клиент.',

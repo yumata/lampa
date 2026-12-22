@@ -260,6 +260,8 @@ export default {
     settings_server_link_one_descr: "Uveďte hlavní odkaz na TorrServer",
     settings_server_link_two: "Doplňkový odkaz",
     settings_server_link_two_descr: "Uveďte doplňkový odkaz na TorrServer",
+    settings_server_other: 'Jiný torrent server',
+    settings_server_other_descr: 'Adresa torrent serveru, který funguje přes plugin. Videa z něj se považují za torrenty',
     settings_server_additionally: "Doplňkově",
     settings_server_client: "Vestavěný klient",
     settings_server_client_descr: "Použít vestavěný JS klient TorrServer, jinak se spustí systémový.",

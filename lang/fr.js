@@ -221,6 +221,8 @@ export default {
     settings_server_link_one_descr: 'Lien principal vers le script TorrServer',
     settings_server_link_two: 'Lien secondaire',
     settings_server_link_two_descr: 'Lien supplémentaire vers le script TorrServer',
+    settings_server_other: 'Autre serveur torrent',
+    settings_server_other_descr: 'Adresse d’un serveur torrent qui fonctionne via un plugin. Ses vidéos sont considérées comme des torrents',
     settings_server_additionally: 'Additionnel',
     settings_server_client: 'Client intégré',
     settings_server_client_descr: 'Utiliser le client JS TorrServer intégré, sinon le client système sera lancé.',

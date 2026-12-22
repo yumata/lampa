@@ -207,6 +207,8 @@ export default {
     settings_server_link_one_descr: '指定TorrServer脚本的主链接',
     settings_server_link_two: '额外链接',
     settings_server_link_two_descr: '提供TorrServer脚本的额外链接',
+    settings_server_other: '其他种子服务器',
+    settings_server_other_descr: '通过插件工作的种子服务器地址。来自该服务器的视频视为种子',
     settings_server_additionally: '高级',
     settings_server_client: '内置客户端',
     settings_server_client_descr: '使用内置的TorrServer JS客户端，否则系统启动。',

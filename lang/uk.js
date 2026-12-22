@@ -209,6 +209,8 @@ export default {
     settings_server_link_one_descr: 'Вкажіть основне посилання на скрипт TorrServer',
     settings_server_link_two: 'Додаткове посилання',
     settings_server_link_two_descr: 'Вкажіть додаткове посилання на скрипт TorrServer',
+    settings_server_other: 'Інший торент-сервер',
+    settings_server_other_descr: 'Адреса торент-сервера, який працює через плагін. Відео з нього вважаються торентами',
     settings_server_additionally: 'Додатково',
     settings_server_client: 'Вбудований клієнт',
     settings_server_client_descr: 'Використовувати вбудований JS-клієнт TorrServer, інакше запускається системний.',

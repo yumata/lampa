@@ -209,6 +209,8 @@ export default {
     settings_server_link_one_descr: 'Nurodykite pagrindinę nuorodą į TorrServer skriptą',
     settings_server_link_two: 'Papildoma nuoroda',
     settings_server_link_two_descr: 'Nurodykite papildomą nuorodą į TorrServer skriptą',
+    settings_server_other: 'Kitas torentų serveris',
+    settings_server_other_descr: 'Torentų serverio, veikiančio per įskiepį, adresas. Jo vaizdo įrašai laikomi torentais',
     settings_server_additionally: 'Papildomai',
     settings_server_client: 'Integruotas klientas',
     settings_server_client_descr: 'Naudoti integruotą TorrServer JS klientą, kitaip paleidžiamas sisteminis.',

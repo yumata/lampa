@@ -221,6 +221,8 @@ export default {
     settings_server_link_one_descr: 'Specifică linkul principal către scriptul TorrServer',
     settings_server_link_two: 'Link adițional',
     settings_server_link_two_descr: 'Introdu un link secundar către script-ul TorrServer',
+    settings_server_other: 'Alt server torrent',
+    settings_server_other_descr: 'Adresa unui server torrent care funcționează printr-un plugin. Videoclipurile de pe el sunt considerate torrente',
     settings_server_additionally: 'Adițional',
     settings_server_client: 'Client integrat',
     settings_server_client_descr: 'Folosește clientul JS TorrServer încorporat, altfel va porni cel de sistem.',
