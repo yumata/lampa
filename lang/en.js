@@ -908,6 +908,11 @@ export default {
     card_history_descr: 'Look in the menu (History)',
 
     keyboard_listen: 'Speak, I\'m listening...',
+    keyboard_voice: 'Voice',
+    keyboard_space: 'Space',
+    keyboard_erase: 'Erase',
+    keyboard_find: 'Find',
+    search_recent: 'Recent searches',
     keyboard_nomic: 'No microphone access',
 
     notice_new_quality: 'New quality available',

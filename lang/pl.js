@@ -1104,6 +1104,11 @@ export default {
     card_history_descr:  'Zobacz w menu (Historia)',
 
     keyboard_listen:  'Mów, słucham...',
+    keyboard_voice: 'Głos',
+    keyboard_space: 'Spacja',
+    keyboard_erase: 'Usuń',
+    keyboard_find: 'Znajdź',
+    search_recent: 'Ostatnie wyszukiwania',
     keyboard_nomic:  'Brak dostępu do mikrofonu',
 
     notice_new_quality:  'Dostępna nowa jakość',

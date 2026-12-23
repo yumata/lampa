@@ -906,6 +906,11 @@ export default {
     card_history_descr: 'Voir dans le menu (Historique)',
 
     keyboard_listen: 'Parlez, j\'écoute...',
+    keyboard_voice: 'Voix',
+    keyboard_space: 'Espace',
+    keyboard_erase: 'Effacer',
+    keyboard_find: 'Trouver',
+    search_recent: 'Recherches récentes',
     keyboard_nomic: 'Aucun accès au microphone',
 
     notice_new_quality: 'Nouvelle qualité disponible',

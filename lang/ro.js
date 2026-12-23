@@ -906,6 +906,11 @@ export default {
     card_history_descr: 'Vezi în meniu (Istoric)',
 
     keyboard_listen: 'Vorbește, ascult...',
+    keyboard_voice: 'Voce',
+    keyboard_space: 'Spațiu',
+    keyboard_erase: 'Șterge',
+    keyboard_find: 'Caută',
+    search_recent: 'Căutări recente',
     keyboard_nomic: 'Fără acces la microfon',
 
     notice_new_quality: 'Calitate nouă disponibilă',

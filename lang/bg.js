@@ -906,6 +906,11 @@ export default {
     card_history_descr: 'Виж менюто (История)',
 
     keyboard_listen: 'Говори, аз слушам...',
+    keyboard_voice: 'Глас',
+    keyboard_space: 'Интервал',
+    keyboard_erase: 'Изтрий',
+    keyboard_find: 'Търси',
+    search_recent: 'Скорошни търсения',
     keyboard_nomic: 'Няма достъп до микрофона',
 
     notice_new_quality: 'Налично ново качество',

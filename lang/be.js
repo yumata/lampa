@@ -910,6 +910,11 @@ export default {
     card_history_descr: 'Глядзіце ў меню (Гісторыя)',
 
     keyboard_listen: 'Гаварыце, я слухаю...',
+    keyboard_voice: 'Голас',
+    keyboard_space: 'Прабел',
+    keyboard_erase: 'Сцерці',
+    keyboard_find: 'Знайсці',
+    search_recent: 'Нядаўнія запыты',
     keyboard_nomic: 'Няма доступу да мікрафона',
 
     notice_new_quality: 'Даступна новая якасць',

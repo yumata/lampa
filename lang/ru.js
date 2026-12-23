@@ -1129,6 +1129,11 @@ export default {
     card_history_descr: 'Смотрите в меню (История)',
 
     keyboard_listen: 'Говорите, я слушаю...',
+    keyboard_voice: 'Голос',
+    keyboard_space: 'Пробел',
+    keyboard_erase: 'Стереть',
+    keyboard_find: 'Найти',
+    search_recent: 'Недавние запросы',
     keyboard_nomic: 'Нет доступа к микрофону',
 
     notice_new_quality: 'Доступно новое качество',

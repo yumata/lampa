@@ -1027,6 +1027,11 @@ export default {
     card_history_descr: "Sledujte v menu (Historie)",
 
     keyboard_listen: "Mluvte, poslouchám...",
+    keyboard_voice: 'Hlas',
+    keyboard_space: 'Mezera',
+    keyboard_erase: 'Smazat',
+    keyboard_find: 'Najít',
+    search_recent: 'Nedávná hledání',
     keyboard_nomic: "Není přístup k mikrofonu",
 
     notice_new_quality: "Dostupná nová kvalita",
