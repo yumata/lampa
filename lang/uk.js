@@ -992,6 +992,9 @@ export default {
     notice_socket_reply: 'Відповів(ла) на ваш коментар до «{title}»',
     notice_friend_recommend: 'Порада друга',
     notice_friend_recommend_text: 'Радить подивитися',
+    notice_person_movie: 'Новий фільм',
+    notice_person_movie_text: 'Ви підписані на сповіщення про нові фільми',
+    subscribe_person_success: 'Ви підписалися. Повідомимо, коли вийде новий фільм',
     watch_history_all: 'Усі',
     watch_history_of_total: '{watched} з {total} {episodes}',
     watch_history_episodes: 'серія|серії|серій',
@@ -1279,6 +1282,8 @@ export default {
     player_normalization_preset_loud_descr: 'Вибухи та гучна музика тихіше, діалоги на тому ж рівні — для перегляду вночі',
     player_normalization_loud_title: 'Сила приглушення гучних звуків',
     storage_quota_exceeded: 'Перевищено ліміт сховища. Очистіть кеш і спробуйте ще раз.',
+    storage_key: 'Ключ',
+    storage_value: 'Значення',
     settings_cub_domain: 'Основний домен',
 
     title_ai_assistant: 'AI-асистент',

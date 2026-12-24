@@ -924,6 +924,9 @@ export default {
     notice_socket_reply: 'A répondu à votre commentaire sur « {title} »',
     notice_friend_recommend: 'Recommandation d\'un ami',
     notice_friend_recommend_text: 'Recommande de regarder',
+    notice_person_movie: 'Nouveau film',
+    notice_person_movie_text: 'Vous êtes abonné aux notifications de nouveaux films',
+    subscribe_person_success: 'Abonnement activé. Nous vous préviendrons à la sortie d’un nouveau film',
     watch_history_all: 'Tout',
     watch_history_of_total: '{watched} sur {total} {episodes}',
     watch_history_episodes: 'épisode|épisodes',
@@ -1303,6 +1306,8 @@ export default {
     player_normalization_preset_loud_descr: 'Explosions et musique forte plus basses, dialogues inchangés — pour regarder la nuit',
     player_normalization_loud_title: 'Force de l’atténuation des sons forts',
     storage_quota_exceeded: 'Quota de stockage dépassé. Videz le cache.',
+    storage_key: 'Clé',
+    storage_value: 'Valeur',
     settings_cub_domain: 'Domaine principal',
 
     title_ai_assistant: 'Assistant IA',

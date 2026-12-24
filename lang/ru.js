@@ -1147,6 +1147,9 @@ export default {
     notice_socket_reply: 'Ответил(а) на ваш комментарий к «{title}»',
     notice_friend_recommend: 'Совет друга',
     notice_friend_recommend_text: 'Советует посмотреть',
+    notice_person_movie: 'Новый фильм',
+    notice_person_movie_text: 'Вы подписаны на уведомления о новых фильмах',
+    subscribe_person_success: 'Вы подписались. Сообщим, когда выйдет новый фильм',
     watch_history_all: 'Все',
     watch_history_of_total: '{watched} из {total} {episodes}',
     watch_history_episodes: 'серия|серии|серий',
@@ -1430,6 +1433,8 @@ export default {
     pincode_use_toggle: 'Нажмите и удерживайте кнопку OK, чтобы сменить раскладку.',
 
     storage_quota_exceeded: 'Превышен лимит хранилища. Удалите кеш и повторите попытку.',
+    storage_key: 'Ключ',
+    storage_value: 'Значение',
 
     ai_search_start_typing: 'Спросите у AI-ассистента, какие фильмы вы хотите найти. Например: "Фильмы про космос"',
     ai_search_limit: 'Лимит запросов превышен. Попробуйте повторить запрос позже. С подпиской CUB Premium лимиты будут увеличены, и вам не придется ждать!',

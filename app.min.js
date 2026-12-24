@@ -2888,8 +2888,8 @@
   var object$2 = {
     author: 'Yumata',
     github: 'https://github.com/yumata/lampa-source',
-    css_version: '3.5.4',
-    app_version: '3.5.4',
+    css_version: '3.5.5',
+    app_version: '3.5.5',
     cub_site: 'cub.best',
     apk_link_download: 'https://github.com/lampa-app/LAMPA/releases/download/v1.12.3/app-lite-release.apk'
   };
@@ -3166,7 +3166,7 @@
     return k;
   }
 
-  function remove$9(from, need) {
+  function remove$8(from, need) {
     var inx = from.indexOf(need);
     if (inx >= 0) from.splice(inx, 1);
   }
@@ -3198,7 +3198,7 @@
 
   function removeNoIncludes(where, items) {
     for (var i = where.length - 1; i >= 0; i--) {
-      if (items.indexOf(where[i]) === -1) remove$9(where, where[i]);
+      if (items.indexOf(where[i]) === -1) remove$8(where, where[i]);
     }
 
     return where;
@@ -3275,7 +3275,7 @@
     getValues: getValues,
     insert: insert,
     clone: clone$2,
-    remove: remove$9,
+    remove: remove$8,
     destroy: destroy$s,
     empty: empty$1,
     groupBy: groupBy,
@@ -3411,7 +3411,7 @@
 
   var html$1I = "<div class=\"files\">\n    <div class=\"files__left\">\n        <div class=\"full-start__poster selector\">\n            <img src=\"{img}\" class=\"full-start__img\" />\n        </div>\n\n        <div class=\"files__info\">\n            <div class=\"files__title\">{title}</div>\n            <div class=\"files__title-original\">{original_title}</div>\n        </div>\n    </div>\n    <div class=\"files__body\">\n        \n    </div>\n</div>";
 
-  var html$1H = "<div class=\"about\">\n    <div>#{about_text}</div>\n\n\n    <div class=\"overhide\">\n        <div class=\"about__contacts\">\n            <div>\n                <small>#{about_channel}</small><br>\n                @lampa_channel\n            </div>\n\n            <div>\n                <small>#{about_group}</small><br>\n                @lampa_group\n            </div>\n\n            <div>\n                <small>#{about_version}</small><br>\n                <span class=\"version_app\"></span>\n            </div>\n\n            <div class=\"hide platform_android\">\n                <small>#{about_version} Android APK</small><br>\n                <span class=\"version_android\"></span>\n            </div>\n\n            <div>\n                <small>Hash</small><br>\n                <span>677bc137434888c7842feca11e0e3fe9</span>\n            </div>\n\n            <div>\n                <small>Builded</small><br>\n                <span>2026-12-23 10:25</span>\n            </div>\n        </div>\n    </div>\n\n    <div class=\"about__rules\">\n        <h3>#{termsofuse_t_01}</h3>\n\n        <p>#{termsofuse_t_02}</p>\n\n        <ol>\n            <li>\n                <h6>#{termsofuse_t_03}</h6>\n\n                <ol>\n                    <li><p>#{termsofuse_t_04}</p></li>\n\n                    <li><p>#{termsofuse_t_05}</p></li>\n\n                    <li><p>#{termsofuse_t_06}</p></li>\n\n                    <li><p>#{termsofuse_t_07}</p></li>\n                </ol>\n                \n            </li>\n\n            <li>\n                <h6>#{termsofuse_t_08}</h6>\n\n                <ol>\n                    <li><p>#{termsofuse_t_09}</p></li>\n                    <li><p>#{termsofuse_t_10}</p></li>\n                </ol>\n            </li>\n\n            <li>\n                <h6>#{termsofuse_t_11}</h6>\n\n                <ol>\n                    <li><p>#{termsofuse_t_12}</p></li>\n                    <li><p>#{termsofuse_t_13}</p></li>\n                </ol>\n            </li>\n        </ol>\n    </div>\n</div>";
+  var html$1H = "<div class=\"about\">\n    <div>#{about_text}</div>\n\n\n    <div class=\"overhide\">\n        <div class=\"about__contacts\">\n            <div>\n                <small>#{about_channel}</small><br>\n                @lampa_channel\n            </div>\n\n            <div>\n                <small>#{about_group}</small><br>\n                @lampa_group\n            </div>\n\n            <div>\n                <small>#{about_version}</small><br>\n                <span class=\"version_app\"></span>\n            </div>\n\n            <div class=\"hide platform_android\">\n                <small>#{about_version} Android APK</small><br>\n                <span class=\"version_android\"></span>\n            </div>\n\n            <div>\n                <small>Hash</small><br>\n                <span>ffb29a7740d9e1b9c45f3188e333c539</span>\n            </div>\n\n            <div>\n                <small>Builded</small><br>\n                <span>2026-12-24 12:58</span>\n            </div>\n        </div>\n    </div>\n\n    <div class=\"about__rules\">\n        <h3>#{termsofuse_t_01}</h3>\n\n        <p>#{termsofuse_t_02}</p>\n\n        <ol>\n            <li>\n                <h6>#{termsofuse_t_03}</h6>\n\n                <ol>\n                    <li><p>#{termsofuse_t_04}</p></li>\n\n                    <li><p>#{termsofuse_t_05}</p></li>\n\n                    <li><p>#{termsofuse_t_06}</p></li>\n\n                    <li><p>#{termsofuse_t_07}</p></li>\n                </ol>\n                \n            </li>\n\n            <li>\n                <h6>#{termsofuse_t_08}</h6>\n\n                <ol>\n                    <li><p>#{termsofuse_t_09}</p></li>\n                    <li><p>#{termsofuse_t_10}</p></li>\n                </ol>\n            </li>\n\n            <li>\n                <h6>#{termsofuse_t_11}</h6>\n\n                <ol>\n                    <li><p>#{termsofuse_t_12}</p></li>\n                    <li><p>#{termsofuse_t_13}</p></li>\n                </ol>\n            </li>\n        </ol>\n    </div>\n</div>";
 
   var html$1G = "<div class=\"error\">\n    <div class=\"error__ico\"></div>\n    <div class=\"error__body\">\n        <div class=\"error__title\">{title}</div>\n        <div class=\"error__text\">{text}</div>\n    </div>\n</div>";
 
@@ -4675,7 +4675,7 @@
    */
 
 
-  function remove$8(call) {
+  function remove$7(call) {
     timers$2 = timers$2.filter(function (t) {
       return t.call !== call;
     });
@@ -4684,7 +4684,7 @@
   var Timer = {
     init: init$1w,
     add: add$h,
-    remove: remove$8,
+    remove: remove$7,
     update: update$i
   };
 
@@ -9243,14 +9243,14 @@
     return find ? find : false;
   }
 
-  function remove$7(params) {
+  function remove$6(params) {
     Arrays.remove(video_tube, params);
   }
 
   var Tube = {
     register: register$2,
     verify: verify,
-    remove: remove$7
+    remove: remove$6
   };
 
   function parse$e(data) {
@@ -9610,7 +9610,7 @@
    */
 
 
-  function remove$6(hash, success, fail) {
+  function remove$5(hash, success, fail) {
     var data = JSON.stringify({
       action: 'rem',
       hash: hash
@@ -9773,7 +9773,7 @@
     clear: clear$e,
     drop: drop,
     stream: stream,
-    remove: remove$6,
+    remove: remove$5,
     connected: connected,
     parse: parse$d,
     error: error$4,
@@ -12413,14 +12413,14 @@
     $('body').append(bell);
   }
 
-  function push$8(params) {
+  function push$9(params) {
     new Item$1(params);
     bell.addClass('show');
   }
 
   var Bell = {
     init: init$1o,
-    push: push$8
+    push: push$9
   };
 
   /**
@@ -13107,7 +13107,12 @@
 
   function persons(success, error) {
     if (permit.access && !window.lampa_settings.disable_features.persons) {
+      var profile = permit.profile.id;
       load$8('person/list').then(function (data) {
+        // подписки у каждого профиля свои: за время запроса профиль могли сменить
+        if (permit.profile.id !== profile) return error && error({
+          decode_code: 403
+        });
         Storage.set('person_subscribes_id', data.results.map(function (a) {
           return a.person_id;
         }));
@@ -13175,8 +13180,11 @@
 
   function notices(call) {
     if (permit.access) {
-      // советы друзей CUB отдаёт только тем, кто их понимает (NoticeCub.friendRecommend)
-      load$8('notice/all' + (window.lampa_settings.disable_features.friends ? '' : '?with=friend_recommend'), {
+      // новые типы CUB отдаёт только тем, кто их понимает (NoticeCub.friendRecommend, NoticeCub.personMovie)
+      var types = [];
+      if (!window.lampa_settings.disable_features.friends) types.push('friend_recommend');
+      if (!window.lampa_settings.disable_features.persons) types.push('person_movie');
+      load$8('notice/all' + (types.length ? '?with=' + types.join(',') : ''), {
         cache: 1000 * 60 * 10
       }).then(function (result) {
         if (result.secuses) {
@@ -14117,10 +14125,10 @@
 
   function init$1k() {
     Favorite.listener.follow('add,added', function (e) {
-      push$7('add', e.where, e.card);
+      push$8('add', e.where, e.card);
     });
     Favorite.listener.follow('remove', function (e) {
-      if (e.method == 'id') push$7('remove', e.where, e.card);
+      if (e.method == 'id') push$8('remove', e.where, e.card);
     });
     Storage.listener.follow('change', function (e) {
       if (e.name == 'protocol' || e.name == 'account_use' && e.value == 'true') update$d(function () {
@@ -14160,7 +14168,7 @@
    */
 
 
-  function push$7(method, type, card) {
+  function push$8(method, type, card) {
     if (permit.sync) {
       push_queue.push({
         method: method,
@@ -14561,7 +14569,7 @@
 
   var Bookmarks$1 = {
     init: Utils$1.onceInit(init$1k),
-    push: push$7,
+    push: push$8,
     update: update$d,
     clear: clear$d,
     trash: trash,
@@ -16289,7 +16297,7 @@
     }
   }
 
-  function remove$5(row) {
+  function remove$4(row) {
     var index = rows$1.indexOf(row);
 
     if (index > -1) {
@@ -16471,7 +16479,7 @@
   var ContentRows = {
     init: init$1h,
     add: add$d,
-    remove: remove$5,
+    remove: remove$4,
     call: call$1,
     named: named,
     attach: attach$1,
@@ -18994,7 +19002,8 @@
 
       status.append('movie', json);
     }, function () {
-      status.need -= 2;
+      // Вместе с карточкой не будет описания, серий и коллекции
+      status.need -= 3;
       status.error();
     }, {
       life: day$1 * 7
@@ -21268,7 +21277,7 @@
     change$1((value + '').trim(), false);
   }
 
-  function remove$4(value) {
+  function remove$3(value) {
     change$1(value, true);
   }
 
@@ -21439,7 +21448,7 @@
     init: init$1c,
     get: get$c,
     add: add$9,
-    remove: remove$4,
+    remove: remove$3,
     refresh: function refresh() {
       return _refresh(true);
     }
@@ -21820,7 +21829,12 @@
     Panel.init();
     Device.init();
     Socket.listener.follow('open', checkAccountValidity);
-    Timer.add(1000 * 60 * 10, checkAccountValidity);
+    Timer.add(1000 * 60 * 10, checkAccountValidity); // у каждого профиля свои подписки на актёров
+
+    Listener$1.follow('profile_select', function () {
+      Storage.set('person_subscribes_id', []);
+      Api$1.persons();
+    });
     Profile.check(function () {
       loadUser();
       Timeline$1.update();
@@ -22198,17 +22212,17 @@
 
   function escapeHtml$1(str) {
     return (str + '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;');
-  } // Совет друга: на CUB карточка без описания и с названием на языке отправителя — берём описание и название из TMDB
+  } // Совет друга и новый фильм актёра: на CUB карточка без описания и не на языке пользователя — берём описание и название из TMDB
 
 
-  function enrichRecommend(element, oncomplete) {
+  function enrichCard(element, prefix, oncomplete) {
     var card = element.card || {};
     if (!card.id || card.overview) return oncomplete(element);
     Api.sources.tmdb.get(element.method + '/' + card.id, {}, function (data) {
       var title = data.title || data.name; // три строки, как у «Премьеры» (advert/premiere.js)
 
       if (data.overview) element.text = escapeHtml$1(data.overview.length > 130 ? data.overview.slice(0, 130).replace(/\s+\S*$/, '') + '...' : data.overview);
-      if (title) element.title = Lang.translate('notice_friend_recommend') + ': ' + escapeHtml$1(title);
+      if (title) element.title = Lang.translate(prefix) + ': ' + escapeHtml$1(title);
       if (!element.poster && data.poster_path) element.poster = data.poster_path;
       oncomplete(element);
     }, function () {
@@ -22220,7 +22234,8 @@
 
   function enrichTmdbNotice(element, oncomplete) {
     var card = element.card || {};
-    if (element.data && element.data.type == 'friend_recommend') return enrichRecommend(element, oncomplete);
+    if (element.data && element.data.type == 'friend_recommend') return enrichCard(element, 'notice_friend_recommend', oncomplete);
+    if (element.data && element.data.type == 'person_movie') return enrichCard(element, 'notice_person_movie', oncomplete);
     if (!card.imdb_id) return oncomplete(element);
     var method = 'find/' + card.imdb_id + '?external_source=imdb_id';
     Api.sources.tmdb.get(method, {}, function (data) {
@@ -22363,6 +22378,7 @@
 
             if (data.type == 'discuss_reply') return _this2.discussReply(item, data);
             if (data.type == 'friend_recommend') return _this2.friendRecommend(item, data);
+            if (data.type == 'person_movie') return _this2.personMovie(item, data);
             if (!data.card) return null;
             var text = Lang.translate('notice_new_quality');
             var labels = [];
@@ -22449,6 +22465,38 @@
             name: escapeHtml$1(data.from || ''),
             img: Utils$1.protocol() + object$2.cub_domain + '/img/profiles/' + encodeURIComponent(data.icon || 'l_1') + '.png',
             text: escapeHtml$1(data.comment || Lang.translate('notice_friend_recommend_text'))
+          },
+          data: data,
+          item: item
+        };
+      }
+      /**
+       * Вышел фильм с человеком из подписок (cub cron/person.js): постер, «Новый фильм: название», внизу актёр или режиссёр; OK — карточка
+       */
+
+    }, {
+      key: "personMovie",
+      value: function personMovie(item, data) {
+        var card = data.card && data.card.id ? data.card : null;
+        var persons = Array.isArray(data.persons) ? data.persons : [];
+        if (!card) return null;
+        var title = !Lang.selected(['ru', 'uk', 'be']) ? card.original_title || card.title : card.title || card.original_title;
+        var photo = persons.find(function (p) {
+          return p.profile_path;
+        });
+        return {
+          time: item.time || Utils$1.parseToDate(item.date).getTime(),
+          title: Lang.translate('notice_person_movie') + (title ? ': ' + escapeHtml$1(title) : ''),
+          text: escapeHtml$1(card.overview || ''),
+          poster: card.poster_path || '',
+          card: card,
+          method: 'movie',
+          author: {
+            name: escapeHtml$1(persons.map(function (p) {
+              return p.name;
+            }).join(', ')),
+            img: photo ? photo.profile_path : '',
+            text: Lang.translate('notice_person_movie_text')
           },
           data: data,
           item: item
@@ -22842,7 +22890,7 @@
           var excess = data$1[where].slice(limit);
 
           for (var i = excess.length - 1; i >= 0; i--) {
-            remove$3(where, {
+            remove$2(where, {
               id: excess[i]
             });
           }
@@ -22875,7 +22923,7 @@
    */
 
 
-  function remove$3(where, card) {
+  function remove$2(where, card) {
     if (Account.Permit.sync) {
       listener$g.send('remove', {
         where: where,
@@ -22950,10 +22998,10 @@
       var added = marks.find(function (a) {
         return find[a];
       });
-      if (added && added !== where) remove$3(added, card);
+      if (added && added !== where) remove$2(added, card);
     }
 
-    if (find[where]) remove$3(where, card);else add$8(where, card);
+    if (find[where]) remove$2(where, card);else add$8(where, card);
     return find[where] ? false : true;
   }
   /**
@@ -23046,11 +23094,11 @@
     if (Account.Permit.sync) {
       Account.Bookmarks.clear(where);
     } else {
-      if (card) remove$3(where, card);else {
+      if (card) remove$2(where, card);else {
         for (var i = data$1[where].length - 1; i >= 0; i--) {
           var _card = search$4(data$1[where][i]);
 
-          if (_card) remove$3(where, _card);
+          if (_card) remove$2(where, _card);
         } // как Account.Bookmarks.clear при синхронизации: активности перезагрузятся (activity.js)
 
 
@@ -23162,7 +23210,7 @@
     init: Utils$1.onceInit(init$19),
     check: cloud,
     add: add$8,
-    remove: remove$3,
+    remove: remove$2,
     toggle: toggle$c,
     get: get$a,
     clear: clear$b,
@@ -26215,7 +26263,7 @@
    * @param {string} html - HTML-код для добавления
    */
 
-  function push$6(side, html) {
+  function push$7(side, html) {
     Html.render().find('.player-panel__apex-' + side + '-side').prepend(html);
   }
 
@@ -26235,7 +26283,7 @@
   }
 
   var Apex = {
-    push: push$6,
+    push: push$7,
     render: render$e,
     clear: clear$a,
     destroy: destroy$i
@@ -37343,7 +37391,7 @@
     }); // видеоэлемент пересоздан: внешний звук был привязан к старому, список в панели не трогаем
 
     PlayerVideo.listener.follow('destroy', function () {
-      if (externals.length) release(true);
+      if (externals.length) release$1(true);
     });
   }
   /**
@@ -37421,7 +37469,7 @@
     };
     Object.defineProperty(item, 'enabled', {
       set: function set(v) {
-        if (v) release();
+        if (v) release$1();
       },
       get: function get() {
         return !external();
@@ -37468,7 +37516,7 @@
     var list = ownTracks();
     if (external() && list.some(function (track) {
       return track.enabled;
-    })) release();
+    })) release$1();
   }
 
   function watch() {
@@ -37512,7 +37560,7 @@
    */
 
 
-  function release(silent) {
+  function release$1(silent) {
     externals.forEach(function (e) {
       e.playing = false;
       e.selected = false;
@@ -40988,7 +41036,7 @@
    */
 
 
-  function push$5(data) {
+  function push$6(data) {
     if (data.once) {
       message = message.filter(function (m) {
         return m.from !== data.from;
@@ -41059,7 +41107,7 @@
   var PlayerChat = {
     init: init$N,
     render: render$8,
-    push: push$5,
+    push: push$6,
     clear: clear$8,
     destroy: destroy$9
   };
@@ -41177,7 +41225,7 @@
    */
 
 
-  function push$4(data) {
+  function push$5(data) {
     clear$7(data.name);
     graphs.push(data);
     draw$3();
@@ -41425,7 +41473,7 @@
 
   var Charts = {
     init: init$M,
-    push: push$4,
+    push: push$5,
     clear: clear$7,
     destroy: destroy$8
   };
@@ -41945,7 +41993,7 @@
     destroy: destroy$6
   };
 
-  var types = ['shit', 'bore', 'think', 'nice', 'fire'];
+  var types$1 = ['shit', 'bore', 'think', 'nice', 'fire'];
   var percent = 90;
   var limit$2 = 500;
   var delay = 1500;
@@ -42146,7 +42194,7 @@
       title.text(Lang.translate('reactions_' + type));
     };
 
-    types.forEach(function (type) {
+    types$1.forEach(function (type) {
       var item = $('<div class="reaction-ask__item selector"><img class="reaction-ask__item-icon" /></div>');
       var img = item.find('img')[0];
 
@@ -49648,7 +49696,7 @@
     Storage.set('plugins', list);
   }
 
-  function remove$2(plug) {
+  function remove$1(plug) {
     Arrays.remove(_loaded, plug);
     console.log('Plugins', 'remove:', plug, 'index:', _loaded.indexOf(plug), 'from:', _loaded);
     Storage.set('plugins', _loaded);
@@ -49659,10 +49707,10 @@
 
     console.log('Plugins', 'add:', plug);
     Storage.set('plugins', _loaded);
-    push$3(plug);
+    push$4(plug);
   }
 
-  function push$3(plug) {
+  function push$4(plug) {
     var find = _created.find(function (a) {
       return a == plug.url;
     });
@@ -49881,7 +49929,7 @@
   var Plugins = {
     init: init$A,
     load: load,
-    remove: remove$2,
+    remove: remove$1,
     loaded: function loaded() {
       return _created;
     },
@@ -49891,7 +49939,7 @@
     add: add$5,
     get: get$5,
     save: save$1,
-    push: push$3,
+    push: push$4,
     task: task$1,
     awaits: awaits
   };
@@ -50031,10 +50079,13 @@
         var button = $('<div class="simple-button selector">' + Lang.translate('extensions_info') + '</div>');
         button.on('hover:enter', function () {
           var controller = Controller.enabled().name;
-          var html = $('<div></div>');
+          var html = $('<div class="data-table"></div>');
 
           var line = function line(name, value) {
-            html.append($("<div class=\"console__line selector\"><span class=\"console__time\">".concat(name, "</span> - <span>").concat(value, "</span></div>")));
+            var item = $("<div class=\"data-table__row selector\">\n                    <div class=\"data-table__key\"></div>\n                    <div class=\"data-table__value\"></div>\n                </div>");
+            item.find('.data-table__key').text(name);
+            item.find('.data-table__value').text(value);
+            html.append(item);
           };
 
           line('Protocol', window.location.protocol);
@@ -51605,7 +51656,22 @@
       Utils$1.imgLoad(this.prefix.img, this.data.profile_path ? TMDB.img(this.data.profile_path, 'w500') : this.data.img || 'img/img_broken.svg', function (img) {
         img.addClass('loaded');
       });
-      if (window.lampa_settings.account_use) this.emit('subscribe', this.subscribed);
+
+      if (window.lampa_settings.account_use) {
+        this.emit('subscribe', this.subscribed); // список приходит заново после смены профиля: у каждого профиля свои подписки
+
+        this.listenerSubscribes = function (e) {
+          if (e.name !== 'person_subscribes_id') return;
+          _this.subscribed = Storage.get('person_subscribes_id', '[]').find(function (a) {
+            return a == _this.data.id;
+          });
+
+          _this.emit('subscribe', _this.subscribed);
+        };
+
+        Storage.listener.follow('change', this.listenerSubscribes);
+      }
+
       this.html.find('.button--info').on('hover:enter', function () {
         if (_this.data.biography) {
           Modal.open({
@@ -51635,27 +51701,39 @@
           var person = Arrays.clone(_this.data); // Пихают там всякие иконки и прочее, удаляем лишнее
 
           delete person.biography;
-          Lampa.Network.silent(Utils$1.protocol() + object$2.cub_domain + '/api/person/' + (_this.subscribed ? 'unsubscribe' : 'subscribe'), function () {
-            if (_this.subscribed) Arrays.remove(subscribes, _this.data.id);else if (subscribes.indexOf(_this.data.id) == -1) subscribes.push(_this.data.id);
+          var profile = Account.Permit.profile.id;
+          var unsubscribe = Boolean(_this.subscribed);
+          Lampa.Network.silent(Utils$1.protocol() + object$2.cub_domain + '/api/person/' + (unsubscribe ? 'unsubscribe' : 'subscribe'), function () {
+            // пока шёл запрос, профиль сменили — его список придёт отдельно
+            if (Account.Permit.profile.id !== profile) return; // за время запроса список мог обновиться
+
+            subscribes = Storage.get('person_subscribes_id', '[]');
+            if (unsubscribe) Arrays.remove(subscribes, _this.data.id);else if (subscribes.indexOf(_this.data.id) == -1) subscribes.push(_this.data.id);
             Storage.set('person_subscribes_id', subscribes);
             _this.subscribed = subscribes.find(function (a) {
               return a == _this.data.id;
             });
 
             _this.emit('subscribe', _this.subscribed);
+
+            if (_this.subscribed) Noty.show(Lang.translate('subscribe_person_success'));
           }, function (err) {
             if (err.responseJSON && err.responseJSON.code == 555) Account.Modal.premium();else Noty.show(Lang.translate('subscribe_error'));
           }, {
             person: JSON.stringify(person)
           }, {
             headers: {
-              token: Account.Permit.token
+              token: Account.Permit.token,
+              profile: profile
             }
           });
         }).on('hover:focus hover:enter hover:hover', function (e) {
           _this.last = e.target;
         });
       } else this.html.find('.button--subscribe').remove();
+    },
+    onDestroy: function onDestroy() {
+      if (this.listenerSubscribes) Storage.listener.remove('change', this.listenerSubscribes);
     },
     onSubscribe: function onSubscribe(subscribed) {
       this.html.find('.button--subscribe svg path:nth-of-type(2)').setAttribute('fill', subscribed ? 'currentColor' : 'transparent');
@@ -54891,7 +54969,7 @@
   }
 
   /**
-   * Навигация вверх/вниз по рядам виртуальной клавиатуры.
+   * Навигация по рядам виртуальной клавиатуры.
    *
    * Общий Navigator (straightOnly) при движении вверх/вниз берёт только элементы,
    * которые перекрывают текущий хотя бы на половину его ширины. Ряды клавиатуры
@@ -54902,6 +54980,8 @@
    * Здесь шаг всегда идёт в соседний ряд, к клавише, ближайшей по горизонтали.
    * Горизонталь запоминается, пока пользователь двигается только вверх/вниз,
    * поэтому фокус не «сползает» вбок, а вниз-вверх возвращает на ту же клавишу.
+   *
+   * Влево/вправо фокус ходит по кругу внутри ряда: с края — на противоположный край.
    *
    * Модуль не знает о DOM: клавиша — любой объект с getBoundingClientRect().
    */
@@ -54955,6 +55035,27 @@
         x: x
       };
       return target;
+    };
+    /**
+     * Соседняя клавиша в том же ряду, с края — на другой край ряда
+     * @param {Array<Array<HTMLElement>>} rows - клавиши по рядам сверху вниз
+     * @param {HTMLElement} key - текущая клавиша
+     * @param {string} direction - left или right
+     * @return {HTMLElement|null} null, если идти некуда
+     */
+
+
+    this.side = function (rows, key, direction) {
+      var row = rows.find(function (keys) {
+        return keys.indexOf(key) >= 0;
+      });
+      if (!row) return null;
+      var visible = row.filter(function (elem) {
+        return elem === key || elem.getBoundingClientRect().width > 0;
+      });
+      if (visible.length < 2) return null;
+      var step = direction == 'left' ? -1 : 1;
+      return visible[(visible.indexOf(key) + step + visible.length) % visible.length];
     };
   }
 
@@ -57261,7 +57362,11 @@
       }
     });
     comp.use(Router, 0);
+    var listener;
     comp.use({
+      onDestroy: function onDestroy() {
+        if (listener) listener.destroy();
+      },
       onCreate: function onCreate() {
         var _this = this;
 
@@ -57299,7 +57404,24 @@
       onInstance: function onInstance(item, data) {
         item.use({
           onEnter: function onEnter() {
-            if (!this.disabled) Torrent.open(data.hash, data.data.lampa && data.data.movie ? data.data.movie : false);
+            if (this.disabled) return;
+            var movie = data.data.lampa && data.data.movie ? data.data.movie : false;
+            if (listener) listener.destroy(); // update the watch history the same way as on the torrents page
+
+            if (movie) {
+              var history = new WatchedHistory(movie);
+              listener = new Listener(movie);
+              listener.listener.follow('open', function (e) {
+                history.set(_objectSpread2({
+                  balanser_name: 'Torrent'
+                }, movie.original_name && {
+                  season: e.element.season,
+                  episode: e.element.episode
+                }));
+              });
+            }
+
+            Torrent.open(data.hash, movie);
           },
           onFocus: function onFocus() {
             Background.change(Utils$1.cardImgBackground(data));
@@ -61092,7 +61214,7 @@
    */
 
 
-  function push$2(object) {
+  function push$3(object) {
     limit();
     create$4(object);
     activities.push(object);
@@ -61304,13 +61426,13 @@
         component: 'iptv',
         page: 1
       };
-      push$2(active);
+      push$3(active);
     } else if (window.start_deep_link) {
       window.start_deep_link.page = 1;
-      push$2(window.start_deep_link);
+      push$3(window.start_deep_link);
     } else if (active && start_from === "last") {
       if (active.page) active.page = 1;
-      push$2(active);
+      push$3(active);
     } else {
       var _start_from$split = start_from.split('@'),
           _start_from$split2 = _slicedToArray(_start_from$split, 2),
@@ -61318,7 +61440,7 @@
           type = _start_from$split2[1];
 
       if (action == 'favorite') {
-        push$2({
+        push$3({
           url: '',
           title: Lang.translate(type == 'bookmarks' ? 'settings_input_links' : 'title_history'),
           component: type == 'bookmarks' ? 'bookmarks' : 'favorite',
@@ -61326,14 +61448,14 @@
           page: 1
         });
       } else if (action == 'mytorrents') {
-        push$2({
+        push$3({
           url: '',
           title: Lang.translate('title_mytorrents'),
           component: 'mytorrents',
           page: 1
         });
       } else {
-        push$2({
+        push$3({
           url: '',
           title: Lang.translate('title_main') + ' - ' + Storage.field('source').toUpperCase(),
           component: 'main',
@@ -61406,7 +61528,7 @@
       object: made
     });
     activities.pop();
-    push$2(clear ? replace : object);
+    push$3(clear ? replace : object);
   }
   /**
    * Проверить что активность принадлежит компоненту
@@ -61423,7 +61545,7 @@
   var Activity = {
     init: init$v,
     listener: listener$3,
-    push: push$2,
+    push: push$3,
     back: back$3,
     render: render$2,
     backward: backward,
@@ -61487,7 +61609,10 @@
     render: render$1
   };
 
-  var MAX_ENTRIES = 300;
+  var MAX_ENTRIES = 50; // записей на каждую вкладку
+
+  var MAX_NAMES = 100; // вкладок с именами, имя может быть любым первым аргументом console.log
+
   var MAX_ORIGINAL = 200;
   var PAGE_SIZE = 30;
   var icons = {
@@ -61496,11 +61621,16 @@
     warning: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5 2.5 20h19L12 3.5z"/><path d="M12 10v4.5M12 17.5v.01"/></svg>',
     name: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="m7 9 3 3-3 3M12 15h4"/></svg>'
   };
-  var entries = [];
-  var counts = {};
+  var entries = []; // все записи, которые есть хотя бы в одной вкладке
+
+  var names = Object.create(null); // записи вкладок с именами
+
+  var types = {
+    error: [],
+    warning: []
+  }; // записи вкладок с ошибками и предупреждениями
+
   var original = {};
-  var count_errors = 0;
-  var count_warnings = 0;
   var times = 0;
   var html$7;
   var scroll_tabs;
@@ -61605,11 +61735,10 @@
     return Utils$1.hash(need.type + (need.name || ''));
   }
 
-  function filterCount(need) {
-    if (need.type == 'all') return entries.length;
-    if (need.type == 'error') return count_errors;
-    if (need.type == 'warning') return count_warnings;
-    return counts[need.name] || 0;
+  function filterEntries(need) {
+    if (need.type == 'all') return entries;
+    if (need.type == 'name') return names[need.name] || [];
+    return types[need.type];
   }
 
   function nameColor(entry) {
@@ -61688,9 +61817,7 @@
     scroll_tabs.render().find('.console__tab[data-key="' + filterKey(filter) + '"]').addClass('active');
     scroll_body.clear();
     scroll_body.reset();
-    list$1 = entries.filter(function (entry) {
-      return match(entry, filter);
-    });
+    list$1 = filterEntries(filter).slice();
     rendered = 0;
     if (list$1.length) more();else scroll_body.append($('<div class="console__empty">' + Lang.translate('console_empty') + '</div>'));
   }
@@ -61714,7 +61841,7 @@
   }
 
   function tab(need, name) {
-    var elem = $("<div class=\"console__tab selector\" data-key=\"".concat(filterKey(need), "\">\n        <div class=\"console__tab-icon\">").concat(icons[need.type], "</div>\n        <div class=\"console__tab-name\"></div>\n        <div class=\"console__tab-count\">").concat(filterCount(need), "</div>\n    </div>"));
+    var elem = $("<div class=\"console__tab selector\" data-key=\"".concat(filterKey(need), "\">\n        <div class=\"console__tab-icon\">").concat(icons[need.type], "</div>\n        <div class=\"console__tab-name\"></div>\n        <div class=\"console__tab-count\">").concat(filterEntries(need).length, "</div>\n    </div>"));
     elem[0].console_filter = need;
     elem.find('.console__tab-name').text(name);
     elem.on('hover:enter', function () {
@@ -61738,28 +61865,28 @@
     tab({
       type: 'warning'
     }, Lang.translate('console_warnings'));
-    Object.keys(counts).sort(function (a, b) {
-      return counts[b] - counts[a];
+    Object.keys(names).sort(function (a, b) {
+      return names[b].length - names[a].length;
     }).forEach(function (name) {
       tab({
         type: 'name',
         name: name
       }, name);
     });
-    if (filter.type == 'name' && !counts[filter.name]) filter = {
+    if (filter.type == 'name' && !names[filter.name]) filter = {
       type: 'all'
     };
   }
 
   function stats() {
-    html$7.find('.console__stat--errors').toggleClass('active', count_errors > 0).find('.console__stat-value').text(count_errors);
-    html$7.find('.console__stat--warnings').toggleClass('active', count_warnings > 0).find('.console__stat-value').text(count_warnings);
+    html$7.find('.console__stat--errors').toggleClass('active', types.error.length > 0).find('.console__stat-value').text(types.error.length);
+    html$7.find('.console__stat--warnings').toggleClass('active', types.warning.length > 0).find('.console__stat-value').text(types.warning.length);
     html$7.find('.console__stat--total .console__stat-value').text(entries.length);
   }
 
   function updateCounts() {
     scroll_tabs.render().find('.console__tab').each(function () {
-      $(this).find('.console__tab-count').text(filterCount(this.console_filter));
+      $(this).find('.console__tab-count').text(filterEntries(this.console_filter).length);
     });
   }
   /**
@@ -61794,10 +61921,12 @@
 
   function clear$3() {
     entries = [];
-    counts = {};
+    names = Object.create(null);
+    types = {
+      error: [],
+      warning: []
+    };
     original = {};
-    count_errors = 0;
-    count_warnings = 0;
     filter = {
       type: 'all'
     };
@@ -61861,12 +61990,38 @@
     stats();
     draw();
   }
+  /**
+   * Удалить запись из общего списка, если ее больше нет ни в одной вкладке
+   */
 
-  function remove$1(entry) {
-    counts[entry.name]--;
-    if (counts[entry.name] <= 0) delete counts[entry.name];
-    if (entry.type == 'error') count_errors--;
-    if (entry.type == 'warning') count_warnings--;
+
+  function release(entry) {
+    if (names[entry.name] && names[entry.name].indexOf(entry) >= 0) return;
+    if (types[entry.type] && types[entry.type].indexOf(entry) >= 0) return;
+    var index = entries.lastIndexOf(entry);
+    if (index >= 0) entries.splice(index, 1);
+  }
+
+  function push$2(records, entry) {
+    records.unshift(entry);
+    if (records.length > MAX_ENTRIES) release(records.pop());
+  }
+  /**
+   * Имен слишком много: убираем вкладку, где меньше всего записей, из равных - самую давнюю
+   */
+
+
+  function limitNames(current) {
+    var keys = Object.keys(names);
+    if (keys.length <= MAX_NAMES) return;
+    var name = keys.filter(function (key) {
+      return key !== current;
+    }).sort(function (a, b) {
+      return names[a].length - names[b].length || names[a][0].time - names[b][0].time;
+    })[0];
+    var records = names[name];
+    delete names[name];
+    records.forEach(release);
   }
 
   function store(name, time, message_original) {
@@ -61880,18 +62035,19 @@
 
   function add$3(name, type, message, message_original, full) {
     var time = Date.now();
-    entries.unshift({
+    var entry = {
       time: time,
       name: name,
       type: type,
       message: message,
       full: full || message,
       original: message_original
-    });
-    counts[name] = (counts[name] || 0) + 1;
-    if (type == 'error') count_errors++;
-    if (type == 'warning') count_warnings++;
-    if (entries.length > MAX_ENTRIES) remove$1(entries.pop());
+    };
+    entries.unshift(entry);
+    if (!names[name]) names[name] = [];
+    push$2(names[name], entry);
+    if (types[type]) push$2(types[type], entry);
+    limitNames(name);
     store(name, time, message_original);
     if (type == 'error') store('Errors', time, message_original);
     if (type == 'warning') store('Warnings', time, message_original);
@@ -61910,7 +62066,7 @@
       rendering = true;
 
       try {
-        live(entries[0]);
+        live(entry);
       } catch (e) {}
 
       rendering = false;
@@ -63081,6 +63237,17 @@
       var target = simple ? Navigator.canmove(direction) : navigation.move(this._rows(), Navigator.getFocusedElement(), direction);
       if (target) Navigator.focus(target);else this.listener.send(direction);
     };
+    /**
+     * Влево/вправо. По клавишам lampa — по кругу внутри ряда,
+     * в simple-режиме — куда ведёт Navigator, с края событие уходит наружу
+     * @param {string} direction - left или right
+     */
+
+
+    this._horizontal = function (direction) {
+      var target = simple ? false : navigation.side(this._rows(), Navigator.getFocusedElement(), direction);
+      if (target) Navigator.focus(target);else if (Navigator.canmove(direction)) Navigator.move(direction);else this.listener.send(direction);
+    };
 
     this.toggle = function () {
       var _this4 = this;
@@ -63100,14 +63267,10 @@
           _this4._vertical('down');
         },
         left: function left() {
-          if (!Navigator.canmove('left')) {
-            _this4.listener.send('left');
-          } else Navigator.move('left');
+          _this4._horizontal('left');
         },
         right: function right() {
-          if (!Navigator.canmove('right')) {
-            _this4.listener.send('right');
-          } else Navigator.move('right');
+          _this4._horizontal('right');
         },
         back: function back() {
           _this4.listener.send('back');
@@ -66253,6 +66416,9 @@
     notice_socket_reply: 'Ответил(а) на ваш комментарий к «{title}»',
     notice_friend_recommend: 'Совет друга',
     notice_friend_recommend_text: 'Советует посмотреть',
+    notice_person_movie: 'Новый фильм',
+    notice_person_movie_text: 'Вы подписаны на уведомления о новых фильмах',
+    subscribe_person_success: 'Вы подписались. Сообщим, когда выйдет новый фильм',
     watch_history_all: 'Все',
     watch_history_of_total: '{watched} из {total} {episodes}',
     watch_history_episodes: 'серия|серии|серий',
@@ -66511,6 +66677,8 @@
     pincode_use_remote: 'Используйте пульт для ввода кода, нажимая стрелки для выбора нужной цифры.',
     pincode_use_toggle: 'Нажмите и удерживайте кнопку OK, чтобы сменить раскладку.',
     storage_quota_exceeded: 'Превышен лимит хранилища. Удалите кеш и повторите попытку.',
+    storage_key: 'Ключ',
+    storage_value: 'Значение',
     ai_search_start_typing: 'Спросите у AI-ассистента, какие фильмы вы хотите найти. Например: "Фильмы про космос"',
     ai_search_limit: 'Лимит запросов превышен. Попробуйте повторить запрос позже. С подпиской CUB Premium лимиты будут увеличены, и вам не придется ждать!',
     ai_subscribe_title: 'Откройте больше возможностей с AI',
@@ -67559,6 +67727,9 @@
     notice_socket_reply: 'Replied to your comment on "{title}"',
     notice_friend_recommend: 'Friend recommends',
     notice_friend_recommend_text: 'Recommends watching',
+    notice_person_movie: 'New movie',
+    notice_person_movie_text: 'You are subscribed to new movie notifications',
+    subscribe_person_success: 'Subscribed. We will let you know when a new movie is released',
     watch_history_all: 'All',
     watch_history_of_total: '{watched} of {total} {episodes}',
     watch_history_episodes: 'episode|episodes',
@@ -67893,6 +68064,8 @@
     player_normalization_preset_loud_descr: 'Explosions and loud music are quieter, dialogue stays the same — for watching at night',
     player_normalization_loud_title: 'Loud sound suppression strength',
     storage_quota_exceeded: 'Storage quota exceeded. Clear cache and try again.',
+    storage_key: 'Key',
+    storage_value: 'Value',
     settings_cub_domain: 'Primary domain',
     title_ai_assistant: 'AI Assistant',
     title_facts: 'Interesting Facts',
@@ -71071,8 +71244,23 @@
     init: init$f
   };
 
+  /**
+   * Повторить событие мыши на другом элементе
+   * @param {string} name - имя события
+   * @param {MouseEvent} e - исходное событие
+   * @param {Element} target - элемент, который должен его получить
+   * @returns {void}
+   */
+
+  function forward(name, e, target) {
+    var event = document.createEvent('MouseEvents');
+    event.initMouseEvent(name, true, true, window, e.detail, e.screenX, e.screenY, e.clientX, e.clientY, e.ctrlKey, e.altKey, e.shiftKey, e.metaKey, e.button, null);
+    target.dispatchEvent(event);
+  }
+
   function init$e() {
-    var keyboard_mode = false; // Style to disable hover effects
+    var keyboard_mode = false;
+    var missed = null; // Style to disable hover effects
 
     var style = document.createElement("style");
     style.innerHTML = "* { pointer-events: none !important; }"; // Disable hover on any keyboard event
@@ -71102,6 +71290,24 @@
 
     document.addEventListener("mousemove", mouse);
     document.addEventListener("touchmove", mouse);
+    document.addEventListener("touchstart", mouse); // Нажали, не сдвинув мышь: браузер отдал нажатие <html>, а не элементу под курсором — передаём его сами
+
+    document.addEventListener("mousedown", function (e) {
+      missed = null; // Сразу после кнопки пульта некоторые телевизоры сами присылают клик, его пропускаем
+
+      if (!keyboard_mode || !DeviceInput.canClick(e)) return;
+      mouse();
+      var target = document.elementFromPoint(e.clientX, e.clientY);
+      if (target) forward("mousedown", e, target); // Запоминаем после передачи: переданное событие тоже проходит через этот обработчик
+
+      missed = target;
+    });
+    document.addEventListener("click", function (e) {
+      var target = missed;
+      missed = null; // Если под курсором уже другой элемент (например, окно закрылось по нажатию), клик не нужен
+
+      if (target && e.target === document.documentElement && document.elementFromPoint(e.clientX, e.clientY) === target) forward("click", e, target);
+    });
   }
 
   var HoverSwitcher = {
@@ -71326,7 +71532,8 @@
     var params = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : {};
     active = params;
     controll = Controller.enabled().name;
-    html$1 = $('<div></div>');
+    html$1 = $('<div class="data-table"></div>');
+    var head = $("<div class=\"data-table__head\">\n        <div class=\"data-table__key\">".concat(Lang.translate('storage_key'), "</div>\n        <div class=\"data-table__value\">").concat(Lang.translate('storage_value'), "</div>\n    </div>"));
     var keys = Storage.keys();
     var hide = ['parental_', 'vast_', 'account_'];
 
@@ -71345,7 +71552,10 @@
       var value = Utils$1.shortText(Storage.value(key), 50); // Не показывать метки времени
 
       if (parseInt(value) > 0 && (value + '').length == 13) return;
-      var line = $('<div class="console__line selector"><span style="color: hsl(105, 50%, 65%)">' + key + '</span> ' + value + '</div>');
+      var line = $("<div class=\"data-table__row selector\">\n            <div class=\"data-table__key\"></div>\n            <div class=\"data-table__value\"></div>\n        </div>"); // Данные могут содержать разметку, поэтому выводим их только как текст
+
+      line.find('.data-table__key').text(key);
+      line.find('.data-table__value').text(value);
       line.on('hover:enter', function () {
         Select.show({
           title: key,
@@ -71354,12 +71564,15 @@
             action: 'delete'
           }],
           onSelect: function onSelect(selected) {
-            Controller.toggle('modal');
-
             if (selected.action == 'delete') {
+              // Фокус заранее переводим на соседнюю строку, иначе после удаления он прыгнет в начало списка
+              var near = line.next()[0] || line.prev()[0];
+              if (near) Controller.collectionFocus(near, html$1);
               Storage.erase(key);
               line.remove();
             }
+
+            Controller.toggle('modal');
           },
           onBack: function onBack() {
             Controller.toggle('modal');
@@ -71371,9 +71584,15 @@
     Modal.open({
       title: 'StorageManager',
       size: 'large',
-      html: html$1,
+      html: $('<div></div>'),
+      scroll: {
+        nopadding: true
+      },
       onBack: close
-    });
+    }); // Шапка стоит над прокруткой и всегда видна, update() пересчитывает высоту списка с её учётом
+
+    Modal.render().find('.modal__body').before(head);
+    Modal.update(html$1);
   }
 
   function close() {
@@ -72857,8 +73076,8 @@
     console.log('App', 'is PWA:', Utils$1.isPWA());
     console.log('App', 'platform:', Storage.get('platform', 'noname'));
     console.log('App', 'version:', object$2.app_version);
-    console.log('App', 'build date:', '2026-12-23 10:25');
-    console.log('App', 'hash', '677bc137434888c7842feca11e0e3fe9');
+    console.log('App', 'build date:', '2026-12-24 12:58');
+    console.log('App', 'hash', 'ffb29a7740d9e1b9c45f3188e333c539');
     console.log('App', 'location:', location.href); // Записываем uid
 
     if (!Storage.get('lampa_uid', '')) Storage.set('lampa_uid', Utils$1.uid()); // Ренедрим лампу

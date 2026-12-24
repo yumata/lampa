@@ -924,6 +924,9 @@ export default {
     notice_socket_reply: 'Отговори на коментара ви за „{title}“',
     notice_friend_recommend: 'Препоръка от приятел',
     notice_friend_recommend_text: 'Препоръчва да гледате',
+    notice_person_movie: 'Нов филм',
+    notice_person_movie_text: 'Абонирани сте за известия за нови филми',
+    subscribe_person_success: 'Абонирахте се. Ще ви уведомим, когато излезе нов филм',
     watch_history_all: 'Всички',
     watch_history_of_total: '{watched} от {total} {episodes}',
     watch_history_episodes: 'епизод|епизода',
@@ -1305,6 +1308,8 @@ export default {
     player_normalization_preset_loud_descr: 'Експлозиите и силната музика са по-тихи, диалозите остават същите — за гледане през нощта',
     player_normalization_loud_title: 'Сила на заглушаване на силните звуци',
     storage_quota_exceeded: 'Надхвърлен е лимитът за съхранение. Изтрийте кеша и опитайте отново.',
+    storage_key: 'Ключ',
+    storage_value: 'Стойност',
     settings_cub_domain: 'Основен домейн',
 
     title_ai_assistant: 'AI-асистент',

@@ -883,6 +883,9 @@ export default {
     notice_socket_reply: '回复了你对《{title}》的评论',
     notice_friend_recommend: '好友推荐',
     notice_friend_recommend_text: '推荐观看',
+    notice_person_movie: '新电影',
+    notice_person_movie_text: '您已订阅新电影通知',
+    subscribe_person_success: '订阅成功，新电影上映时我们会通知您',
     watch_history_all: '全部',
     watch_history_of_total: '{watched} / {total} {episodes}',
     watch_history_episodes: '集',
@@ -1255,6 +1258,8 @@ export default {
     player_normalization_preset_loud_descr: '爆炸声和响亮音乐更小，对白保持不变——适合夜间观看',
     player_normalization_loud_title: '响亮声音减弱强度',
     storage_quota_exceeded: '存储配额已超出。清除缓存后重试。',
+    storage_key: '键',
+    storage_value: '值',
     settings_cub_domain: '主域',
 
     title_ai_assistant: 'AI助手',

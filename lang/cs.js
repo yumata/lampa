@@ -1045,6 +1045,9 @@ export default {
     notice_socket_reply: 'Odpověděl(a) na váš komentář k „{title}“',
     notice_friend_recommend: 'Doporučení od přítele',
     notice_friend_recommend_text: 'Doporučuje zhlédnout',
+    notice_person_movie: 'Nový film',
+    notice_person_movie_text: 'Odebíráte upozornění na nové filmy',
+    subscribe_person_success: 'Odběr zapnut. Dáme vám vědět, až vyjde nový film',
     watch_history_all: 'Vše',
     watch_history_of_total: '{watched} z {total} {episodes}',
     watch_history_episodes: 'epizoda|epizody|epizod',
@@ -1314,6 +1317,8 @@ export default {
     player_normalization_preset_loud_descr: 'Výbuchy a hlasitá hudba jsou tišší, dialogy zůstávají stejné — pro sledování v noci',
     player_normalization_loud_title: 'Síla potlačení hlasitých zvuků',
     storage_quota_exceeded: 'Překročena kvóta úložiště. Vymažte mezipaměť a zkuste to znovu.',
+    storage_key: 'Klíč',
+    storage_value: 'Hodnota',
     settings_cub_domain: 'Primární doména',
 
     title_ai_assistant: 'AI asistent',

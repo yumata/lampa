@@ -924,6 +924,9 @@ export default {
     notice_socket_reply: 'A răspuns la comentariul tău despre „{title}”',
     notice_friend_recommend: 'Recomandare de la un prieten',
     notice_friend_recommend_text: 'Recomandă să vezi',
+    notice_person_movie: 'Film nou',
+    notice_person_movie_text: 'Ești abonat la notificările despre filme noi',
+    subscribe_person_success: 'Te-ai abonat. Te vom anunța când apare un film nou',
     watch_history_all: 'Toate',
     watch_history_of_total: '{watched} din {total} {episodes}',
     watch_history_episodes: 'episod|episoade',
@@ -1303,6 +1306,8 @@ export default {
     player_normalization_preset_loud_descr: 'Exploziile și muzica tare mai încet, dialogurile la fel — pentru vizionare noaptea',
     player_normalization_loud_title: 'Intensitatea atenuării sunetelor puternice',
     storage_quota_exceeded: 'Spațiu de stocare insuficient. Golește memoria cache și încearcă din nou.',
+    storage_key: 'Cheie',
+    storage_value: 'Valoare',
     settings_cub_domain: 'Domeniu principal',
 
     title_ai_assistant: 'Asistent AI',

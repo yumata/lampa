@@ -1043,6 +1043,9 @@ export default {
     notice_socket_reply: 'Адказаў(ла) на ваш каментарый да «{title}»',
     notice_friend_recommend: 'Парада сябра',
     notice_friend_recommend_text: 'Раіць паглядзець',
+    notice_person_movie: 'Новы фільм',
+    notice_person_movie_text: 'Вы падпісаны на апавяшчэнні пра новыя фільмы',
+    subscribe_person_success: 'Вы падпісаліся. Паведамім, калі выйдзе новы фільм',
     watch_history_all: 'Усе',
     watch_history_of_total: '{watched} з {total} {episodes}',
     watch_history_episodes: 'серыя|серыі|серый',
@@ -1306,6 +1309,8 @@ export default {
     title_top_100: 'Топ 100',
 
     storage_quota_exceeded: 'Перавышаны ліміт сховішча. Выдаліце кэш і паспрабуйце зноў.',
+    storage_key: 'Ключ',
+    storage_value: 'Значэнне',
     player_normalization_type_title: 'Тып нармалізацыі',
     player_normalization_type_all: 'Усе',
     player_normalization_type_up: 'Толькі павышэнне',

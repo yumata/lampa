@@ -926,6 +926,9 @@ export default {
     notice_socket_reply: 'Replied to your comment on "{title}"',
     notice_friend_recommend: 'Friend recommends',
     notice_friend_recommend_text: 'Recommends watching',
+    notice_person_movie: 'New movie',
+    notice_person_movie_text: 'You are subscribed to new movie notifications',
+    subscribe_person_success: 'Subscribed. We will let you know when a new movie is released',
     watch_history_all: 'All',
     watch_history_of_total: '{watched} of {total} {episodes}',
     watch_history_episodes: 'episode|episodes',
@@ -1305,6 +1308,8 @@ export default {
     player_normalization_preset_loud_descr: 'Explosions and loud music are quieter, dialogue stays the same — for watching at night',
     player_normalization_loud_title: 'Loud sound suppression strength',
     storage_quota_exceeded: 'Storage quota exceeded. Clear cache and try again.',
+    storage_key: 'Key',
+    storage_value: 'Value',
     settings_cub_domain: 'Primary domain',
 
     title_ai_assistant: 'AI Assistant',

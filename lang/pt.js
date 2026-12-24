@@ -923,6 +923,9 @@ export default {
     notice_socket_reply: 'Respondeu ao seu comentário sobre "{title}"',
     notice_friend_recommend: 'Recomendação de um amigo',
     notice_friend_recommend_text: 'Recomenda assistir',
+    notice_person_movie: 'Novo filme',
+    notice_person_movie_text: 'Você está inscrito nas notificações de novos filmes',
+    subscribe_person_success: 'Inscrição ativada. Avisaremos quando um novo filme for lançado',
     watch_history_all: 'Tudo',
     watch_history_of_total: '{watched} de {total} {episodes}',
     watch_history_episodes: 'episódio|episódios',
@@ -1289,6 +1292,8 @@ export default {
     player_normalization_preset_loud_descr: 'Explosões e música alta mais baixas, diálogos no mesmo nível — para assistir à noite',
     player_normalization_loud_title: 'Intensidade da supressão de sons altos',
     storage_quota_exceeded: 'Limite de armazenamento excedido. Limpe o cache e tente novamente.',
+    storage_key: 'Chave',
+    storage_value: 'Valor',
     settings_cub_domain: 'Domínio primário',
 
     title_ai_assistant: 'Assistente de IA',

@@ -878,6 +878,9 @@ export default {
     notice_socket_reply: 'הגיב/ה לתגובה שלך על „{title}“',
     notice_friend_recommend: 'המלצה מחבר',
     notice_friend_recommend_text: 'ממליץ/ה לצפות',
+    notice_person_movie: 'סרט חדש',
+    notice_person_movie_text: 'נרשמת להתראות על סרטים חדשים',
+    subscribe_person_success: 'נרשמת. נודיע לך כשייצא סרט חדש',
     watch_history_all: 'הכול',
     watch_history_of_total: '{watched} מתוך {total} {episodes}',
     watch_history_episodes: 'פרק|פרקים',
@@ -1199,6 +1202,8 @@ export default {
     player_normalization_preset_loud_descr: 'פיצוצים ומוזיקה חזקה שקטים יותר, הדיאלוגים נשארים כמו שהם — לצפייה בלילה',
     player_normalization_loud_title: 'עוצמת השתקת צלילים חזקים',
     storage_quota_exceeded: 'מכסת האחסון חרגה. נקה את המטמון ונסה שוב.',
+    storage_key: 'מפתח',
+    storage_value: 'ערך',
     settings_cub_domain: 'דומיין ראשי',
 
     title_ai_assistant: 'עוזר AI',

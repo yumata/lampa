@@ -15161,6 +15161,64 @@ body.platform--netcast .about__contacts > div {
   white-space: pre-wrap;
 }
 
+.data-table__head, .data-table__row {
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -moz-box;
+  display: -ms-flexbox;
+  display: flex;
+}
+.data-table__head {
+  font-weight: 600;
+  border-bottom: 0.1em solid rgba(255, 255, 255, 0.2);
+}
+.data-table__key, .data-table__value {
+  font-size: 1.2em;
+  line-height: 1.35;
+  padding: 0.6em 1em;
+  min-width: 0;
+  word-break: break-all;
+}
+.data-table__key {
+  width: 40%;
+  -webkit-flex-shrink: 0;
+      -ms-flex-negative: 0;
+          flex-shrink: 0;
+}
+.data-table__value {
+  -webkit-box-flex: 1;
+  -webkit-flex-grow: 1;
+     -moz-box-flex: 1;
+      -ms-flex-positive: 1;
+          flex-grow: 1;
+  -webkit-flex-basis: 0;
+      -ms-flex-preferred-size: 0;
+          flex-basis: 0;
+}
+.data-table__row:nth-child(even) {
+  background-color: rgba(255, 255, 255, 0.04);
+  -webkit-border-radius: 0.3em;
+     -moz-border-radius: 0.3em;
+          border-radius: 0.3em;
+}
+.data-table__row .data-table__key {
+  color: #8fd279;
+  font-weight: 600;
+}
+.data-table__row.focus {
+  background-color: #fff;
+  color: #000;
+  -webkit-border-radius: 0.3em;
+     -moz-border-radius: 0.3em;
+          border-radius: 0.3em;
+}
+.data-table__row.focus .data-table__key {
+  color: #32721d;
+}
+.data-table__row.focus .data-table__value {
+  border-left-color: rgba(0, 0, 0, 0.15);
+}
+
 .time-line {
   margin-top: 1em;
   -webkit-border-radius: 3em;
