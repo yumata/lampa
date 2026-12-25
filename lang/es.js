@@ -1469,6 +1469,10 @@ export default {
     developer_param_nodemo: 'Desactivar modo demo',
     developer_param_ads: 'Mostrar anuncios',
     developer_param_fps: 'Mostrar FPS',
+    developer_param_mirror: 'Cambio de espejo',
+    developer_param_mirror_auto: 'Automático',
+    developer_param_mirror_fixed: 'Solo el seleccionado',
+    developer_param_mirror_descr: 'Automático: si el dominio principal no está disponible, se usa otro espejo hasta que se recupere. Solo el seleccionado: las solicitudes van únicamente al dominio principal.',
 
     developer_trigger_help_1: 'Casi lo tienes :)',
     developer_trigger_help_2: 'Solo un poco más :)',

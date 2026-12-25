@@ -1474,6 +1474,10 @@ export default {
     developer_param_nodemo: 'Отключить демонстрационный режим',
     developer_param_ads: 'Показывать рекламу',
     developer_param_fps: 'Показывать FPS',
+    developer_param_mirror: 'Переключение зеркала',
+    developer_param_mirror_auto: 'Автоматически',
+    developer_param_mirror_fixed: 'Только выбранное',
+    developer_param_mirror_descr: 'Автоматически — если основной домен недоступен, используется другое зеркало, а после восстановления происходит возврат. Только выбранное — запросы идут лишь на основной домен.',
 
     developer_trigger_help_1: 'Почти догадались :)',
     developer_trigger_help_2: 'Еще немного :)',

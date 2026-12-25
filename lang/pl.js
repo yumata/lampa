@@ -1449,6 +1449,10 @@ export default {
     developer_param_nodemo:  'Wyłącz tryb demo',
     developer_param_ads:  'Pokaż reklamy',
     developer_param_fps:  'Pokaż FPS',
+    developer_param_mirror: 'Przełączanie serwera lustrzanego',
+    developer_param_mirror_auto: 'Automatycznie',
+    developer_param_mirror_fixed: 'Tylko wybrany',
+    developer_param_mirror_descr: 'Automatycznie: jeśli domena główna jest niedostępna, używany jest inny serwer lustrzany, aż do jej przywrócenia. Tylko wybrany: żądania trafiają wyłącznie do domeny głównej.',
 
     developer_trigger_help_1:  'Prawie',
     developer_trigger_help_2:  'Jeszcze trochę',
