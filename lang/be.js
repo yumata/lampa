@@ -1324,6 +1324,11 @@ export default {
     player_normalization_preset_loud: 'Заглушыць гучныя гукі',
     player_normalization_preset_loud_descr: 'Выбухі і гучная музыка цішэй, дыялогі на ранейшым узроўні — для прагляду ўначы',
     player_normalization_loud_title: 'Сіла падаўлення гучных гукаў',
+    player_normalization_level_title: 'Агульная гучнасць',
+    player_normalization_level_none: 'Выключана',
+    player_normalization_level_auto: 'Аўта',
+    player_normalization_level_auto_descr: 'Ціхія фільмы гучней, гучныя без змен',
+    player_normalization_level_db: 'дБ',
     settings_cub_domain: 'Асноўны дамен',
 
     title_ai_assistant: 'AI-асістэнт',
