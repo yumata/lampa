@@ -3411,7 +3411,7 @@ body.settings--open .settings__layer {
           flex-shrink: 0;
   width: 12.75em;
   position: relative;
-  will-change: transform;
+  z-index: 0;
 }
 .card__img {
   -webkit-border-radius: 1em;
@@ -3476,16 +3476,10 @@ body.settings--open .settings__layer {
   -webkit-line-clamp: 3;
   line-clamp: 3;
   -webkit-box-orient: vertical;
-  -webkit-transform: translateZ(0);
-     -moz-transform: translateZ(0);
-          transform: translateZ(0);
 }
 .card__age {
   font-size: 0.9em;
   margin-top: 0.6em;
-  -webkit-transform: translateZ(0);
-     -moz-transform: translateZ(0);
-          transform: translateZ(0);
 }
 .card__icons {
   position: absolute;
@@ -14359,7 +14353,7 @@ body.platform--netcast .about__contacts > div {
   display: -moz-box;
   display: -ms-flexbox;
   display: flex;
-  will-change: transform;
+  z-index: 0;
   -webkit-flex-shrink: 0;
       -ms-flex-negative: 0;
           flex-shrink: 0;
