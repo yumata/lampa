@@ -10391,28 +10391,38 @@ body.platform--netcast .category-full:after {
   overflow: hidden;
   white-space: nowrap;
 }
-.search__input::after {
-  content: "";
+.search__input.filled {
+  color: #fff;
+  cursor: text;
+}
+.search__input.focus {
+  background: rgba(255, 255, 255, 0.15);
+  -webkit-border-radius: 0.2em;
+     -moz-border-radius: 0.2em;
+          border-radius: 0.2em;
+}
+.search__caret {
   display: inline-block;
+  position: relative;
+  width: 0;
+  height: 1.3em;
+  vertical-align: middle;
+  margin-top: -0.2em;
+}
+.search__caret::after {
+  content: "";
   position: absolute;
   left: 0;
-  top: 0.05em;
-  height: 1.3em;
+  top: 0;
+  bottom: 0;
   border-right: 0.1em solid #ffb666;
   -webkit-animation: animation-search-input-line 0.8s infinite;
      -moz-animation: animation-search-input-line 0.8s infinite;
        -o-animation: animation-search-input-line 0.8s infinite;
           animation: animation-search-input-line 0.8s infinite;
 }
-.search__input.filled {
-  color: #fff;
-}
-.search__input.filled::after {
-  position: static;
-  height: 1.1em;
-  margin-left: 0.1em;
-  vertical-align: middle;
-  margin-top: -0.2em;
+.search__input.focus .search__caret::after {
+  border-right-width: 0.15em;
 }
 .search__bar {
   display: -webkit-box;
