@@ -401,6 +401,11 @@ body:not(.glass--style).keyboard-input--visible .head {
   display: none;
 }
 
+/* Фон-картинка сливается с полупрозрачной клавиатурой. important — background.js после смены размера окна пишет opacity в style */
+body.ambience--enable.background--image .background {
+  opacity: 0 !important;
+}
+
 .icon--blink:not(.focus).animate {
   background: -webkit-linear-gradient(45deg, rgba(255, 255, 255, 0) 0%, rgba(255, 255, 255, 0) 40%, white 50%, rgba(255, 255, 255, 0) 60%, rgba(255, 255, 255, 0) 100%);
   background: -moz-linear-gradient(45deg, rgba(255, 255, 255, 0) 0%, rgba(255, 255, 255, 0) 40%, white 50%, rgba(255, 255, 255, 0) 60%, rgba(255, 255, 255, 0) 100%);
