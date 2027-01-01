@@ -1354,6 +1354,9 @@ export default {
     install_app_apk_title: 'כיצד להתקין את Lampa באנדרואיד',
     install_app_apk_text: 'שמנו לב שאתה משתמש ב-MediaStationX כדי להפעיל את Lampa באנדרואיד. אנו ממליצים להתקין את Lampa כאפליקציית APK. זה יבטיח פעולה יציבה יותר וגישה לכל תכונות האפליקציה. <br><br>עבור לקבוצת הטלגרם <span class="account-modal__site">@lampa_group</span> כדי להוריד את ה-APK והוראות ההתקנה העדכניות ביותר.',
     install_app_apk_qr: 'סרוק את קוד ה-QR כדי להוריד את ה-APK של Lampa',
+    update_app_apk_title: 'עדכנו את אפליקציית Lampa',
+    update_app_apk_text: 'מותקנת אצלכם גרסת APK ישנה. התקינו את החדשה כדי שהאפליקציה תפעל ביציבות עם כל התכונות.<br><br>אם ההתקנה נכשלת, הסירו את האפליקציה הישנה והתקינו מחדש (ההגדרות המקומיות יימחקו).',
+    update_app_apk_hide: 'אל תציגו שוב',
     copy_link_buffer: 'העתק קישור',
 
     dmca_title_lgbt: 'התוכן מוגבל',

@@ -1,6 +1,6 @@
 FROM httpd:alpine3.15
-ARG domain
+ARG domain="{SERVER}"
 ARG prefix="http://"
-RUN test -n "$domain" || (echo "ERROR: domain is not set" && false)
+ENV domain=$domain prefix=$prefix
 COPY . /usr/local/apache2/htdocs/
-RUN sed -i -e "s|{domain}|$domain|" -e "s|{PREFIX}|$prefix|" /usr/local/apache2/htdocs/msx/start.json
+CMD sed -i -e "s|{domain}|$domain|" -e "s|{PREFIX}|$prefix|" htdocs/msx/start.json && exec httpd-foreground

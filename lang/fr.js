@@ -1198,6 +1198,9 @@ export default {
     install_app_apk_title: 'Installer Lampa sur Android',
     install_app_apk_text: 'Nous recommandons l\'installation via APK pour plus de stabilité. Instructions sur @lampa_group.',
     install_app_apk_qr: 'Scannez pour télécharger l\'APK',
+    update_app_apk_title: 'Mettez à jour l\'application Lampa',
+    update_app_apk_text: 'Vous utilisez une ancienne version de l\'APK. Installez la nouvelle pour que l\'application reste stable et dispose de toutes les fonctions.<br><br>Si l\'installation échoue, désinstallez l\'ancienne application puis réinstallez-la (les réglages locaux seront effacés).',
+    update_app_apk_hide: 'Ne plus afficher',
     copy_link_buffer: 'Copier le lien',
 
     tv_status_returning_series: 'Série en cours',

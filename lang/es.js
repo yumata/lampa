@@ -1409,6 +1409,9 @@ export default {
     install_app_apk_title: 'Cómo instalar Lampa en Android',
     install_app_apk_text: 'Hemos detectado que usas MediaStationX para ejecutar Lampa en Android. Te recomendamos instalar Lampa como aplicación APK. Así funcionará de forma más estable y tendrás acceso a todas sus funciones. <br><br>Ve al grupo de Telegram <span class="account-modal__site">@lampa_group</span> para descargar el APK más reciente y las instrucciones de instalación.',
     install_app_apk_qr: 'Escanea el código QR para descargar el APK de Lampa',
+    update_app_apk_title: 'Actualiza la aplicación Lampa',
+    update_app_apk_text: 'Estás usando una versión antigua del APK. Instala la nueva para que la aplicación funcione de forma estable y con todas las funciones.<br><br>Si la instalación falla, desinstala la aplicación antigua e instálala de nuevo (se perderán los ajustes locales).',
+    update_app_apk_hide: 'No volver a mostrar',
 
     ad: 'Publicidad',
     ad_disable: 'Con una suscripción a CUB Premium te olvidarás de la publicidad.',

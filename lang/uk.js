@@ -1163,7 +1163,10 @@ export default {
     settings_rest_protocol_descr: 'Використати протокол HTTPS',
     install_app_apk_title: 'Як встановити Lampa на Android', 
     install_app_apk_text: 'Ми помітили, що для запуску Lampa на Android ви використовуєте MediaStationX. Ми рекомендуємо вам встановити Lampa як APK-додатки. Це забезпечить більш стабільну роботу та доступ до всіх функцій програми. <br><br>Перейдіть до групи <span class="account-modal__site">@lampa_group</span> у Телеграмі, щоб скачати останню версію APK та інструкції з встановлення.', 
-    install_app_apk_qr: 'Відскануйте QR-код, щоб скачати Lampa APK', 
+    install_app_apk_qr: 'Відскануйте QR-код, щоб скачати Lampa APK',
+    update_app_apk_title: 'Оновіть застосунок Lampa',
+    update_app_apk_text: 'У вас встановлена стара версія APK. Встановіть нову, щоб застосунок працював стабільно і були доступні всі функції.<br><br>Якщо встановлення не вдається, видаліть старий застосунок і встановіть знову (локальні налаштування скинуться).',
+    update_app_apk_hide: 'Більше не показувати',
     copy_link_buffer: 'Скопіювати посилання',
 
     tv_status_returning_series: 'Онгоїнг',

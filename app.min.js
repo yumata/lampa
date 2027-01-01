@@ -2891,7 +2891,7 @@
     css_version: '3.5.8',
     app_version: '3.5.8',
     cub_site: 'cub.best',
-    apk_link_download: 'https://github.com/lampa-app/LAMPA/releases/download/v1.12.3/app-lite-release.apk'
+    apk_link_download: 'https://github.com/lampa-app/LAMPA/releases/latest/download/app-lite-release.apk'
   };
   var plugins$1 = [];
   Object.defineProperty(object$2, 'app_digital', {
@@ -3430,7 +3430,7 @@
 
   var html$1I = "<div class=\"files\">\n    <div class=\"files__left\">\n        <div class=\"full-start__poster selector\">\n            <img src=\"{img}\" class=\"full-start__img\" />\n        </div>\n\n        <div class=\"files__info\">\n            <div class=\"files__title\">{title}</div>\n            <div class=\"files__title-original\">{original_title}</div>\n        </div>\n    </div>\n    <div class=\"files__body\">\n        \n    </div>\n</div>";
 
-  var html$1H = "<div class=\"about\">\n    <div>#{about_text}</div>\n\n\n    <div class=\"overhide\">\n        <div class=\"about__contacts\">\n            <div>\n                <small>#{about_channel}</small><br>\n                @lampa_channel\n            </div>\n\n            <div>\n                <small>#{about_group}</small><br>\n                @lampa_group\n            </div>\n\n            <div>\n                <small>#{about_version}</small><br>\n                <span class=\"version_app\"></span>\n            </div>\n\n            <div class=\"hide platform_android\">\n                <small>#{about_version} Android APK</small><br>\n                <span class=\"version_android\"></span>\n            </div>\n\n            <div>\n                <small>Hash</small><br>\n                <span>bc3105e89121b1ab9e5d74c4551e8e9d</span>\n            </div>\n\n            <div>\n                <small>Builded</small><br>\n                <span>2027-01-01 09:58</span>\n            </div>\n        </div>\n    </div>\n\n    <div class=\"about__rules\">\n        <h3>#{termsofuse_t_01}</h3>\n\n        <p>#{termsofuse_t_02}</p>\n\n        <ol>\n            <li>\n                <h6>#{termsofuse_t_03}</h6>\n\n                <ol>\n                    <li><p>#{termsofuse_t_04}</p></li>\n\n                    <li><p>#{termsofuse_t_05}</p></li>\n\n                    <li><p>#{termsofuse_t_06}</p></li>\n\n                    <li><p>#{termsofuse_t_07}</p></li>\n                </ol>\n                \n            </li>\n\n            <li>\n                <h6>#{termsofuse_t_08}</h6>\n\n                <ol>\n                    <li><p>#{termsofuse_t_09}</p></li>\n                    <li><p>#{termsofuse_t_10}</p></li>\n                </ol>\n            </li>\n\n            <li>\n                <h6>#{termsofuse_t_11}</h6>\n\n                <ol>\n                    <li><p>#{termsofuse_t_12}</p></li>\n                    <li><p>#{termsofuse_t_13}</p></li>\n                </ol>\n            </li>\n        </ol>\n    </div>\n</div>";
+  var html$1H = "<div class=\"about\">\n    <div>#{about_text}</div>\n\n\n    <div class=\"overhide\">\n        <div class=\"about__contacts\">\n            <div>\n                <small>#{about_channel}</small><br>\n                @lampa_channel\n            </div>\n\n            <div>\n                <small>#{about_group}</small><br>\n                @lampa_group\n            </div>\n\n            <div>\n                <small>#{about_version}</small><br>\n                <span class=\"version_app\"></span>\n            </div>\n\n            <div class=\"hide platform_android\">\n                <small>#{about_version} Android APK</small><br>\n                <span class=\"version_android\"></span>\n            </div>\n\n            <div>\n                <small>Hash</small><br>\n                <span>6b0fd688e7579fd79c5787602bcc2735</span>\n            </div>\n\n            <div>\n                <small>Builded</small><br>\n                <span>2027-01-01 18:01</span>\n            </div>\n        </div>\n    </div>\n\n    <div class=\"about__rules\">\n        <h3>#{termsofuse_t_01}</h3>\n\n        <p>#{termsofuse_t_02}</p>\n\n        <ol>\n            <li>\n                <h6>#{termsofuse_t_03}</h6>\n\n                <ol>\n                    <li><p>#{termsofuse_t_04}</p></li>\n\n                    <li><p>#{termsofuse_t_05}</p></li>\n\n                    <li><p>#{termsofuse_t_06}</p></li>\n\n                    <li><p>#{termsofuse_t_07}</p></li>\n                </ol>\n                \n            </li>\n\n            <li>\n                <h6>#{termsofuse_t_08}</h6>\n\n                <ol>\n                    <li><p>#{termsofuse_t_09}</p></li>\n                    <li><p>#{termsofuse_t_10}</p></li>\n                </ol>\n            </li>\n\n            <li>\n                <h6>#{termsofuse_t_11}</h6>\n\n                <ol>\n                    <li><p>#{termsofuse_t_12}</p></li>\n                    <li><p>#{termsofuse_t_13}</p></li>\n                </ol>\n            </li>\n        </ol>\n    </div>\n</div>";
 
   var html$1G = "<div class=\"error\">\n    <div class=\"error__ico\"></div>\n    <div class=\"error__body\">\n        <div class=\"error__title\">{title}</div>\n        <div class=\"error__text\">{text}</div>\n    </div>\n</div>";
 
@@ -46239,6 +46239,9 @@
     } else if (agent.indexOf("maple") > -1) {
       Storage.set('platform', 'orsay');
       Orsay.init();
+    } // Linux встречается и в браузерах телевизоров. Проверяем X11 и исключаем ТВ и сенсорные устройства.
+    else if (/\(x11;[^)]*\blinux\b/.test(agent) && !Utils$1.isTouchDevice() && !tvbox() && !/tizen|web[o0]s|smart-tv|hbbtv|vidaa/.test(agent)) {
+      Storage.set('platform', 'browser');
     } else {
       Storage.set('platform', '');
     }
@@ -46372,15 +46375,18 @@
   }
   /**
    * Установка приложения
-   * @param {String} what - что устанавливать? apk
+   * @param {String} what - что устанавливать? apk, apk_update (старое APK, обновить)
    * @returns void
    */
 
 
   function install$2(what) {
-    if ($('.modal').length) Modal.close();
+    var update = what == 'apk_update';
+    var back = update ? Controller.enabled().name : 'content'; // Обновление открываем поверх уже открытого окна, не закрывая его
 
-    if (what == 'apk') {
+    if ($('.modal').length && !update) Modal.close();
+
+    if (what == 'apk' || update) {
       var html = Template.js('account_none');
 
       if (tv()) {
@@ -46391,8 +46397,8 @@
         });
       } else html.addClass('account-modal-split--mobile');
 
-      html.find('.account-modal-split__title').text(Lang.translate('install_app_apk_title'));
-      html.find('.account-modal-split__text').html(Lang.translate('install_app_apk_text'));
+      html.find('.account-modal-split__title').text(Lang.translate(update ? 'update_app_apk_title' : 'install_app_apk_title'));
+      html.find('.account-modal-split__text').html(Lang.translate(update ? 'update_app_apk_text' : 'install_app_apk_text'));
       html.find('.account-modal-split__qr-text').text(Lang.translate('install_app_apk_qr'));
       html.find('.simple-button').text(Lang.translate('copy_link_buffer')).on('hover:enter', function () {
         Utils$1.copyTextToClipboard(object$2.apk_link_download, function () {
@@ -46401,6 +46407,17 @@
           });
         });
       });
+
+      if (update) {
+        var hide = $('<div class="simple-button simple-button--inline selector"></div>');
+        hide.text(Lang.translate('update_app_apk_hide')).on('hover:enter', function () {
+          Storage.set('apk_update_hidden', true);
+          Modal.close();
+          Controller.toggle(back);
+        });
+        $(html).find('.account-modal-split__info').append(hide);
+      }
+
       Modal.open({
         title: '',
         html: $(html),
@@ -46410,7 +46427,7 @@
         },
         onBack: function onBack() {
           Modal.close();
-          Controller.toggle('content');
+          Controller.toggle(back);
         }
       });
     } else {
@@ -46458,6 +46475,9 @@
 
   function init$D() {
     if (Platform.is('android')) {
+      Lampa.Listener.follow('app', function (e) {
+        if (e.type == 'ready' && isOldApk() && !Storage.get('apk_update_hidden', 'false')) setTimeout(showUpdateApk, 2000);
+      });
       Params.listener.follow('button', function (e) {
         if (e.name === 'reset_player') {
           resetDefaultPlayer();
@@ -46627,6 +46647,24 @@
         return false;
       }
     } else return false;
+  }
+  /**
+   * APK 7.x - старая сборка (versionName вида 7.7.8-100). Актуальные версии - 1.x
+   */
+
+
+  function isOldApk() {
+    return typeof AndroidJS !== 'undefined' && parseInt(AndroidJS.appVersion(), 10) === 7;
+  }
+
+  function showUpdateApk() {
+    // Конец загрузки страницы закрывает все окна, поэтому ждем его
+    var wait = setInterval(function () {
+      var page = $('.activity--active');
+      if (!page.length || page.hasClass('activity--load')) return;
+      clearInterval(wait);
+      Platform.install('apk_update');
+    }, 1000);
   }
 
   function resolveCard(data) {
@@ -68134,6 +68172,9 @@
     install_app_apk_title: 'Как установить Lampa на Android',
     install_app_apk_text: 'Мы заметили, что для запуска Lampa на Android вы используете MediaStationX. Мы рекомендуем вам установить Lampa в виде APK-приложения. Это обеспечит более стабильную работу и доступ ко всем функциям приложения. <br><br>Перейдите в группу <span class="account-modal__site">@lampa_group</span> в Телеграме, чтобы скачать последнюю версию APK и инструкции по установке.',
     install_app_apk_qr: 'Отсканируйте QR-код, чтобы скачать Lampa APK',
+    update_app_apk_title: 'Обновите приложение Lampa',
+    update_app_apk_text: 'У вас установлена старая версия APK. Установите новую, чтобы приложение работало стабильно и были доступны все функции.<br><br>Если установка не проходит, удалите старое приложение и установите заново (локальные настройки сбросятся).',
+    update_app_apk_hide: 'Больше не показывать',
     ad: 'Реклама',
     ad_disable: 'Подписавшись на CUB Premium, вы забудете о рекламе.',
     ad_plugin: 'Реклама от плагина',
@@ -69453,6 +69494,9 @@
     install_app_apk_title: 'How to install Lampa on Android',
     install_app_apk_text: 'We noticed that you use MediaStationX to run Lampa on Android. We recommend installing Lampa as an APK app. This will ensure more stable operation and access to all the app\'s features. <br><br>Go to the <span class="account-modal__site">@lampa_group</span> Telegram group to download the latest APK and installation instructions.',
     install_app_apk_qr: 'Scan the QR code to download the Lampa APK',
+    update_app_apk_title: 'Update the Lampa app',
+    update_app_apk_text: 'You are using an old APK version. Install the new one to keep the app stable and get all features.<br><br>If the installation fails, remove the old app and install it again (local settings will be reset).',
+    update_app_apk_hide: 'Don\'t show again',
     copy_link_buffer: 'Copy link',
     tv_status_returning_series: 'Returning series',
     tv_status_planned: 'Planned',
@@ -74580,8 +74624,8 @@
     console.log('App', 'is PWA:', Utils$1.isPWA());
     console.log('App', 'platform:', Storage.get('platform', 'noname'));
     console.log('App', 'version:', object$2.app_version);
-    console.log('App', 'build date:', '2027-01-01 09:58');
-    console.log('App', 'hash', 'bc3105e89121b1ab9e5d74c4551e8e9d');
+    console.log('App', 'build date:', '2027-01-01 18:01');
+    console.log('App', 'hash', '6b0fd688e7579fd79c5787602bcc2735');
     console.log('App', 'location:', location.href); // Записываем uid
 
     if (!Storage.get('lampa_uid', '')) Storage.set('lampa_uid', Utils$1.uid()); // Ренедрим лампу

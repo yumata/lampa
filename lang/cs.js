@@ -1278,6 +1278,9 @@ export default {
     install_app_apk_title: 'Jak nainstalovat Lampu na Android',
     install_app_apk_text: 'Všimli jsme si, že k spuštění Lampy na Androidu používáte MediaStationX. Doporučujeme nainstalovat Lampu jako aplikaci APK. Tím zajistíte stabilnější provoz a přístup ke všem funkcím aplikace. <br><br>Přejděte do telegramové skupiny <span class="account-modal__site">@lampa_group</span> a stáhněte si nejnovější APK a pokyny k instalaci.',
     install_app_apk_qr: 'Naskenujte QR kód a stáhněte si APK Lampy',
+    update_app_apk_title: 'Aktualizujte aplikaci Lampa',
+    update_app_apk_text: 'Používáte starou verzi APK. Nainstalujte novou, aby aplikace běžela stabilně a měli jste všechny funkce.<br><br>Pokud instalace selže, odinstalujte starou aplikaci a nainstalujte ji znovu (místní nastavení se vymaže).',
+    update_app_apk_hide: 'Už nezobrazovat',
     copy_link_buffer: 'Kopírovat odkaz',
 
     ad: "Reklama",

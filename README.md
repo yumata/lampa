@@ -22,5 +22,13 @@
 
 ## Запуск в Docker'е
 
-1. Соберите образ `docker build --build-arg domain={domain} -t lampa . `
-2. Запустите контейнер `docker run -p 8080:80 -d --restart unless-stopped -it --name lampa lampa`
+Готовый образ:
+
+`docker run -p 8080:80 -d --restart unless-stopped --name lampa ghcr.io/yumata/lampa:latest`
+
+Или соберите сами:
+
+1. Соберите образ `docker build -t lampa .`
+2. Запустите контейнер `docker run -p 8080:80 -d --restart unless-stopped -e domain={domain} --name lampa lampa`
+
+`{domain}` - ваш домен или IP с портом, например `192.168.1.10:8080`, нужен только для MSX. Для HTTPS добавьте `-e prefix=https://`
