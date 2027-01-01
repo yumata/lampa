@@ -3430,7 +3430,7 @@
 
   var html$1I = "<div class=\"files\">\n    <div class=\"files__left\">\n        <div class=\"full-start__poster selector\">\n            <img src=\"{img}\" class=\"full-start__img\" />\n        </div>\n\n        <div class=\"files__info\">\n            <div class=\"files__title\">{title}</div>\n            <div class=\"files__title-original\">{original_title}</div>\n        </div>\n    </div>\n    <div class=\"files__body\">\n        \n    </div>\n</div>";
 
-  var html$1H = "<div class=\"about\">\n    <div>#{about_text}</div>\n\n\n    <div class=\"overhide\">\n        <div class=\"about__contacts\">\n            <div>\n                <small>#{about_channel}</small><br>\n                @lampa_channel\n            </div>\n\n            <div>\n                <small>#{about_group}</small><br>\n                @lampa_group\n            </div>\n\n            <div>\n                <small>#{about_version}</small><br>\n                <span class=\"version_app\"></span>\n            </div>\n\n            <div class=\"hide platform_android\">\n                <small>#{about_version} Android APK</small><br>\n                <span class=\"version_android\"></span>\n            </div>\n\n            <div>\n                <small>Hash</small><br>\n                <span>73c1c4090725b89ccae5b9d453bc0414</span>\n            </div>\n\n            <div>\n                <small>Builded</small><br>\n                <span>2026-12-30 13:02</span>\n            </div>\n        </div>\n    </div>\n\n    <div class=\"about__rules\">\n        <h3>#{termsofuse_t_01}</h3>\n\n        <p>#{termsofuse_t_02}</p>\n\n        <ol>\n            <li>\n                <h6>#{termsofuse_t_03}</h6>\n\n                <ol>\n                    <li><p>#{termsofuse_t_04}</p></li>\n\n                    <li><p>#{termsofuse_t_05}</p></li>\n\n                    <li><p>#{termsofuse_t_06}</p></li>\n\n                    <li><p>#{termsofuse_t_07}</p></li>\n                </ol>\n                \n            </li>\n\n            <li>\n                <h6>#{termsofuse_t_08}</h6>\n\n                <ol>\n                    <li><p>#{termsofuse_t_09}</p></li>\n                    <li><p>#{termsofuse_t_10}</p></li>\n                </ol>\n            </li>\n\n            <li>\n                <h6>#{termsofuse_t_11}</h6>\n\n                <ol>\n                    <li><p>#{termsofuse_t_12}</p></li>\n                    <li><p>#{termsofuse_t_13}</p></li>\n                </ol>\n            </li>\n        </ol>\n    </div>\n</div>";
+  var html$1H = "<div class=\"about\">\n    <div>#{about_text}</div>\n\n\n    <div class=\"overhide\">\n        <div class=\"about__contacts\">\n            <div>\n                <small>#{about_channel}</small><br>\n                @lampa_channel\n            </div>\n\n            <div>\n                <small>#{about_group}</small><br>\n                @lampa_group\n            </div>\n\n            <div>\n                <small>#{about_version}</small><br>\n                <span class=\"version_app\"></span>\n            </div>\n\n            <div class=\"hide platform_android\">\n                <small>#{about_version} Android APK</small><br>\n                <span class=\"version_android\"></span>\n            </div>\n\n            <div>\n                <small>Hash</small><br>\n                <span>bc3105e89121b1ab9e5d74c4551e8e9d</span>\n            </div>\n\n            <div>\n                <small>Builded</small><br>\n                <span>2027-01-01 09:58</span>\n            </div>\n        </div>\n    </div>\n\n    <div class=\"about__rules\">\n        <h3>#{termsofuse_t_01}</h3>\n\n        <p>#{termsofuse_t_02}</p>\n\n        <ol>\n            <li>\n                <h6>#{termsofuse_t_03}</h6>\n\n                <ol>\n                    <li><p>#{termsofuse_t_04}</p></li>\n\n                    <li><p>#{termsofuse_t_05}</p></li>\n\n                    <li><p>#{termsofuse_t_06}</p></li>\n\n                    <li><p>#{termsofuse_t_07}</p></li>\n                </ol>\n                \n            </li>\n\n            <li>\n                <h6>#{termsofuse_t_08}</h6>\n\n                <ol>\n                    <li><p>#{termsofuse_t_09}</p></li>\n                    <li><p>#{termsofuse_t_10}</p></li>\n                </ol>\n            </li>\n\n            <li>\n                <h6>#{termsofuse_t_11}</h6>\n\n                <ol>\n                    <li><p>#{termsofuse_t_12}</p></li>\n                    <li><p>#{termsofuse_t_13}</p></li>\n                </ol>\n            </li>\n        </ol>\n    </div>\n</div>";
 
   var html$1G = "<div class=\"error\">\n    <div class=\"error__ico\"></div>\n    <div class=\"error__body\">\n        <div class=\"error__title\">{title}</div>\n        <div class=\"error__text\">{text}</div>\n    </div>\n</div>";
 
@@ -57513,6 +57513,44 @@
     voices: voices
   };
 
+  /**
+   * Наибольшее качество раздачи. Источники могут расходиться: парсер отдаёт info.quality 480
+   * для раздачи, у которой в ffprobe видео 3840x1746
+   * @param {string|null} title_resolution - качество из названия (TitleParser.general().resolution): 4K, FHD...
+   * @param {number|string|null} info_quality - качество от парсера: 2160, 1080...
+   * @param {{width: number, height: number}|null} video - видеодорожка из ffprobe
+   * @returns {string} 4K, 2K, FHD, HD, SD, LD или пустая строка
+   */
+
+  function resolution(title_resolution, info_quality, video) {
+    var title_quality = [2160, 1440, 1080, 720, 480, 360].find(function (q) {
+      return Utils$1.qualityToText(q + 'p') === title_resolution;
+    }) || 0;
+    var video_quality = video ? Utils$1.resolutionToQuality(video.width, video.height) : 0;
+    var quality = Math.max(title_quality, parseInt(info_quality) || 0, video_quality);
+    return quality ? Utils$1.qualityToText(quality + 'p') : '';
+  }
+  /**
+   * Качество раздачи из выдачи парсера, одно и то же для метки и фильтра
+   * @param {object} element - раздача: general (TitleParser.general()), info, ffprobe
+   * @returns {string} 4K, 2K, FHD, HD, SD, LD или пустая строка
+   */
+
+
+  function torrent(element) {
+    var general = element.general || {};
+    var info = element.info || {};
+    var video = (element.ffprobe || []).find(function (a) {
+      return a.codec_type == 'video';
+    });
+    return resolution(general.resolution, info.quality, video);
+  }
+
+  var TorrentQuality = {
+    resolution: resolution,
+    torrent: torrent
+  };
+
   var filter_langs = [{
     title: '#{filter_lang_ru}',
     code: 'ru'
@@ -58244,9 +58282,10 @@
             var any = false;
             arr.forEach(function (a) {
               if (type == 'quality') {
-                if (a == '4k' && test('(4k|uhd)[ |\\]|,|$]|2160[pр]|ultrahd')) any = true;
-                if (a == '1080p' && test('fullhd|1080[pр]')) any = true;
-                if (a == '720p' && test('720[pр]')) any = true;
+                var quality = TorrentQuality.torrent(element);
+                if (a == '4k' && (test('(4k|uhd)[ |\\]|,|$]|2160[pр]|ultrahd') || quality == '4K')) any = true;
+                if (a == '1080p' && (test('fullhd|1080[pр]') || quality == 'FHD')) any = true;
+                if (a == '720p' && (test('720[pр]') || quality == 'HD')) any = true;
               }
 
               if (type == 'voice') {
@@ -58412,7 +58451,10 @@
           var ffprobe_elem = item.find('.torrent-item__ffprobe');
           var ffprobe_tags = [];
           var general = element.general || {};
-          var quality = general.resolution || (element.info && element.info.quality ? Utils$1.qualityToText(element.info.quality + 'p') : '');
+          var video = element.ffprobe.find(function (a) {
+            return a.codec_type == 'video';
+          });
+          var quality = TorrentQuality.torrent(element);
 
           if (object.movie.number_of_seasons && general.season) {
             ffprobe_elem.append('<div class="m-general"><div>S' + general.season + '</div>' + (general.episodes ? '<div>' + general.episodes + '</div>' : '') + '</div>');
@@ -58425,13 +58467,6 @@
           if (general.hdr) ffprobe_tags.push({
             media: 'resolution',
             value: 'HDR'
-          });
-          var video = element.ffprobe.find(function (a) {
-            return a.codec_type == 'video';
-          });
-          if (!quality && video) ffprobe_tags.push({
-            media: 'resolution',
-            value: Utils$1.qualityToText(Utils$1.resolutionToQuality(video.width, video.height, 'p'))
           });
           var audio = element.ffprobe.filter(function (a) {
             return a.codec_type == 'audio' && a.tags;
@@ -74545,8 +74580,8 @@
     console.log('App', 'is PWA:', Utils$1.isPWA());
     console.log('App', 'platform:', Storage.get('platform', 'noname'));
     console.log('App', 'version:', object$2.app_version);
-    console.log('App', 'build date:', '2026-12-30 13:02');
-    console.log('App', 'hash', '73c1c4090725b89ccae5b9d453bc0414');
+    console.log('App', 'build date:', '2027-01-01 09:58');
+    console.log('App', 'hash', 'bc3105e89121b1ab9e5d74c4551e8e9d');
     console.log('App', 'location:', location.href); // Записываем uid
 
     if (!Storage.get('lampa_uid', '')) Storage.set('lampa_uid', Utils$1.uid()); // Ренедрим лампу
